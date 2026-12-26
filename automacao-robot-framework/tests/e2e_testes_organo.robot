@@ -27,12 +27,12 @@ CT04 - Acessar a aplicação Organo e preencher somente os campos obrigatórios 
     Então um card será criado na seção do time esperado
 
 CT05 - Acessar a aplicação Organo sem preencher o campo nome no formulário
-    Dado que eu preencha os campos obrigatórios exceto o nome
+    Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
     Quando realizar o clique no botão "Criar Card"
     Então será exibida uma mensagem de erro no campo nome
 
 CT06 - Acessar a aplicação Organo sem preencher o campo cargo no formulário
-    Dado que eu preencha os campos obrigatórios exceto o cargo
+    Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
     Quando realizar o clique no botão "Criar Card"
     Então será exibida uma mensagem de erro no campo cargo
 

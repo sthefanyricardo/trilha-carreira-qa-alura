@@ -47,7 +47,7 @@ Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatór
     Selecionar o time Programação
 
 
-Dado que eu preencha os campos obrigatórios exceto o nome
+Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
     Preencher campos de texto do formulário    ${EMPTY}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
@@ -55,7 +55,7 @@ Dado que eu preencha os campos obrigatórios exceto o nome
     Selecionar o time Programação
 
 
-Dado que eu preencha os campos obrigatórios exceto o cargo
+Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${EMPTY}    ${IMAGEM_COLABORADOR}
