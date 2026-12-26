@@ -15,6 +15,7 @@ Abrir a aplicação Organo no navegador
 Dado que eu esteja na aplicação Organo e valido a página inicial
     [Documentation]    Verifica se a aplicação Organo foi carregada corretamente
     Validar que a página contém o texto    ${MSG_TELA_INICIAL}
+    Capture Page Screenshot
 
 
 Dado que eu esteja na aplicação Organo e preencha os campos do formulário
