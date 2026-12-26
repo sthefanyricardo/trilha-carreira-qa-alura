@@ -13,16 +13,20 @@ A formação cobre desde os fundamentos teóricos de Garantia de Qualidade (*Qua
 ## Conteúdo da Formação
 
 ### 01. Adquirindo conhecimento teórico do que é ser QA
+
 * [ ] Quality Assurance: plano de testes e gestão de bugs
 
 ### 02. Adquirindo a base para começar a automatizar testes
+
 * [ ] Lógica de programação: mergulhe em programação com JavaScript
 * [ ] Git e GitHub: compartilhando e colaborando em projetos
 
 ### 03. Agile testing: a pessoa QA e a agilidade
+
 * [ ] Equipes ágeis: organizando os papéis em uma equipe
 
 ### 04. Mão no código e automação nos testes
+
 * [ ] Cypress: automatizando testes E2E
 * [ ] **Robot Framework: automatizando testes no padrão BDD** *(em andamento)*
 
@@ -50,10 +54,12 @@ trilha-carreira-qa-alura/
 ## Como Executar o Projeto de Automação (Robot Framework + Organo)
 
 ### Pré-requisitos
+
 * **Python 3** (com `pip` no `PATH`)
 * **Node.js** e **npm**
 * **Google Chrome** (ou Edge / Firefox)
 * Pacotes Python instalados:
+
   ```bash
   pip install robotframework
   pip install --upgrade robotframework-seleniumlibrary
@@ -62,6 +68,7 @@ trilha-carreira-qa-alura/
 > **Nota sobre WebDrivers:** a partir do **Selenium 4.6+**, o **Selenium Manager** vem embutido na biblioteca e baixa/gerencia automaticamente o driver compatível com o navegador instalado (`chromedriver`, `msedgedriver` ou `geckodriver`), dispensando a instalação manual no `System32`.
 
 ### 1. Subir a aplicação Organo
+
 Em um terminal, acesse a pasta `organo`, instale as dependências (na primeira vez) e inicie o servidor local:
 
 ```bash
@@ -73,6 +80,7 @@ npm start
 A aplicação ficará disponível em `http://localhost:3000`.
 
 ### 2. Executar os testes com Robot Framework
+
 Em outro terminal, acesse a pasta `automacao-robot-framework` e execute os testes:
 
 ```bash
