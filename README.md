@@ -27,8 +27,8 @@ A formação cobre desde os fundamentos teóricos de Garantia de Qualidade (*Qua
 
 ### 04. Mão no código e automação nos testes
 
-* [ ] Cypress: automatizando testes E2E
-* [ ] **Robot Framework: automatizando testes no padrão BDD** *(em andamento)*
+* [ ] **Cypress: automatizando testes E2E - (em andamento)**
+* [x] Robot Framework: automatizando testes no padrão BDD
 
 ## Sequenciamento Sugerido de Estudos em QA
 
