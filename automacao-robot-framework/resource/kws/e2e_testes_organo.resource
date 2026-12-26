@@ -127,7 +127,6 @@ Validar mensagem de erro de campo obrigatório
 Quando criar 3 cards no time Programação
     [Documentation]    Gera dados fictícios e envia o formulário três vezes para o time Programação
     FOR    ${INDICE}    IN RANGE    3
-        Dado que eu esteja na aplicação Organo e valido a página inicial
         Preencher formulário com dados fictícios
         Selecionar o time Programação
         Quando realizar o clique no botão "Criar Card"
