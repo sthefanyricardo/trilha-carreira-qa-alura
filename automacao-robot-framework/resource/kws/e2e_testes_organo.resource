@@ -48,7 +48,9 @@ Dado que eu esteja na aplicação Organo e não preencho os campos do formulári
 Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatórios do formulario
     [Documentation]    Preenche os campos obrigatórios e deixa a imagem vazia
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+
     Validar que o elemento está visível na página    ${CAMPO_NOME}
+
     Input Text    ${CAMPO_NOME}      ${NOME_COLABORADOR}
     Input Text    ${CAMPO_CARGO}     ${CARGO_COLABORADOR}
     Click Element    ${CAMPO_TIME}
@@ -57,6 +59,7 @@ Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatór
 
 Dado que eu preencha os campos obrigatórios exceto o nome
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+
     Input Text    ${CAMPO_CARGO}     ${CARGO_COLABORADOR}
     Input Text    ${CAMPO_IMAGEM}    ${IMAGEM_COLABORADOR}
     Click Element    ${CAMPO_TIME}
@@ -65,6 +68,7 @@ Dado que eu preencha os campos obrigatórios exceto o nome
 
 Dado que eu preencha os campos obrigatórios exceto o cargo
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+
     Input Text    ${CAMPO_NOME}      ${NOME_COLABORADOR}
     Input Text    ${CAMPO_IMAGEM}    ${IMAGEM_COLABORADOR}
     Click Element    ${CAMPO_TIME}
@@ -73,6 +77,7 @@ Dado que eu preencha os campos obrigatórios exceto o cargo
 
 Dado que eu preencha os campos obrigatórios exceto o time
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+
     Input Text    ${CAMPO_NOME}      ${NOME_COLABORADOR}
     Input Text    ${CAMPO_CARGO}     ${CARGO_COLABORADOR}
     Input Text    ${CAMPO_IMAGEM}    ${IMAGEM_COLABORADOR}
