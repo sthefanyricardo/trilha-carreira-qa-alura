@@ -6,7 +6,7 @@ Resource    ../../common/libraries.resource
 Abrir o navegador
     [Documentation]    Abre o navegador
     [Arguments]    ${BROWSER}
-    Open Browser    ${BROWSER}
+    Open Browser    about:blank    ${BROWSER}
 
 Ir para a url
     [Documentation]    Acessa a url informada
