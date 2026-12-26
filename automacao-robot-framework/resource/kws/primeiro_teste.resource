@@ -3,7 +3,7 @@ Resource    ../common/variables.resource
 Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
 Resource    ../utils/variables/variaveis_primeiro_teste.resource
-
+Resource    ../page_objects/organo_main.resource
 
 *** Keywords ***
 Abrir a aplicação Organo no navegador
