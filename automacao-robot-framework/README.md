@@ -46,12 +46,11 @@ O Robot Framework executa os testes encontrados em `tests` e grava os relatório
 
 Abra `report.html` ou `log.html` no navegador para consultar a execução. A pasta `results` é ignorada pelo Git.
 
-## Testes atuais
+## Cenário automatizado
 
-- **CT01 - Acessar a página de cadastro:** abre o Organo e verifica se o formulário foi carregado.
-- **CT02 - Preencher os campos do formulário:** informa nome, cargo e imagem, seleciona o time Programação, envia o formulário e verifica se o card está visível.
+- Acessa o Organo, preenche nome, cargo e imagem, seleciona o time Programação, envia o formulário e verifica se um card de colaborador está visível.
 
-O navegador é fechado ao final de cada teste. O CT02 inclui pausas de 10 e 5 segundos para facilitar a observação manual das etapas no navegador.
+O cenário usa passos em estilo BDD, definidos como keywords em `resource/kws/primeiro_teste.resource`. Os localizadores dos campos e das opções de time, assim como os dados de teste, ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`. O navegador é fechado ao final do teste.
 
 ## Estrutura
 
