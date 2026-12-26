@@ -52,8 +52,12 @@ Abra `report.html` ou `log.html` no navegador para consultar a execução. A pas
 - **CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso:** preenche nome, cargo e imagem, seleciona o time Programação, envia os dados e verifica se um card de colaborador está visível.
 - **CT03 - Acessar a aplicação Organo e não preencher os campos obrigatórios do formulário:** envia o formulário vazio e verifica as mensagens de obrigatoriedade para nome, cargo e time.
 - **CT04 - Acessar a aplicação Organo e preencher somente os campos obrigatórios do formulario:** preenche os campos obrigatórios, seleciona o time Programação, deixa a imagem vazia, envia o formulário e verifica se o card é criado.
+- **CT05–CT07 - Omitir individualmente nome, cargo ou time:** verifica a mensagem específica do campo obrigatório que ficou vazio.
+- **CT08–CT09 - Informar nome ou cargo somente com espaços:** verifica se valores sem conteúdo são rejeitados como inválidos.
 
 Os passos em estilo BDD são definidos como keywords em `resource/kws/e2e_testes_organo.resource` e organizados por caso em `tests/e2e_testes_organo.robot`. A configuração de navegador e os dados de teste ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`; os localizadores dos campos, botão e opções de time ficam em `resource/page_objects/organo_main.resource`. O setup abre a aplicação e o teardown fecha o navegador para cada teste.
+
+Os CT08 e CT09 falham no estado atual do Organo: a validação trata apenas strings vazias como inválidas, portanto um nome ou cargo com espaços é aceito.
 
 ## Estrutura
 
