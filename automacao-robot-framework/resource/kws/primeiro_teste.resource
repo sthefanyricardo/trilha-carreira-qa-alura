@@ -4,22 +4,27 @@ Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
 
 *** Variables ***
-${URL}        http://localhost:3000
+${URL}    http://localhost:3000    
+
 ${BROWSER}    Chrome
 
 *** Keywords ***
 Abrir a aplicação no navegador
-    [Arguments]    ${BROWSER}
+    [Documentation]    Abre a aplicação no navegador
     Abrir o navegador    ${BROWSER}
 
     Ir para a url    ${URL}
 
-    Wait Until Page Contains    Preencha os dados para criar o card do colaborador    timeout=10s
+Verificar se a aplicação Organo foi carregada corretamente
+    [Documentation]    Verifica se a aplicação Organo foi carregada corretamente
+
+    Validar que a página contém o texto    Preencha os dados para criar o card do colaborador
 
 
 Preencher os campos do formulário
-    [Documentation]    Preenche os campos do formulário
-    Open Browser    ${URL}    ${BROWSER}
+    [Documentation]    Preenche os campos do formulário na aplicação
+
+    Abrir a aplicação no navegador
 
     Wait Until Element Is Visible    id:form-nome    timeout=10s
 
