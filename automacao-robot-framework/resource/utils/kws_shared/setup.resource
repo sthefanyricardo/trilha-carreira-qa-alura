@@ -13,3 +13,7 @@ Ir para a url
     [Arguments]    ${URL}
     Go To    ${URL}
 
+Abrir o navegador e acessar a url
+    [Documentation]    Abre o navegador e acessa a url informada
+    [Arguments]    ${BROWSER}    ${URL}
+    Open Browser    ${URL}    ${BROWSER}
