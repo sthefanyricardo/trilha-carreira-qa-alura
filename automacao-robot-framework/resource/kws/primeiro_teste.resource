@@ -29,6 +29,10 @@ Preencher os campos do formulário na página inicial da aplicação Organo
     Input Text    id:form-imagem    ${IMAGEM_COLABORADOR}
 
     Click Element    class:lista-suspensa
-
     Click Element    //option[contains(.,'Programação')]
+
+    Sleep    10s
+    Click Element    id:form-botao
+    Element Should Be Visible    class:colaborador
+    Sleep    5s
 
