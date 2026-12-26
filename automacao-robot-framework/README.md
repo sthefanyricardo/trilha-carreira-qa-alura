@@ -48,9 +48,10 @@ Abra `report.html` ou `log.html` no navegador para consultar a execução. A pas
 
 ## Cenário automatizado
 
-- Acessa o Organo, preenche nome, cargo e imagem, seleciona o time Programação, envia o formulário e verifica se um card de colaborador está visível.
+- **CT01 - Acessar a aplicação Organo:** verifica se a página inicial e o formulário foram carregados.
+- **CT02 - Preencher e enviar o formulário:** preenche nome, cargo e imagem, seleciona o time Programação, envia os dados e verifica se um card de colaborador está visível.
 
-O cenário usa passos em estilo BDD, definidos como keywords em `resource/kws/primeiro_teste.resource`. Os localizadores dos campos e das opções de time, assim como os dados de teste, ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`. O navegador é fechado ao final do teste.
+O CT02 usa passos em estilo BDD, definidos como keywords em `resource/kws/primeiro_teste.resource`. A configuração de navegador e os dados de teste ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`; os localizadores dos campos, botão e opções de time ficam em `resource/page_objects/organo_main.resource`. O setup abre a aplicação e o teardown fecha o navegador para cada teste.
 
 ## Estrutura
 
@@ -62,10 +63,12 @@ automacao-robot-framework/
 │   ├── common/                          # Imports compartilhados
 │   ├── kws/
 │   │   └── primeiro_teste.resource      # Fluxos da aplicação Organo
+│   ├── page_objects/
+│   │   └── organo_main.resource         # Localizadores dos elementos da página
 │   └── utils/
 │       ├── kws_shared/                  # Navegador, validações e encerramento
 │       └── variables/                   # URL, navegador e dados de teste
 └── results/                             # Relatórios e arquivos gerados
 ```
 
-As variáveis do navegador, da URL e dos dados usados pelo formulário estão em `resource/utils/variables/variaveis_primeiro_teste.resource`.
+As dependências Python estão listadas em `requirements.txt`.
