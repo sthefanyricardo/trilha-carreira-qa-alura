@@ -3,9 +3,16 @@ Resource    ../common/variables.resource
 Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
 
+*** Variables ***
+${URL}        http://localhost:3000
+${BROWSER}    Chrome
+
 *** Keywords ***
-Abrir o Organo no navegador
-    Open Browser    ${URL}    ${BROWSER}
+Abrir a aplicação no navegador
+    [Arguments]    ${BROWSER}
+    Abrir o navegador    ${BROWSER}
+
+    Ir para a url    ${URL}
 
     Wait Until Page Contains    Preencha os dados para criar o card do colaborador    timeout=10s
 
