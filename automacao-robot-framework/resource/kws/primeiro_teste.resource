@@ -4,8 +4,7 @@ Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
 
 *** Variables ***
-${URL}    http://localhost:3000    
-
+${URL}    http://localhost:3000
 ${BROWSER}    Chrome
 
 *** Keywords ***
