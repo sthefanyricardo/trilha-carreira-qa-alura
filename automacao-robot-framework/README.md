@@ -51,7 +51,7 @@ Abra `report.html` ou `log.html` no navegador para consultar a execução. A pas
 - **CT01 - Acessar a aplicação Organo:** verifica se a página inicial e o formulário foram carregados.
 - **CT02 - Preencher e enviar o formulário:** preenche nome, cargo e imagem, seleciona o time Programação, envia os dados e verifica se um card de colaborador está visível.
 
-O CT02 usa passos em estilo BDD, definidos como keywords em `resource/kws/primeiro_teste.resource`. A configuração de navegador e os dados de teste ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`; os localizadores dos campos, botão e opções de time ficam em `resource/page_objects/organo_main.resource`. O setup abre a aplicação e o teardown fecha o navegador para cada teste.
+Os dois cenários usam passos em estilo BDD, definidos como keywords em `resource/kws/primeiro_teste.resource`. A configuração de navegador e os dados de teste ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`; os localizadores dos campos, botão e opções de time ficam em `resource/page_objects/organo_main.resource`. O setup abre a aplicação e o teardown fecha o navegador para cada teste.
 
 ## Estrutura
 
