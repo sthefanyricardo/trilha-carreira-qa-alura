@@ -146,5 +146,3 @@ Então os 3 cards serão exibidos na seção do time Programação
     [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
     ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
     Should Be Equal As Integers    ${TOTAL_CARDS}    3
-
-
