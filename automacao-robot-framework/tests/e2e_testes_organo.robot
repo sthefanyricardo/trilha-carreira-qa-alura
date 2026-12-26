@@ -41,4 +41,3 @@ CT07 - Acessar a aplicação Organo sem selecionar um time
     Quando realizar o clique no botão "Criar Card"
     Então o campo time deve exibir a mensagem de erro
 
-
