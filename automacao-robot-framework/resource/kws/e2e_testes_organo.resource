@@ -26,10 +26,12 @@ Dado que eu esteja na aplicação Organo e preencha os campos do formulário
 
 
 Quando realizar o clique no botão "Criar Card"
+    [Documentation]    Realiza o clique no botão "Criar Card" na aplicação Organo
     Click Element    ${CAMPO_CARD}
 
 
 Então um card será criado na seção do time esperado
+    [Documentation]    Verifica se o card foi criado na seção do time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
 
 
@@ -48,6 +50,7 @@ Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatór
 
 
 Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
+    [Documentation]    Preenche os campos obrigatórios no formulário exceto o campo nome
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
     Preencher campos de texto do formulário    ${EMPTY}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
@@ -56,6 +59,7 @@ Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
 
 
 Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
+    [Documentation]    Preenche os campos obrigatórios no formulário exceto o campo cargo
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${EMPTY}    ${IMAGEM_COLABORADOR}
@@ -64,12 +68,14 @@ Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
 
 
 Dado que eu preencha os campos obrigatórios no formulário e não selecione um time na lista de opções
+    [Documentation]    Preenche os campos obrigatórios no formulário e não seleciona um time na lista de opções
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
 
 
 Preencher campos de texto do formulário
+    [Documentation]    Preenche os campos de texto do formulário na aplicação Organo
     [Arguments]    ${NOME}    ${CARGO}    ${IMAGEM}
     Validar que o elemento está visível na página    ${CAMPO_NOME}
 
@@ -79,11 +85,15 @@ Preencher campos de texto do formulário
 
 
 Selecionar o time Programação
+    [Documentation]    Seleciona o time Programação na lista de opções do formulário
+    Validar que o elemento está visível na página    ${CAMPO_TIME}
+
     Click Element    ${CAMPO_TIME}
     Click Element    ${PROGRAMACAO}
 
 
 Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
+    [Documentation]    Verifica se a mensagem de erro é exibida informando quais são os campos obrigatórios
     Então será exibida uma mensagem de erro no campo nome
 
     Então será exibida uma mensagem de erro no campo cargo
@@ -92,18 +102,22 @@ Então uma mensagem de erro será exibida informando quais são os campos obriga
 
 
 Então será exibida uma mensagem de erro no campo nome
+    [Documentation]    Verifica se a mensagem de erro é exibida no campo nome
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_NOME}    ${MSG_ERRO_NOME}
 
 
 Então será exibida uma mensagem de erro no campo cargo
+    [Documentation]    Verifica se a mensagem de erro é exibida no campo cargo
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_CARGO}    ${MSG_ERRO_CARGO}
 
 
 Então será exibida uma mensagem de erro na lista de opções de time
+    [Documentation]    Verifica se a mensagem de erro é exibida na lista de opções de time
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_TIME}    ${MSG_ERRO_TIME}
 
 
 Validar mensagem de erro de campo obrigatório
+    [Documentation]    Valida se a mensagem de erro do campo obrigatório é exibida corretamente
     [Arguments]    ${LOCATOR}    ${MENSAGEM}
     Validar que o elemento está visível na página    ${LOCATOR}
 
