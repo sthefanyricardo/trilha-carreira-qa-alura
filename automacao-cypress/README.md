@@ -53,4 +53,4 @@ automacao-cypress/
 └── README.md
 ```
 
-**(A estrutura será atualizada conforme a criação das specs, comandos personalizados, fixtures e relatórios ao longo das aulas.)**
+> **Nota:** A estrutura será atualizada conforme a criação das specs, comandos personalizados, fixtures e relatórios ao longo das aulas.
