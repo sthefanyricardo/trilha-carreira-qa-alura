@@ -11,4 +11,4 @@ CT01 - Acessar a página de cadastro
     Verificar se a aplicação Organo foi carregada corretamente
 
 CT02 - Preencher os campos do formulário
-    Preencher os campos do formulário
+    Preencher os campos do formulário na página inicial da aplicação Organo
