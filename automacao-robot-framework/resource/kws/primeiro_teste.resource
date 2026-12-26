@@ -20,16 +20,16 @@ Verificar se a aplicação Organo foi carregada corretamente
     Validar que a página contém o texto    Preencha os dados para criar o card do colaborador
 
 
-Preencher os campos do formulário
-    [Documentation]    Preenche os campos do formulário na aplicação
-
-    Abrir a aplicação Organo no navegador
-
-    Wait Until Element Is Visible    id:form-nome    timeout=10s
+Preencher os campos do formulário na página inicial da aplicação Organo
+    [Documentation]    Preenche os campos do formulário na aplicação Organo
+    
+    Validar que o elemento está visível na página    id:form-nome
 
     Input Text    id:form-nome      Akemi
     Input Text    id:form-cargo     Desenvolvedora
     Input Text    id:form-imagem    https://picsum.photos/200/300
+
     Click Element    class:lista-suspensa
+
     Click Element    //option[contains(.,'Programação')]
 
