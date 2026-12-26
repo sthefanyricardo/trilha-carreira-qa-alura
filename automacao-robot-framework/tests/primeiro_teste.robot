@@ -17,6 +17,6 @@ CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso
     Então um card será criado no time esperado
 
 CT03 - Acessar a aplicação Organo e preencher o formulário incorretamente
-    Dado que eu esteja na aplicação Organo e preencha os campos do formulário
+    Dado que eu esteja na aplicação Organo e preencha os campos do formulário incorretamente
     Quando realizar o clique no botão "Criar Card"
-    Então um card será criado no time esperado
+    Então uma mensagem de erro será exibida informando quais os campos obrigatórios devem ser preenchidos
