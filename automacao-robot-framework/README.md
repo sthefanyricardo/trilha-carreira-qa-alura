@@ -7,10 +7,10 @@ Testes end-to-end da aplicação [Organo](../organo), desenvolvidos durante a tr
 - Python 3 e `pip`
 - Node.js e `npm`
 - Google Chrome instalado
-- Dependências Python:
+- Dependências Python. Na raiz do repositório, instale-as com:
 
   ```powershell
-  python -m pip install robotframework robotframework-seleniumlibrary
+  python -m pip install -r .\automacao-robot-framework\requirements.txt
   ```
 
 O Selenium Manager, incluído nas versões atuais do Selenium, gerencia o driver do navegador automaticamente.
