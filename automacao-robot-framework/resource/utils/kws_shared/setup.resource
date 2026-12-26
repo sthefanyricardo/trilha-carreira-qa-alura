@@ -13,15 +13,3 @@ Ir para a url
     [Arguments]    ${URL}
     Go To    ${URL}
 
-Preencher os campos do formulário
-    [Documentation]    Preenche os campos do formulário
-    Open Browser    ${URL}    ${BROWSER}
-
-    Wait Until Element Is Visible    id:form-nome    timeout=10s
-
-    Input Text    id:form-nome      Akemi
-    Input Text    id:form-cargo     Desenvolvedora
-    Input Text    id:form-imagem    https://picsum.photos/200/300
-    Click Element    class:lista-suspensa
-    Click Element    //option[contains(.,'Programação')]
-
