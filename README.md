@@ -27,8 +27,8 @@ A formação cobre desde os fundamentos teóricos de Garantia de Qualidade (*Qua
 
 ### 04. Mão no código e automação nos testes
 
-* [ ] **Cypress: automatizando testes E2E - (em andamento)**
-* [x] Robot Framework: automatizando testes no padrão BDD
+* [ ] **[Cypress: automatizando testes E2E](https://cursos.alura.com.br/app/course/cypress-automatizando-testes-e2e) — (em andamento)**
+* [x] Robot Framework: automatizando testes no padrão BDD — ([Certificado](https://cursos.alura.com.br/app/course/robot-framework-testes-padrao-bdd))
 
 ## Sequenciamento Sugerido de Estudos em QA
 
@@ -43,6 +43,9 @@ A formação cobre desde os fundamentos teóricos de Garantia de Qualidade (*Qua
 
 ```text
 trilha-carreira-qa-alura/
+├── automacao-cypress/                   # Testes E2E com Cypress (em andamento)
+│   ├── .gitignore
+│   └── README.md                        # Documentação do projeto Cypress
 ├── automacao-robot-framework/           # Testes E2E com Robot Framework + SeleniumLibrary (BDD)
 │   ├── tests/
 │   │   └── e2e_testes_organo.robot      # Cenários E2E (CT01 a CT10)
@@ -53,44 +56,9 @@ trilha-carreira-qa-alura/
 └── README.md
 ```
 
-Para detalhes dos cenários automatizados e arquitetura da suíte, consulte [automacao-robot-framework/README.md](automacao-robot-framework/README.md).
+Para detalhes de cada projeto de automação, consulte:
+
+* [automacao-robot-framework/README.md](automacao-robot-framework/README.md)
+* [automacao-cypress/README.md](automacao-cypress/README.md)
 
 ---
-
-## Como Executar o Projeto de Automação (Robot Framework + Organo)
-
-### Pré-requisitos
-
-* **Python 3** (com `pip` no `PATH`)
-* **Node.js** e **npm**
-* **Google Chrome** (ou Edge / Firefox)
-* Pacotes Python instalados (`robotframework`, `robotframework-seleniumlibrary` e `robotframework-faker`):
-
-  ```bash
-  python -m pip install -r automacao-robot-framework/requirements.txt
-  ```
-
-> **Nota sobre WebDrivers:** a partir do **Selenium 4.6+**, o **Selenium Manager** vem embutido na biblioteca e baixa/gerencia automaticamente o driver compatível com o navegador instalado (`chromedriver`, `msedgedriver` ou `geckodriver`), dispensando a instalação manual no `System32`.
-
-### 1. Subir a aplicação Organo
-
-Em um terminal, acesse a pasta `organo`, instale as dependências (na primeira vez) e inicie o servidor local:
-
-```bash
-cd organo
-npm install
-npm start
-```
-
-A aplicação ficará disponível em `http://localhost:3000`.
-
-### 2. Executar os testes com Robot Framework
-
-Em outro terminal, acesse a pasta `automacao-robot-framework` e execute os testes:
-
-```bash
-cd automacao-robot-framework
-robot -d results tests
-```
-
-Os relatórios (`log.html`, `report.html`, `output.xml`) e as capturas de tela de evidência (`selenium-screenshot-*.png`) serão gerados na pasta `automacao-robot-framework/results/`.
