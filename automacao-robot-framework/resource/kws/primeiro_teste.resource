@@ -3,6 +3,9 @@ Resource    ../common/variables.resource
 Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
 
+Variables   ../utils/variables/variaveis_primeiro_teste.resource
+
+
 *** Variables ***
 ${URL}    http://localhost:3000
 ${BROWSER}    Chrome
