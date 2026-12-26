@@ -36,20 +36,6 @@ Então um card será criado na seção do time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
 
 
-Quando criar 3 cards no time Programação
-    [Documentation]    Preenche e envia o formulário três vezes para o time Programação
-    FOR    ${INDICE}    IN RANGE    3
-        Dado que eu esteja na aplicação Organo e preencha os campos do formulário
-        Quando realizar o clique no botão "Criar Card"
-    END
-
-
-Então os 3 cards serão exibidos na seção do time Programação
-    [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
-    ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
-    Should Be Equal As Integers    ${TOTAL_CARDS}    3
-
-
 Dado que eu esteja na aplicação Organo e não preencho os campos do formulário
     [Documentation]    Mantém os campos obrigatórios vazios para testar as validações
     Dado que eu esteja na aplicação Organo e valido a página inicial
@@ -137,4 +123,27 @@ Validar mensagem de erro de campo obrigatório
     Validar que o elemento está visível na página    ${LOCATOR}
 
     Element Text Should Be    ${LOCATOR}    ${MENSAGEM}
+
+Quando criar 3 cards no time Programação
+    [Documentation]    Gera dados fictícios e envia o formulário três vezes para o time Programação
+    FOR    ${INDICE}    IN RANGE    3
+        Dado que eu esteja na aplicação Organo e valido a página inicial
+        Preencher formulário com dados fictícios
+        Selecionar o time Programação
+        Quando realizar o clique no botão "Criar Card"
+    END
+
+
+Preencher formulário com dados fictícios
+    [Documentation]    Gera nome, cargo e imagem fictícios com locale brasileiro
+    ${NOME}    FakerLibrary.First Name
+    ${CARGO}    FakerLibrary.Job
+    ${IMAGEM}    FakerLibrary.Image Url
+    Preencher campos de texto do formulário    ${NOME}    ${CARGO}    ${IMAGEM}
+
+
+Então os 3 cards serão exibidos na seção do time Programação
+    [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
+    ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
+    Should Be Equal As Integers    ${TOTAL_CARDS}    3
 
