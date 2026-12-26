@@ -23,7 +23,7 @@ Dado que eu esteja na aplicação Organo e preencha os campos do formulário
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
 
-    Selecionar o time Programação
+    Selecionar o time "Programação" na lista de opções do formulário
 
 
 Quando realizar o clique no botão "Criar Card"
@@ -47,7 +47,7 @@ Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatór
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${EMPTY}
 
-    Selecionar o time Programação
+    Selecionar o time "Programação" na lista de opções do formulário
 
 
 Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
@@ -56,7 +56,7 @@ Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
 
     Preencher campos de texto do formulário    ${EMPTY}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
 
-    Selecionar o time Programação
+    Selecionar o time "Programação" na lista de opções do formulário
 
 
 Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
@@ -65,7 +65,7 @@ Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${EMPTY}    ${IMAGEM_COLABORADOR}
 
-    Selecionar o time Programação
+    Selecionar o time "Programação" na lista de opções do formulário
 
 
 Dado que eu preencha os campos obrigatórios no formulário e não selecione um time na lista de opções
@@ -85,13 +85,14 @@ Preencher campos de texto do formulário
     Input Text    ${CAMPO_IMAGEM}    ${IMAGEM}
 
 
-Selecionar o time Programação
-    [Documentation]    Seleciona o time Programação na lista de opções do formulário
+Selecionar o time "${time_especificado}" na lista de opções do formulário
+    [Documentation]    Seleciona um time na lista de opções do formulário
     Validar que o elemento está visível na página    ${CAMPO_TIME}
 
     Click Element    ${CAMPO_TIME}
-    Click Element    ${PROGRAMACAO}
 
+    Click Element    ${time_especificado}
+    
 
 Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
     [Documentation]    Verifica se a mensagem de erro é exibida informando quais são os campos obrigatórios
@@ -124,11 +125,13 @@ Validar mensagem de erro de campo obrigatório
 
     Element Text Should Be    ${LOCATOR}    ${MENSAGEM}
 
-Quando criar "${quant_func}" cards no time Programação
-    [Documentation]    Gera dados fictícios e cria a quantidade informada de cards no time Programação
+Quando criar "${quant_func}" cards no time "${time_especificado}"
+    [Documentation]    Cria a quantidade de cards informada no time Programação
     FOR    ${INDICE}    IN RANGE    ${quant_func}
         Preencher formulário com dados fictícios
-        Selecionar o time Programação
+
+        Selecionar o time "${time_especificado}" na lista de opções do formulário
+
         Quando realizar o clique no botão "Criar Card"
     END
 
@@ -138,10 +141,13 @@ Preencher formulário com dados fictícios
     ${NOME}    FakerLibrary.First Name
     ${CARGO}    FakerLibrary.Job
     ${IMAGEM}    FakerLibrary.Image Url
+
     Preencher campos de texto do formulário    ${NOME}    ${CARGO}    ${IMAGEM}
 
 
-Então os ${quant_func} cards serão exibidos na seção do time Programação
-    [Documentation]    Verifica se a quantidade informada de cards está visível no time Programação
+
+Então os "${quant_cards}" cards serão exibidos na seção do time "${time_especificado}"
+    [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
     ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
-    Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_func}
+
+    Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_cards}

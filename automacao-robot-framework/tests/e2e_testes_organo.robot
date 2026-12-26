@@ -55,6 +55,6 @@ CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário
 CT08 - Acessar a aplicação Organo e criar mais de um card no mesmo time com sucesso
     [Documentation]    Cria três cards no time Programação e verifica se todos aparecem na seção do time
     Dado que eu esteja na aplicação Organo e valido a página inicial
-    Quando criar "3" cards no time Programação
-    Então os 3 cards serão exibidos na seção do time Programação
+    Quando criar "3" cards no time "Programação"
+    Então os "3" cards serão exibidos na seção do time "Programação"
 
