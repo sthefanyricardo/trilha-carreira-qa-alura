@@ -16,4 +16,14 @@ ${MSG_ERRO_TIME}        Selecione um time para essa pessoa
 
 ${OPCOES_SELECAO}       //option[contains(.,'{OPCOES}')]
 
+@{TIMES_DISPONIVEIS}
+...    Programação
+...    Front-End
+...    Data Science
+...    Devops
+...    UX e Design
+...    Mobile
+...    Inovação e Gestão
+
 ${LOCALIZADOR_CARDS}    xpath://section[h3[normalize-space(.)='{time_especificado}']]//div[@class='colaborador']
+
