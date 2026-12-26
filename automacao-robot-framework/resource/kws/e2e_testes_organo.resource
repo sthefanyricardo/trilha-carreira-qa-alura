@@ -124,9 +124,9 @@ Validar mensagem de erro de campo obrigatório
 
     Element Text Should Be    ${LOCATOR}    ${MENSAGEM}
 
-Quando criar "3" cards no time Programação
+Quando criar "${quant_func}" cards no time Programação
     [Documentation]    Gera dados fictícios e envia o formulário três vezes para o time Programação
-    FOR    ${INDICE}    IN RANGE    3
+    FOR    ${INDICE}    IN RANGE    ${quant_func}
         Preencher formulário com dados fictícios
         Selecionar o time Programação
         Quando realizar o clique no botão "Criar Card"
