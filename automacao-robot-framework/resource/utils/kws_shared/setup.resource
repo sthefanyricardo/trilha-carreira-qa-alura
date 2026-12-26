@@ -2,6 +2,7 @@
 Resource    ../../common/variables.resource
 Resource    ../../common/libraries.resource
 
+
 *** Keywords ***
 Abrir o navegador
     [Documentation]    Abre o navegador
@@ -9,20 +10,14 @@ Abrir o navegador
     Open Browser    about:blank    ${BROWSER}
     Maximize Browser Window
 
-    Capture Page Screenshot
-
 Ir para a url
     [Documentation]    Acessa a url informada
     [Arguments]    ${URL}
     Go To    ${URL}
     Maximize Browser Window
 
-    Capture Page Screenshot
-
 Abrir o navegador e acessar a url
-    [Documentation]    Abre o navegador e acessa a url informada
+    [Documentation]    Abre o navegador e acessar a url informada
     [Arguments]    ${BROWSER}    ${URL}
     Open Browser    ${URL}    ${BROWSER}
     Maximize Browser Window
-
-    Capture Page Screenshot
