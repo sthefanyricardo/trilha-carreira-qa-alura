@@ -11,6 +11,8 @@ ${NOME_COLABORADOR}    Akemi
 ${CARGO_COLABORADOR}    Desenvolvedora
 ${IMAGEM_COLABORADOR}    https://picsum.photos/200/300
 
+${MSG_TELA_INICIAL}    Preencha os dados para criar o card do colaborador
+
 *** Keywords ***
 Abrir a aplicação Organo no navegador
     [Documentation]    Abre a aplicação no navegador
@@ -21,7 +23,7 @@ Abrir a aplicação Organo no navegador
 Verificar se a aplicação Organo foi carregada corretamente
     [Documentation]    Verifica se a aplicação Organo foi carregada corretamente
 
-    Validar que a página contém o texto    Preencha os dados para criar o card do colaborador
+    Validar que a página contém o texto    ${MSG_TELA_INICIAL}
 
 
 Preencher os campos do formulário na página inicial da aplicação Organo
