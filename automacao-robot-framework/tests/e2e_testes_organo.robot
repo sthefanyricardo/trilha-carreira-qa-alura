@@ -1,5 +1,4 @@
 *** Settings ***
-
 Resource    ../resource/kws/e2e_testes_organo.resource
 
 Test Setup    Abrir a aplicação Organo no navegador
