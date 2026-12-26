@@ -86,10 +86,10 @@ Preencher campos de texto do formulário
 
 
 Selecionar o time "${time_especificado}" na lista de opções do formulário
-    [Documentation]    Seleciona o time por meio do mapeamento de locators do Page Object
+    [Documentation]    Formata o locator do time e seleciona a opção no formulário
     Validar que o elemento está visível na página    ${CAMPO_TIME}
 
-    ${LOCATOR_TIME}    Get From Dictionary    ${TIME_OPTION_LOCATORS}    ${time_especificado}
+    ${LOCATOR_TIME}    Format String    ${OPCOES_SELECAO}    OPCOES=${time_especificado}
 
     Click Element    ${CAMPO_TIME}
     Click Element    ${LOCATOR_TIME}
@@ -148,7 +148,9 @@ Preencher formulário com dados fictícios
 
 Então os "${quant_cards}" cards serão exibidos na seção do time "${time_especificado}"
     [Documentation]    Verifica a quantidade de cards na seção do time informado
-    ${TOTAL_CARDS}    Get Element Count    ${LOCALIZADOR_CARDS}
+    ${LOCATOR_CARDS}    Format String    ${LOCALIZADOR_CARDS}    time_especificado=${time_especificado}
+
+    ${TOTAL_CARDS}    Get Element Count    ${LOCATOR_CARDS}
 
     Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_cards}
 

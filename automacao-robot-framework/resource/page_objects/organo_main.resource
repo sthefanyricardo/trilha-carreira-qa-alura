@@ -14,6 +14,6 @@ ${MSG_ERRO_NOME}       O campo nome deve ser preenchido
 ${MSG_ERRO_CARGO}      O campo cargo deve ser preenchido
 ${MSG_ERRO_TIME}       Selecione um time para essa pessoa
 
-${OPCOES_SELECAO}    //option[contains(.,'{OPCOES}')]
+${OPCOES_SELECAO}       //option[contains(.,'{OPCOES}')]
 
 ${LOCALIZADOR_CARDS}    xpath://section[@class='time'][.//h3[normalize-space(.)='{time_especificado}']]//div[@class='colaborador']
