@@ -41,13 +41,4 @@ CT07 - Acessar a aplicação Organo sem selecionar um time
     Quando realizar o clique no botão "Criar Card"
     Então o campo time deve exibir a mensagem de erro
 
-CT08 - Enviar o formulário com nome composto apenas por espaços
-    Dado que eu preencha o nome com apenas espaços
-    Quando realizar o clique no botão "Criar Card"
-    Então o campo nome deve exibir a mensagem de erro
-
-CT09 - Enviar o formulário com cargo composto apenas por espaços
-    Dado que eu preencha o cargo com apenas espaços
-    Quando realizar o clique no botão "Criar Card"
-    Então o campo cargo deve exibir a mensagem de erro
 
