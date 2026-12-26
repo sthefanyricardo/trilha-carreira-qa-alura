@@ -28,7 +28,7 @@ A formação cobre desde os fundamentos teóricos de Garantia de Qualidade (*Qua
 ### 04. Mão no código e automação nos testes
 
 * [ ] **[Cypress: automatizando testes E2E](https://cursos.alura.com.br/app/course/cypress-automatizando-testes-e2e) — (em andamento)**
-* [x] Robot Framework: automatizando testes no padrão BDD — ([Certificado](https://cursos.alura.com.br/app/course/robot-framework-testes-padrao-bdd))
+* [x] [Robot Framework: automatizando testes no padrão BDD](https://cursos.alura.com.br/app/course/robot-framework-testes-padrao-bdd) — ([Certificado](https://cursos.alura.com.br/certificate/8fed25eb-8575-4c81-90de-3ff687489efd))
 
 ## Sequenciamento Sugerido de Estudos em QA
 
