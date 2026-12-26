@@ -52,9 +52,15 @@ CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário
     Quando realizar o clique no botão "Criar Card"
     Então será exibida uma mensagem de erro na lista de opções de time
 
-CT08 - Acessar a aplicação Organo e criar mais de um card no mesmo time com sucesso
+CT08 - Acessar a aplicação Organo e criar mais de um card no time Programação com sucesso
     [Documentation]    Cria três cards no time Programação e verifica se todos aparecem na seção do time
     Dado que eu esteja na aplicação Organo e valido a página inicial
     Quando criar "3" cards no time "Programação"
     Então os "3" cards serão exibidos na seção do time "Programação"
+
+CT09 - Acessar a aplicação Organo e criar mais de um card no time Front-End com sucesso
+    [Documentation]    Cria dois cards no time Front-End e verifica a quantidade na seção correta
+    Dado que eu esteja na aplicação Organo e valido a página inicial
+    Quando criar "2" cards no time "Front-End"
+    Então os "2" cards serão exibidos na seção do time "Front-End"
 
