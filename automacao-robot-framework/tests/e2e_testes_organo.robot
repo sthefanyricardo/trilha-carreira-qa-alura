@@ -23,7 +23,7 @@ CT03 - Acessar a aplicação Organo e preencher o formulário incorretamente
     Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
 
 CT04 - Acessar a aplicação Organo e preencher o formulário sem imagem
-    Dado que eu esteja na aplicação Organo e preencha os campos obrigatórios do formulario
+    Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatórios do formulario
     Quando realizar o clique no botão "Criar Card"
     Então um card será criado no time esperado
 

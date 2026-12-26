@@ -41,7 +41,7 @@ Dado que eu esteja na aplicação Organo e não preencho os campos do formulári
     [Documentation]    Mantém os campos obrigatórios vazios para testar as validações
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
-Dado que eu esteja na aplicação Organo e preencha os campos obrigatórios do formulario
+Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatórios do formulario
     [Documentation]    Preenche os campos obrigatórios e deixa a imagem vazia
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
     Validar que o elemento está visível na página    ${CAMPO_NOME}
