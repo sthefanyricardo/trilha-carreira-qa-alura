@@ -5,6 +5,7 @@ Resource    ../resource/kws/primeiro_teste.resource
 Test Setup    Abrir a aplicação Organo no navegador
 Test Teardown    Fechar o navegador
 
+
 *** Test Cases ***
 
 CT01 - Acessar a aplicação Organo
@@ -17,6 +18,7 @@ CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso
     Então um card será criado no time esperado
 
 CT03 - Acessar a aplicação Organo e preencher o formulário incorretamente
-    Dado que eu esteja na aplicação Organo e preencha os campos do formulário incorretamente
+    Dado que eu esteja na aplicação Organo e não preencho os campos do formulário
     Quando realizar o clique no botão "Criar Card"
-    Então uma mensagem de erro será exibida informando quais os campos obrigatórios devem ser preenchidos
+    Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
+
