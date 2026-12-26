@@ -11,7 +11,7 @@ CT01 - Acessar a aplicação Organo
 
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
-CT02 - Avessar a aplicação Organo e preencher o formulário
+CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso
     Dado que eu esteja na aplicação Organo e preencha os campos do formulário
     Quando realizar o clique no botão "Criar Card"
     Então um card será criado no time esperado
