@@ -2,8 +2,7 @@
 Resource    ../common/variables.resource
 Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
-
-Variables   ../utils/variables/variaveis_primeiro_teste.resource
+Resource    ../utils/variables/variaveis_primeiro_teste.resource
 
 
 *** Keywords ***
