@@ -37,3 +37,19 @@ Quando realizar o clique no botão "Criar Card"
 Então um card será criado no time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
 
+Dado que eu esteja na aplicação Organo e não preencho os campos do formulário
+    [Documentation]    Mantém os campos obrigatórios vazios para testar as validações
+    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+
+Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
+    Validar que o elemento está visível na página    ${ERRO_CAMPO_NOME}
+
+    Element Text Should Be    ${ERRO_CAMPO_NOME}    ${MSG_ERRO_NOME}
+
+    Validar que o elemento está visível na página    ${ERRO_CAMPO_CARGO}
+
+    Element Text Should Be    ${ERRO_CAMPO_CARGO}    ${MSG_ERRO_CARGO}
+
+    Validar que o elemento está visível na página    ${ERRO_CAMPO_TIME}
+
+    Element Text Should Be    ${ERRO_CAMPO_TIME}    ${MSG_ERRO_TIME}
