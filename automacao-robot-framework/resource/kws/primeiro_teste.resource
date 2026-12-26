@@ -7,6 +7,10 @@ Resource    ../common/keywords.resource
 ${URL}    http://localhost:3000
 ${BROWSER}    Chrome
 
+${NOME_COLABORADOR}    Akemi
+${CARGO_COLABORADOR}    Desenvolvedora
+${IMAGEM_COLABORADOR}    https://picsum.photos/200/300
+
 *** Keywords ***
 Abrir a aplicação Organo no navegador
     [Documentation]    Abre a aplicação no navegador
@@ -23,11 +27,13 @@ Verificar se a aplicação Organo foi carregada corretamente
 Preencher os campos do formulário na página inicial da aplicação Organo
     [Documentation]    Preenche os campos do formulário na aplicação Organo
     
+    Verificar se a aplicação Organo foi carregada corretamente
+
     Validar que o elemento está visível na página    id:form-nome
 
-    Input Text    id:form-nome      Akemi
-    Input Text    id:form-cargo     Desenvolvedora
-    Input Text    id:form-imagem    https://picsum.photos/200/300
+    Input Text    id:form-nome      ${NOME_COLABORADOR}
+    Input Text    id:form-cargo     ${CARGO_COLABORADOR}
+    Input Text    id:form-imagem    ${IMAGEM_COLABORADOR}
 
     Click Element    class:lista-suspensa
 
