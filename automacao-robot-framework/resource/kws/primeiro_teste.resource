@@ -9,7 +9,7 @@ ${URL}    http://localhost:3000
 ${BROWSER}    Chrome
 
 *** Keywords ***
-Abrir a aplicação no navegador
+Abrir a aplicação Organo no navegador
     [Documentation]    Abre a aplicação no navegador
     Abrir o navegador    ${BROWSER}
 
@@ -24,7 +24,7 @@ Verificar se a aplicação Organo foi carregada corretamente
 Preencher os campos do formulário
     [Documentation]    Preenche os campos do formulário na aplicação
 
-    Abrir a aplicação no navegador
+    Abrir a aplicação Organo no navegador
 
     Wait Until Element Is Visible    id:form-nome    timeout=10s
 
