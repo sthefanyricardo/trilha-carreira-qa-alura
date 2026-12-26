@@ -9,6 +9,7 @@ Projeto desenvolvido durante o curso **[Cypress: automatizando testes E2E](https
 * **Aplicação alvo:** Adopet
 
 ### Tópicos abordados
+
 1. **Criando testes com Cypress:** configuração do projeto, primeiro teste E2E e localização de elementos no Adopet.
 2. **Automatizando cenários de testes:** caminhos feliz e triste (cadastro e login), seletores, atributos, `get` e `contains`.
 3. **Gerando documentação e comandos para testes:** execução em modo *headless*, relatórios com Mochawesome, Cypress Cloud e comandos personalizados.
@@ -33,10 +34,13 @@ npm install cypress --save-dev
 ## Como Executar
 
 * **Modo interativo (interface gráfica do Cypress):**
+
   ```powershell
   npx cypress open
   ```
+
 * **Modo headless (linha de comando):**
+
   ```powershell
   npx cypress run
   ```
@@ -49,4 +53,4 @@ automacao-cypress/
 └── README.md
 ```
 
-*(A estrutura será atualizada conforme a criação das specs, comandos personalizados, fixtures e relatórios ao longo das aulas.)*
+**(A estrutura será atualizada conforme a criação das specs, comandos personalizados, fixtures e relatórios ao longo das aulas.)**
