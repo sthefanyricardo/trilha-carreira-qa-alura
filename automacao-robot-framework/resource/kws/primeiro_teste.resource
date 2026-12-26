@@ -37,6 +37,3 @@ E clique no botão Criar Card
 Então identificar o card no time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
 
-Dado que eu acesse o Organo
-    Abrir a aplicação Organo no navegador
-
