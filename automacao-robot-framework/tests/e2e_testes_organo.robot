@@ -9,7 +9,6 @@ Test Teardown    Fechar o navegador
 *** Test Cases ***
 
 CT01 - Acessar a aplicação Organo
-
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
 CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso
