@@ -21,3 +21,5 @@ ${DEVOPS}    //option[contains(.,'Devops')]
 ${UX}    //option[contains(.,'UX e Design')]
 ${MOBILE}    //option[contains(.,'Mobile')]
 ${INOVACAO}    //option[contains(.,'Inovação e Gestão')]
+
+${CARDS_PROGRAMACAO}    xpath://section[@class='time'][.//h3[normalize-space(.)='Programação']]//div[@class='colaborador']
