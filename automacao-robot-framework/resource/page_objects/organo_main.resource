@@ -16,4 +16,4 @@ ${MSG_ERRO_TIME}        Selecione um time para essa pessoa
 
 ${OPCOES_SELECAO}       //option[contains(.,'{OPCOES}')]
 
-${LOCALIZADOR_CARDS}    xpath://section[@class='time'][.//h3[normalize-space(.)='{time_especificado}']]//div[@class='colaborador']
+${LOCALIZADOR_CARDS}    xpath://section[contains(concat(' ',normalize-space(@class),' '),' time ')][.//h3[normalize-space(.)='{time_especificado}']]//div[contains(concat(' ',normalize-space(@class),' '),' colaboradores ')]/div[contains(concat(' ',normalize-space(@class),' '),' colaborador ')]
