@@ -125,7 +125,7 @@ Validar mensagem de erro de campo obrigatório
     Element Text Should Be    ${LOCATOR}    ${MENSAGEM}
 
 Quando criar "${quant_func}" cards no time Programação
-    [Documentation]    Gera dados fictícios e envia o formulário três vezes para o time Programação
+    [Documentation]    Gera dados fictícios e cria a quantidade informada de cards no time Programação
     FOR    ${INDICE}    IN RANGE    ${quant_func}
         Preencher formulário com dados fictícios
         Selecionar o time Programação
@@ -141,7 +141,7 @@ Preencher formulário com dados fictícios
     Preencher campos de texto do formulário    ${NOME}    ${CARGO}    ${IMAGEM}
 
 
-Então os 3 cards serão exibidos na seção do time Programação
-    [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
+Então os ${quant_func} cards serão exibidos na seção do time Programação
+    [Documentation]    Verifica se a quantidade informada de cards está visível no time Programação
     ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
-    Should Be Equal As Integers    ${TOTAL_CARDS}    3
+    Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_func}
