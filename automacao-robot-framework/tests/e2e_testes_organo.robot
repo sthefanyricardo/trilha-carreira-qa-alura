@@ -26,17 +26,17 @@ CT04 - Acessar a aplicação Organo e preencher somente os campos obrigatórios 
     Quando realizar o clique no botão "Criar Card"
     Então um card será criado no time esperado
 
-CT05 - Acessar a aplicação Organo sem preencher o nome
+CT05 - Acessar a aplicação Organo sem preencher o campo nome no formulário
     Dado que eu preencha os campos obrigatórios exceto o nome
     Quando realizar o clique no botão "Criar Card"
     Então o campo nome deve exibir a mensagem de erro
 
-CT06 - Acessar a aplicação Organo sem preencher o cargo
+CT06 - Acessar a aplicação Organo sem preencher o campo cargo no formulário
     Dado que eu preencha os campos obrigatórios exceto o cargo
     Quando realizar o clique no botão "Criar Card"
     Então o campo cargo deve exibir a mensagem de erro
 
-CT07 - Acessar a aplicação Organo sem selecionar um time
+CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário
     Dado que eu preencha os campos obrigatórios exceto o time
     Quando realizar o clique no botão "Criar Card"
     Então o campo time deve exibir a mensagem de erro
