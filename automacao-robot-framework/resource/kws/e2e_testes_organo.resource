@@ -141,7 +141,7 @@ Preencher formulário com dados fictícios
     [Documentation]    Gera nome, cargo e imagem fictícios com locale brasileiro
     ${NOME}    FakerLibrary.First Name
     ${CARGO}    FakerLibrary.Job
-    ${IMAGEM}    FakerLibrary.Image Url
+    ${IMAGEM}    FakerLibrary.Image Url    width=100    height=100
 
     Preencher campos de texto do formulário    ${NOME}    ${CARGO}    ${IMAGEM}
 
