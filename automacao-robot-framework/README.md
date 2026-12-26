@@ -81,3 +81,10 @@ automacao-robot-framework/
 ├── requirements.txt                     # Dependências Python da suíte
 └── README.md                            # Documentação do projeto de automação
 ```
+
+## Certificado
+
+- **Curso:** [Robot Framework: automatizando testes no padrão BDD — Alura](https://cursos.alura.com.br/user/sthefany-ricardo/course/robot-framework-testes-padrao-bdd/certificate)
+- **Carga horária:** 8 horas
+- **Concluído em:** 26 de dezembro de 2026
+- **Validação oficial:** [Certificado Alura](https://cursos.alura.com.br/certificate/8fed25eb-8575-4c81-90de-3ff687489efd)
