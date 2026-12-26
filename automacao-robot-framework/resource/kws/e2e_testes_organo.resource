@@ -13,23 +13,16 @@ Abrir a aplicação Organo no navegador
 
 Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
     [Documentation]    Verifica se a aplicação Organo foi carregada corretamente
-
     Validar que a página contém o texto    ${MSG_TELA_INICIAL}
 
 
 Dado que eu esteja na aplicação Organo e preencha os campos do formulário
     [Documentation]    Preenche os campos do formulário na aplicação Organo
-    
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
-    Validar que o elemento está visível na página    ${CAMPO_NOME}
+    Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
 
-    Input Text    ${CAMPO_NOME}      ${NOME_COLABORADOR}
-    Input Text    ${CAMPO_CARGO}     ${CARGO_COLABORADOR}
-    Input Text    ${CAMPO_IMAGEM}    ${IMAGEM_COLABORADOR}
-
-    Click Element    ${CAMPO_TIME}
-    Click Element    ${PROGRAMACAO}
+    Selecionar o time Programação
 
 
 Quando realizar o clique no botão "Criar Card"
@@ -49,43 +42,52 @@ Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatór
     [Documentation]    Preenche os campos obrigatórios e deixa a imagem vazia
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
-    Validar que o elemento está visível na página    ${CAMPO_NOME}
+    Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${EMPTY}
 
-    Input Text    ${CAMPO_NOME}      ${NOME_COLABORADOR}
-    Input Text    ${CAMPO_CARGO}     ${CARGO_COLABORADOR}
-    Click Element    ${CAMPO_TIME}
-    Click Element    ${PROGRAMACAO}
+    Selecionar o time Programação
 
 
 Dado que eu preencha os campos obrigatórios exceto o nome
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
-    Input Text    ${CAMPO_CARGO}     ${CARGO_COLABORADOR}
-    Input Text    ${CAMPO_IMAGEM}    ${IMAGEM_COLABORADOR}
-    Click Element    ${CAMPO_TIME}
-    Click Element    ${PROGRAMACAO}
+    Preencher campos de texto do formulário    ${EMPTY}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
+
+    Selecionar o time Programação
 
 
 Dado que eu preencha os campos obrigatórios exceto o cargo
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
-    Input Text    ${CAMPO_NOME}      ${NOME_COLABORADOR}
-    Input Text    ${CAMPO_IMAGEM}    ${IMAGEM_COLABORADOR}
-    Click Element    ${CAMPO_TIME}
-    Click Element    ${PROGRAMACAO}
+    Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${EMPTY}    ${IMAGEM_COLABORADOR}
+
+    Selecionar o time Programação
 
 
 Dado que eu preencha os campos obrigatórios exceto o time
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
-    Input Text    ${CAMPO_NOME}      ${NOME_COLABORADOR}
-    Input Text    ${CAMPO_CARGO}     ${CARGO_COLABORADOR}
-    Input Text    ${CAMPO_IMAGEM}    ${IMAGEM_COLABORADOR}
+    Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
+
+
+Preencher campos de texto do formulário
+    [Arguments]    ${NOME}    ${CARGO}    ${IMAGEM}
+    Validar que o elemento está visível na página    ${CAMPO_NOME}
+
+    Input Text    ${CAMPO_NOME}      ${NOME}
+    Input Text    ${CAMPO_CARGO}     ${CARGO}
+    Input Text    ${CAMPO_IMAGEM}    ${IMAGEM}
+
+
+Selecionar o time Programação
+    Click Element    ${CAMPO_TIME}
+    Click Element    ${PROGRAMACAO}
 
 
 Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
     Então o campo nome deve exibir a mensagem de erro
+
     Então o campo cargo deve exibir a mensagem de erro
+
     Então o campo time deve exibir a mensagem de erro
 
 
@@ -104,5 +106,6 @@ Então o campo time deve exibir a mensagem de erro
 Validar mensagem de erro de campo obrigatório
     [Arguments]    ${LOCATOR}    ${MENSAGEM}
     Validar que o elemento está visível na página    ${LOCATOR}
+
     Element Text Should Be    ${LOCATOR}    ${MENSAGEM}
 
