@@ -12,6 +12,6 @@ CT01 - Acessar a aplicação Organo
     Verificar se a aplicação Organo foi carregada corretamente
 
 CT02 - Avessar a aplicação Organo e preencher o formulário
-    E preencha os campos do formulário
-    E clique no botão Criar Card
-    Então identificar o card no time esperado
+    Dado que eu esteja na aplicação Organo e preencha os campos do formulário
+    Quando realizar o clique no botão "Criar Card"
+    Então um card será criado no time esperado

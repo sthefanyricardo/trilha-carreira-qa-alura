@@ -17,7 +17,7 @@ Verificar se a aplicação Organo foi carregada corretamente
     Validar que a página contém o texto    ${MSG_TELA_INICIAL}
 
 
-E preencha os campos do formulário
+Dado que eu esteja na aplicação Organo e preencha os campos do formulário
     [Documentation]    Preenche os campos do formulário na aplicação Organo
     
     Verificar se a aplicação Organo foi carregada corretamente
@@ -31,9 +31,9 @@ E preencha os campos do formulário
     Click Element    ${CAMPO_TIME}
     Click Element    ${PROGRAMACAO}
 
-E clique no botão Criar Card
+Quando realizar o clique no botão "Criar Card"
     Click Element    ${CAMPO_CARD}
 
-Então identificar o card no time esperado
+Então um card será criado no time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
 
