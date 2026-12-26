@@ -1,3 +1,4 @@
 *** Settings ***
 
-Resource    ../utils/variables/variaveis_globais.resource
+Resource    ../utils/kws_shared/setup.resource
+Resource    ../utils/kws_shared/teardown.resource
