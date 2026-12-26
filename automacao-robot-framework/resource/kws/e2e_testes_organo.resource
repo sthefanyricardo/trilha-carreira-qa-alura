@@ -154,3 +154,20 @@ Então os "${quant_cards}" cards serão exibidos na seção do time "${time_espe
 
     Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_cards}
 
+
+Quando criar um card em cada time disponível
+    [Documentation]    Cria um card em cada time da lista do Page Object
+    FOR    ${INDICE}    ${TIME}    IN ENUMERATE    @{TIMES_DISPONIVEIS}
+        Log    Criando o card ${INDICE} no time ${TIME}
+        Preencher formulário com dados fictícios
+        Selecionar o time "${TIME}" na lista de opções do formulário
+        Quando realizar o clique no botão "Criar Card"
+    END
+
+
+Então cada time terá um card
+    [Documentation]    Verifica se cada time recebeu exatamente um card
+    FOR    ${INDICE}    ${TIME}    IN ENUMERATE    @{TIMES_DISPONIVEIS}
+        Então os "1" cards serão exibidos na seção do time "${TIME}"
+    END
+

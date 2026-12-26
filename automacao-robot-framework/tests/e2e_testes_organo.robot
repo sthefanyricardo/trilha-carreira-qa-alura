@@ -64,3 +64,9 @@ CT09 - Acessar a aplicação Organo e criar mais de um card no time Front-End co
     Quando criar "2" cards no time "Front-End"
     Então os "2" cards serão exibidos na seção do time "Front-End"
 
+CT10 - Criar um card para cada time
+    [Documentation]    Cria um card para cada time disponível e verifica a quantidade em cada seção
+    Dado que eu esteja na aplicação Organo e valido a página inicial
+    Quando criar um card em cada time disponível
+    Então cada time terá um card
+
