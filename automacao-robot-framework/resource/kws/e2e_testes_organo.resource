@@ -29,7 +29,7 @@ Quando realizar o clique no botão "Criar Card"
     Click Element    ${CAMPO_CARD}
 
 
-Então um card será criado no time esperado
+Então um card será criado na seção do time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
 
 
@@ -63,7 +63,7 @@ Dado que eu preencha os campos obrigatórios exceto o cargo
     Selecionar o time Programação
 
 
-Dado que eu preencha os campos obrigatórios exceto o time
+Dado que eu preencha os campos obrigatórios no formulário e não selecione um time na lista de opções
     Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
@@ -84,22 +84,22 @@ Selecionar o time Programação
 
 
 Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
-    Então o campo nome deve exibir a mensagem de erro
+    Então será exibida uma mensagem de erro no campo nome
 
-    Então o campo cargo deve exibir a mensagem de erro
+    Então será exibida uma mensagem de erro no campo cargo
 
-    Então o campo time deve exibir a mensagem de erro
+    Então será exibida uma mensagem de erro na lista de opções de time
 
 
-Então o campo nome deve exibir a mensagem de erro
+Então será exibida uma mensagem de erro no campo nome
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_NOME}    ${MSG_ERRO_NOME}
 
 
-Então o campo cargo deve exibir a mensagem de erro
+Então será exibida uma mensagem de erro no campo cargo
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_CARGO}    ${MSG_ERRO_CARGO}
 
 
-Então o campo time deve exibir a mensagem de erro
+Então será exibida uma mensagem de erro na lista de opções de time
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_TIME}    ${MSG_ERRO_TIME}
 
 
