@@ -86,13 +86,13 @@ Preencher campos de texto do formulário
 
 
 Selecionar o time "${time_especificado}" na lista de opções do formulário
-    [Documentation]    Seleciona um time na lista de opções do formulário
+    [Documentation]    Seleciona o time por meio do mapeamento de locators do Page Object
     Validar que o elemento está visível na página    ${CAMPO_TIME}
 
-    Click Element    ${CAMPO_TIME}
+    ${LOCATOR_TIME}    Get From Dictionary    ${TIME_OPTION_LOCATORS}    ${time_especificado}
 
-    Click Element    ${time_especificado}
-    
+    Click Element    ${CAMPO_TIME}
+    Click Element    ${LOCATOR_TIME}
 
 Então uma mensagem de erro será exibida informando quais são os campos obrigatórios
     [Documentation]    Verifica se a mensagem de erro é exibida informando quais são os campos obrigatórios
@@ -127,7 +127,7 @@ Validar mensagem de erro de campo obrigatório
 
 
 Quando criar "${quant_func}" cards no time "${time_especificado}"
-    [Documentation]    Cria a quantidade de cards informada no time Programação
+    [Documentation]    Cria a quantidade de cards informada no time selecionado
     FOR    ${INDICE}    IN RANGE    ${quant_func}
         Preencher formulário com dados fictícios
 
@@ -147,8 +147,8 @@ Preencher formulário com dados fictícios
 
 
 Então os "${quant_cards}" cards serão exibidos na seção do time "${time_especificado}"
-    [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
-    ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
+    [Documentation]    Verifica a quantidade de cards na seção do time informado
+    ${TOTAL_CARDS}    Get Element Count    ${LOCALIZADOR_CARDS}
 
     Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_cards}
 
