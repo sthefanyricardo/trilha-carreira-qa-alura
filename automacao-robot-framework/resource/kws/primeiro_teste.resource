@@ -8,9 +8,8 @@ Resource    ../utils/variables/variaveis_primeiro_teste.resource
 *** Keywords ***
 Abrir a aplicação Organo no navegador
     [Documentation]    Abre a aplicação no navegador
-    Abrir o navegador    ${BROWSER}
+    Abrir o navegador e acessar a url    ${BROWSER}    ${URL}
 
-    Ir para a url    ${URL}
 
 Verificar se a aplicação Organo foi carregada corretamente
     [Documentation]    Verifica se a aplicação Organo foi carregada corretamente
