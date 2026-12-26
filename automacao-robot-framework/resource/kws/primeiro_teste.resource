@@ -18,6 +18,7 @@ Abrir a aplicação no navegador
 
 
 Preencher os campos do formulário
+    [Documentation]    Preenche os campos do formulário
     Open Browser    ${URL}    ${BROWSER}
 
     Wait Until Element Is Visible    id:form-nome    timeout=10s
