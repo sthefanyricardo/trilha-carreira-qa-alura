@@ -125,6 +125,7 @@ Validar mensagem de erro de campo obrigatório
 
     Element Text Should Be    ${LOCATOR}    ${MENSAGEM}
 
+
 Quando criar "${quant_func}" cards no time "${time_especificado}"
     [Documentation]    Cria a quantidade de cards informada no time Programação
     FOR    ${INDICE}    IN RANGE    ${quant_func}
@@ -145,9 +146,9 @@ Preencher formulário com dados fictícios
     Preencher campos de texto do formulário    ${NOME}    ${CARGO}    ${IMAGEM}
 
 
-
 Então os "${quant_cards}" cards serão exibidos na seção do time "${time_especificado}"
     [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
     ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
 
     Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_cards}
+
