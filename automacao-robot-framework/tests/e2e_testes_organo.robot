@@ -9,7 +9,7 @@ Test Teardown    Fechar o navegador
 
 CT01 - Acessar a aplicação Organo
     [Documentation]    Acessa a aplicação Organo e verifica se a página inicial foi carregada corretamente    
-    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo e valido a página inicial
 
 CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso
     [Documentation]    Acessa a aplicação Organo, preenche o formulário e verifica se o card foi criado na seção do time esperado
@@ -51,4 +51,10 @@ CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário
     Dado que eu preencha os campos obrigatórios no formulário e não selecione um time na lista de opções
     Quando realizar o clique no botão "Criar Card"
     Então será exibida uma mensagem de erro na lista de opções de time
+
+CT08 - Acessar a aplicação Organo e criar mais de um card no mesmo time com sucesso
+    [Documentation]    Cria três cards no time Programação e verifica se todos aparecem na seção do time
+    Dado que eu esteja na aplicação Organo e valido a página inicial
+    Quando criar 3 cards no time Programação
+    Então os 3 cards serão exibidos na seção do time Programação
 

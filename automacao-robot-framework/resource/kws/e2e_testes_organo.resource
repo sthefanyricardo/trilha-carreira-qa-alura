@@ -12,14 +12,14 @@ Abrir a aplicação Organo no navegador
     Abrir o navegador e acessar a url    ${BROWSER}    ${URL}
 
 
-Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+Dado que eu esteja na aplicação Organo e valido a página inicial
     [Documentation]    Verifica se a aplicação Organo foi carregada corretamente
     Validar que a página contém o texto    ${MSG_TELA_INICIAL}
 
 
 Dado que eu esteja na aplicação Organo e preencha os campos do formulário
     [Documentation]    Preenche os campos do formulário na aplicação Organo
-    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo e valido a página inicial
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
 
@@ -36,14 +36,28 @@ Então um card será criado na seção do time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
 
 
+Quando criar 3 cards no time Programação
+    [Documentation]    Preenche e envia o formulário três vezes para o time Programação
+    FOR    ${INDICE}    IN RANGE    3
+        Dado que eu esteja na aplicação Organo e preencha os campos do formulário
+        Quando realizar o clique no botão "Criar Card"
+    END
+
+
+Então os 3 cards serão exibidos na seção do time Programação
+    [Documentation]    Verifica se três cards estão visíveis na seção do time Programação
+    ${TOTAL_CARDS}    Get Element Count    ${CARDS_PROGRAMACAO}
+    Should Be Equal As Integers    ${TOTAL_CARDS}    3
+
+
 Dado que eu esteja na aplicação Organo e não preencho os campos do formulário
     [Documentation]    Mantém os campos obrigatórios vazios para testar as validações
-    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo e valido a página inicial
 
 
 Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatórios do formulario
     [Documentation]    Preenche os campos obrigatórios e deixa a imagem vazia
-    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo e valido a página inicial
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${EMPTY}
 
@@ -52,7 +66,7 @@ Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatór
 
 Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
     [Documentation]    Preenche os campos obrigatórios no formulário exceto o campo nome
-    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo e valido a página inicial
 
     Preencher campos de texto do formulário    ${EMPTY}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
 
@@ -61,7 +75,7 @@ Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome
 
 Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
     [Documentation]    Preenche os campos obrigatórios no formulário exceto o campo cargo
-    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo e valido a página inicial
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${EMPTY}    ${IMAGEM_COLABORADOR}
 
@@ -70,7 +84,7 @@ Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo
 
 Dado que eu preencha os campos obrigatórios no formulário e não selecione um time na lista de opções
     [Documentation]    Preenche os campos obrigatórios no formulário e não seleciona um time na lista de opções
-    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo e valido a página inicial
 
     Preencher campos de texto do formulário    ${NOME_COLABORADOR}    ${CARGO_COLABORADOR}    ${IMAGEM_COLABORADOR}
 
