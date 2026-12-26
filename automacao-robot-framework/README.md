@@ -49,9 +49,9 @@ Abra `report.html` ou `log.html` no navegador para consultar a execução. A pas
 ## Testes atuais
 
 - **CT01 - Acessar a página de cadastro:** abre o Organo e verifica se o formulário foi carregado.
-- **CT02 - Preencher os campos do formulário:** informa nome, cargo e imagem e seleciona o time Programação.
+- **CT02 - Preencher os campos do formulário:** informa nome, cargo e imagem, seleciona o time Programação, envia o formulário e verifica se o card está visível.
 
-O navegador é fechado ao final de cada teste. No momento, o CT02 preenche os campos e seleciona o time; o envio do formulário e a verificação do card ainda não fazem parte do fluxo automatizado.
+O navegador é fechado ao final de cada teste. O CT02 inclui pausas de 10 e 5 segundos para facilitar a observação manual das etapas no navegador.
 
 ## Estrutura
 
