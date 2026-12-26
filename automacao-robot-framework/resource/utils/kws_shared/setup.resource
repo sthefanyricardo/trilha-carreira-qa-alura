@@ -3,13 +3,18 @@ Resource    ../../common/variables.resource
 Resource    ../../common/libraries.resource
 
 *** Keywords ***
-Abrir o Organo no navegador
-    Open Browser    ${URL}    ${BROWSER}
+Abrir o navegador
+    [Documentation]    Abre o navegador
+    [Arguments]    ${BROWSER}
+    Open Browser    ${BROWSER}
 
-    Wait Until Page Contains    Preencha os dados para criar o card do colaborador    timeout=10s
-
+Ir para a url
+    [Documentation]    Acessa a url informada
+    [Arguments]    ${URL}
+    Go To    ${URL}
 
 Preencher os campos do formulário
+    [Documentation]    Preenche os campos do formulário
     Open Browser    ${URL}    ${BROWSER}
 
     Wait Until Element Is Visible    id:form-nome    timeout=10s
