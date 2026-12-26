@@ -56,6 +56,7 @@ Abra `report.html` ou `log.html` no navegador para consultar a execução. A pas
 - **CT06 - Acessar a aplicação Organo sem preencher o campo cargo no formulário:** deixa cargo vazio e verifica a mensagem de erro correspondente.
 - **CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário:** não seleciona um time e verifica a mensagem de erro correspondente.
 - **CT08 - Criar mais de um card no mesmo time:** gera nome, cargo e imagem fictícios com a FakerLibrary em locale brasileiro, envia o formulário três vezes e verifica se os cards aparecem na seção do time Programação.
+- **CT09 - Criar uma quantidade diferente de cards em outro time:** envia o formulário duas vezes com dados fictícios e verifica se os cards aparecem na seção Front-End.
 
 Os passos em estilo BDD são definidos como keywords em `resource/kws/e2e_testes_organo.resource` e organizados por caso em `tests/e2e_testes_organo.robot`. O preenchimento dos campos de texto é centralizado em uma keyword reutilizável que recebe nome, cargo e imagem; a seleção do time Programação também é encapsulada em uma keyword própria. A FakerLibrary é configurada com `locale=pt_BR` em `resource/common/libraries.resource` e fornece os dados fictícios do CT08. A configuração de navegador e os dados fixos de teste ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`; os localizadores dos campos, botão e opções de time ficam em `resource/page_objects/organo_main.resource`. O setup abre a aplicação e o teardown fecha o navegador para cada teste.
 
