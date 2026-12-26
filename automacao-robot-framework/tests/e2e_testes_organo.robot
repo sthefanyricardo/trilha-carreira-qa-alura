@@ -1,6 +1,6 @@
 *** Settings ***
 
-Resource    ../resource/kws/primeiro_teste.resource
+Resource    ../resource/kws/e2e_testes_organo.resource
 
 Test Setup    Abrir a aplicação Organo no navegador
 Test Teardown    Fechar o navegador
