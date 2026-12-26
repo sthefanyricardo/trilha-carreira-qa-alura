@@ -43,11 +43,17 @@ A formação cobre desde os fundamentos teóricos de Garantia de Qualidade (*Qua
 
 ```text
 trilha-carreira-qa-alura/
-├── automacao-robot-framework/   # Testes automatizados com Robot Framework + SeleniumLibrary (BDD)
-│   └── primeiro_teste.robot
-├── organo/                      # Aplicação React (Organo) usada como ambiente alvo dos testes
+├── automacao-robot-framework/           # Testes E2E com Robot Framework + SeleniumLibrary (BDD)
+│   ├── tests/
+│   │   └── e2e_testes_organo.robot      # Cenários E2E (CT01 a CT10)
+│   ├── resource/                        # Keywords BDD, Page Objects, variáveis e utilitários
+│   ├── requirements.txt                 # Dependências Python do projeto
+│   └── README.md                        # Documentação detalhada da suíte de testes
+├── organo/                              # Aplicação React (Organo) usada como alvo dos testes
 └── README.md
 ```
+
+Para detalhes dos cenários automatizados e arquitetura da suíte, consulte [automacao-robot-framework/README.md](automacao-robot-framework/README.md).
 
 ---
 
@@ -58,11 +64,10 @@ trilha-carreira-qa-alura/
 * **Python 3** (com `pip` no `PATH`)
 * **Node.js** e **npm**
 * **Google Chrome** (ou Edge / Firefox)
-* Pacotes Python instalados:
+* Pacotes Python instalados (`robotframework`, `robotframework-seleniumlibrary` e `robotframework-faker`):
 
   ```bash
-  pip install robotframework
-  pip install --upgrade robotframework-seleniumlibrary
+  python -m pip install -r automacao-robot-framework/requirements.txt
   ```
 
 > **Nota sobre WebDrivers:** a partir do **Selenium 4.6+**, o **Selenium Manager** vem embutido na biblioteca e baixa/gerencia automaticamente o driver compatível com o navegador instalado (`chromedriver`, `msedgedriver` ou `geckodriver`), dispensando a instalação manual no `System32`.
@@ -85,7 +90,7 @@ Em outro terminal, acesse a pasta `automacao-robot-framework` e execute os teste
 
 ```bash
 cd automacao-robot-framework
-robot -d results primeiro_teste.robot
+robot -d results tests
 ```
 
-Os relatórios (`log.html`, `report.html` e `output.xml`) serão gerados na pasta `automacao-robot-framework/results/`.
+Os relatórios (`log.html`, `report.html`, `output.xml`) e as capturas de tela de evidência (`selenium-screenshot-*.png`) serão gerados na pasta `automacao-robot-framework/results/`.
