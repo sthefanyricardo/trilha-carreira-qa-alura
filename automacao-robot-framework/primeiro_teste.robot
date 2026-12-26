@@ -1,9 +1,5 @@
 *** Settings ***
-Library    SeleniumLibrary
-
-*** Variables ***
-${URL}        http://localhost:3000
-${BROWSER}    Chrome
+Resource    ./resource/main.resource
 
 *** Test Cases ***
 Abrir o Organo no navegador
