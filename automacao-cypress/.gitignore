@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Artefatos e relatórios gerados pelo Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+cypress/results/
+mochawesome-report/
+
+# Variáveis de ambiente e dados sensíveis
+cypress.env.json
+.env
