@@ -53,7 +53,7 @@ Abra `report.html` ou `log.html` no navegador para consultar a execução. A pas
 - **CT03 - Acessar a aplicação Organo e preencher o formulário incorretamente:** envia o formulário vazio e verifica as mensagens de obrigatoriedade para nome, cargo e time.
 - **CT04 - Acessar a aplicação Organo e preencher o formulário sem imagem:** preenche os campos obrigatórios, seleciona o time Programação, deixa a imagem vazia, envia o formulário e verifica se o card é criado.
 
-Os passos em estilo BDD são definidos como keywords em `resource/kws/primeiro_teste.resource` e organizados por caso em `tests/e2e_testes_organo.robot`. A configuração de navegador e os dados de teste ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`; os localizadores dos campos, botão e opções de time ficam em `resource/page_objects/organo_main.resource`. O setup abre a aplicação e o teardown fecha o navegador para cada teste.
+Os passos em estilo BDD são definidos como keywords em `resource/kws/e2e_testes_organo.resource` e organizados por caso em `tests/e2e_testes_organo.robot`. A configuração de navegador e os dados de teste ficam em `resource/utils/variables/variaveis_primeiro_teste.resource`; os localizadores dos campos, botão e opções de time ficam em `resource/page_objects/organo_main.resource`. O setup abre a aplicação e o teardown fecha o navegador para cada teste.
 
 ## Estrutura
 
@@ -64,7 +64,7 @@ automacao-robot-framework/
 ├── resource/
 │   ├── common/                          # Imports compartilhados
 │   ├── kws/
-│   │   └── primeiro_teste.resource      # Fluxos da aplicação Organo
+│   │   └── e2e_testes_organo.resource   # Fluxos da aplicação Organo
 │   ├── page_objects/
 │   │   └── organo_main.resource         # Localizadores dos elementos da página
 │   └── utils/
