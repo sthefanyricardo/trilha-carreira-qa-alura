@@ -11,7 +11,7 @@ Abrir a aplicação Organo no navegador
     Abrir o navegador e acessar a url    ${BROWSER}    ${URL}
 
 
-Verificar se a aplicação Organo foi carregada corretamente
+Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
     [Documentation]    Verifica se a aplicação Organo foi carregada corretamente
 
     Validar que a página contém o texto    ${MSG_TELA_INICIAL}
@@ -20,7 +20,7 @@ Verificar se a aplicação Organo foi carregada corretamente
 Dado que eu esteja na aplicação Organo e preencha os campos do formulário
     [Documentation]    Preenche os campos do formulário na aplicação Organo
     
-    Verificar se a aplicação Organo foi carregada corretamente
+    Dado que eu esteja na aplicação Organo posso verificar se a aplicação Organo foi carregada corretamente
 
     Validar que o elemento está visível na página    ${CAMPO_NOME}
 
