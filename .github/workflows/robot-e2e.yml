@@ -84,7 +84,7 @@ jobs:
           exit 1
 
       - name: Run E2E tests
-        run: xvfb-run -a -s "-screen 0 1920x1080x24" robot -d ./results/logs -v BROWSER:${{ inputs.browser }} -v URL:${{ inputs.base_url }} tests
+        run: robot -d ./results/logs -v BROWSER:${{ inputs.browser }} -v URL:${{ inputs.base_url }} -v HEADLESS:True tests
 
       - name: Publish test results
         uses: actions/upload-artifact@v7
