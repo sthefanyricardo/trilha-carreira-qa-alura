@@ -1,3 +1,0 @@
-*** Variables ***
-${TESTE}    TESTE
-
