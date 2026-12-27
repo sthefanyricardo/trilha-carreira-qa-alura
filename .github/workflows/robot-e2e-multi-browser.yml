@@ -1,0 +1,117 @@
+name: E2E Multi-Browser Tests - Robot Framework
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: 'URL da aplicação Organo (local ou ambiente publicado):'
+        required: true
+        default: 'http://localhost:3000'
+
+jobs:
+  tests:
+    name: Tests (${{ matrix.browser }})
+    timeout-minutes: 60
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chrome, firefox, edge]
+    defaults:
+      run:
+        working-directory: automacao-robot-framework
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: 'npm'
+          cache-dependency-path: organo/package-lock.json
+
+      - name: Install WebApp dependencies
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        working-directory: organo
+        run: npm install
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+          cache-dependency-path: automacao-robot-framework/requirements.txt
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run WebApp (Organo)
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        working-directory: organo
+        run: nohup npm start > organo.log 2>&1 &
+        env:
+          CI: false
+          BROWSER: none
+
+      - name: Wait for WebApp
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        working-directory: organo
+        run: |
+          for i in $(seq 1 60); do
+            if curl -sf "${{ inputs.base_url }}" > /dev/null; then
+              echo "Organo pronto em ${{ inputs.base_url }}"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "Timeout aguardando Organo em ${{ inputs.base_url }}"
+          cat organo.log || true
+          exit 1
+
+      - name: Run E2E tests
+        run: xvfb-run -a -s "-screen 0 1920x1080x24" robot -d ./results/logs -v BROWSER:${{ matrix.browser }} -v URL:${{ inputs.base_url }} tests
+
+      - name: Publish test results
+        uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: robot-tests-results-${{ matrix.browser }}
+          path: automacao-robot-framework/results/logs/
+
+  publish-pages:
+    name: Publish reports to GitHub Pages
+    needs: tests
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: robot-e2e-multi-browser
+      cancel-in-progress: false
+    steps:
+      - name: Download Robot reports
+        uses: actions/download-artifact@v8
+        with:
+          pattern: robot-tests-results-*
+          path: ./reports
+
+      - name: Organize report folders by browser
+        run: |
+          for b in chrome firefox edge; do
+            if [ -d "reports/robot-tests-results-$b" ]; then
+              mv "reports/robot-tests-results-$b" "reports/$b"
+            fi
+          done
+
+      - name: Publish reports to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./reports
+          destination_dir: robot
+          enable_jekyll: false
+          commit_message: "docs(pages): update Robot Framework multi-browser reports"

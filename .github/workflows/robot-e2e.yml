@@ -1,0 +1,104 @@
+name: E2E Tests - Robot Framework
+
+on:
+  workflow_dispatch:
+    inputs:
+      browser:
+        description: 'Escolha o navegador de sua preferência:'
+        type: choice
+        required: true
+        default: 'chrome'
+        options:
+          - chrome
+          - firefox
+          - edge
+      base_url:
+        description: 'URL da aplicação Organo (local ou ambiente publicado):'
+        required: true
+        default: 'http://localhost:3000'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robot-e2e-${{ inputs.browser }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    timeout-minutes: 60
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: automacao-robot-framework
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: 'npm'
+          cache-dependency-path: organo/package-lock.json
+
+      - name: Install WebApp dependencies
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        working-directory: organo
+        run: npm install
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+          cache-dependency-path: automacao-robot-framework/requirements.txt
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run WebApp (Organo)
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        working-directory: organo
+        run: nohup npm start > organo.log 2>&1 &
+        env:
+          CI: false
+          BROWSER: none
+
+      - name: Wait for WebApp
+        if: ${{ startsWith(inputs.base_url, 'http://localhost') || startsWith(inputs.base_url, 'http://127.0.0.1') }}
+        working-directory: organo
+        run: |
+          for i in $(seq 1 60); do
+            if curl -sf "${{ inputs.base_url }}" > /dev/null; then
+              echo "Organo pronto em ${{ inputs.base_url }}"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "Timeout aguardando Organo em ${{ inputs.base_url }}"
+          cat organo.log || true
+          exit 1
+
+      - name: Run E2E tests
+        run: xvfb-run -a -s "-screen 0 1920x1080x24" robot -d ./results/logs -v BROWSER:${{ inputs.browser }} -v URL:${{ inputs.base_url }} tests
+
+      - name: Publish test results
+        uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: robot-tests-results-${{ inputs.browser }}
+          path: automacao-robot-framework/results/logs/
+
+      - name: Publish report to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        if: ${{ !cancelled() }}
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./automacao-robot-framework/results/logs
+          destination_dir: robot/${{ inputs.browser }}
+          enable_jekyll: false
+          commit_message: "docs(pages): update Robot Framework report (${{ inputs.browser }})"
