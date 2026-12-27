@@ -3,3 +3,5 @@
 # others
 .playwright-mcp
 results/
+.github\workflows\cypress-e2e-multi-browser.yml
+.github\workflows\cypress-e2e.yml
