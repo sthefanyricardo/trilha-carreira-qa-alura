@@ -1,21 +1,37 @@
-1798356022827	geckodriver	INFO	Listening on 127.0.0.1:55813
-1798356022848	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... onette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofileDtsvwt"
-[3863] Sandbox: CanCreateUserNamespace() unshare(CLONE_NEWPID): EPERM
-1798356023305	Marionette	INFO	Marionette enabled
-1798356023420	Marionette	INFO	Listening on port 41153
-WebDriver BiDi listening on ws://127.0.0.1:43295
-Read port: 41153
-1798356023523	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1798356868508	geckodriver	INFO	Listening on 127.0.0.1:38079
+1798356868527	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... t=1080" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofilevzvfsd"
+[3452] Sandbox: CanCreateUserNamespace() unshare(CLONE_NEWPID): EPERM
+*** You are running in headless mode.
+1798356868764	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1798356868855	Marionette	INFO	Listening on port 35031
+WebDriver BiDi listening on ws://127.0.0.1:33397
+Read port: 35031
+1798356868965	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
 console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
 console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
 console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
 console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
-1798356030269	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
-TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:582:24
-TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:566:10
-waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:710:9
-maximizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:519:13
-maximizeWindow@chrome://remote/content/marionette/driver.sys.mjs:2503:31
-JavaScript error: moz-src:///toolkit/actors/SelectChild.sys.mjs, line 280: TypeError: InspectorUtils.setContentState: Argument 1 is not an object.
-1798356031028	Marionette	INFO	Stopped listening on port 41153
-1798356031519	webdriver::server	INFO	Shutting down
+1798356871223	Marionette	INFO	Stopped listening on port 35031
+console.error: RSLoader: 
+  Failed to retrieve recipes from Remote Settings
+  Message: Error: Shutdown started
+  Stack:
+    ShutdownStartedError@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:1571:5
+#throwDuringShutdown@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:1142:13
+#raceShutdown@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:737:30
+getRecipesFromCollection@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:789:41
+getRecipesFromAllCollections@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:645:39
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:588:17
+quit@chrome://remote/content/shared/Browser.sys.mjs:102:22
+quit@chrome://remote/content/marionette/driver.sys.mjs:3096:44
+dispatch@chrome://remote/content/marionette/server.sys.mjs:323:49
+execute@chrome://remote/content/marionette/server.sys.mjs:295:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:268:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:269:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+
+console.error: "Failed to re-evaluate web push recipes:" (new Error("Shutdown started", "resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs", 1571))
+1798356871743	webdriver::server	INFO	Shutting down

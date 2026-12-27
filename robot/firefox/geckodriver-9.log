@@ -1,21 +1,18 @@
-1798356057905	geckodriver	INFO	Listening on 127.0.0.1:59985
-1798356057925	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... onette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofileqXexS7"
-[5054] Sandbox: CanCreateUserNamespace() unshare(CLONE_NEWPID): EPERM
-1798356058351	Marionette	INFO	Marionette enabled
-1798356058461	Marionette	INFO	Listening on port 32993
-WebDriver BiDi listening on ws://127.0.0.1:40795
-Read port: 32993
-1798356058585	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1798356881908	geckodriver	INFO	Listening on 127.0.0.1:47813
+1798356881923	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... t=1080" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofileBcECQZ"
+[4597] Sandbox: CanCreateUserNamespace() unshare(CLONE_NEWPID): EPERM
+*** You are running in headless mode.
+1798356882141	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1798356882217	Marionette	INFO	Listening on port 44147
+WebDriver BiDi listening on ws://127.0.0.1:42321
+Read port: 44147
+1798356882274	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
 console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
 console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
 console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
 console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
-1798356065307	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
-TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:582:24
-TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:566:10
-waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:710:9
-maximizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:519:13
-maximizeWindow@chrome://remote/content/marionette/driver.sys.mjs:2503:31
-JavaScript error: moz-src:///toolkit/actors/SelectChild.sys.mjs, line 280: TypeError: InspectorUtils.setContentState: Argument 1 is not an object.
-1798356066181	Marionette	INFO	Stopped listening on port 32993
-1798356066583	webdriver::server	INFO	Shutting down
+1798356885007	Marionette	INFO	Stopped listening on port 44147
+1798356885624	webdriver::server	INFO	Shutting down
