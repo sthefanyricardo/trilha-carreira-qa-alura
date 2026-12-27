@@ -1,0 +1,16 @@
+{
+  "name": "automacao-cypress",
+  "version": "1.0.0",
+  "description": "Projeto desenvolvido durante o curso **[Cypress: automatizando testes E2E](https://cursos.alura.com.br/app/course/cypress-automatizando-testes-e2e)**, da trilha **Carreira QA: processos e automação de testes** da Alura.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
