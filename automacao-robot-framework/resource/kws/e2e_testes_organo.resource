@@ -1,7 +1,6 @@
 *** Settings ***
 Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
-Resource    ../utils/variables/e2e_testes_organo.resource
 Resource    ../pages_obj/organo_main.resource
 
 
@@ -34,7 +33,7 @@ Quando realizar o clique no botão "Criar Card"
 Então um card será criado na seção do time esperado
     [Documentation]    Verifica se o card foi criado na seção do time esperado
     Element Should Be Visible    ${CARD_COLABORADOR}
-    Scroll Element Into View    ${CARD_COLABORADOR}
+    Rolar até o elemento    ${CARD_COLABORADOR}
     Capture Page Screenshot
 
 
@@ -108,21 +107,21 @@ Então uma mensagem de erro será exibida informando quais são os campos obriga
 Então será exibida uma mensagem de erro no campo nome
     [Documentation]    Verifica se a mensagem de erro é exibida no campo nome
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_NOME}    ${MSG_ERRO_NOME}
-    Scroll Element Into View    ${ERRO_CAMPO_NOME}
+    Rolar até o elemento    ${ERRO_CAMPO_NOME}
     Capture Page Screenshot
 
 
 Então será exibida uma mensagem de erro no campo cargo
     [Documentation]    Verifica se a mensagem de erro é exibida no campo cargo
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_CARGO}    ${MSG_ERRO_CARGO}
-    Scroll Element Into View    ${ERRO_CAMPO_CARGO}
+    Rolar até o elemento    ${ERRO_CAMPO_CARGO}
     Capture Page Screenshot
 
 
 Então será exibida uma mensagem de erro na lista de opções de time
     [Documentation]    Verifica se a mensagem de erro é exibida na lista de opções de time
     Validar mensagem de erro de campo obrigatório    ${ERRO_CAMPO_TIME}    ${MSG_ERRO_TIME}
-    Scroll Element Into View    ${ERRO_CAMPO_TIME}
+    Rolar até o elemento    ${ERRO_CAMPO_TIME}
     Capture Page Screenshot
 
 
@@ -163,7 +162,7 @@ Então os "${quant_cards}" cards serão exibidos na seção do time "${time_espe
     Should Be Equal As Integers    ${TOTAL_CARDS}    ${quant_cards}
 
     IF    ${TOTAL_CARDS} > 0
-        Scroll Element Into View    ${LOCATOR_CARDS}
+        Rolar até o elemento    ${LOCATOR_CARDS}
     END
 
     Capture Page Screenshot
