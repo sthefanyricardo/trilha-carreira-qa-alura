@@ -1,5 +1,5 @@
-describe('template spec', () => {
+describe('Testes E2E - AdoPet', () => {
   it('passes', () => {
-    cy.visit('https://example.cypress.io')
+    cy.visit('https://adopet-frontend-cypress.vercel.app/')
   })
 })
