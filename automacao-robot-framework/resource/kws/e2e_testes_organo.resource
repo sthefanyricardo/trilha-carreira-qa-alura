@@ -1,8 +1,7 @@
 *** Settings ***
-Resource    ../common/variables.resource
 Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
-Resource    ../utils/variables/variaveis_primeiro_teste.resource
+Resource    ../utils/variables/e2e_testes_organo.resource
 Resource    ../pages_obj/organo_main.resource
 
 
