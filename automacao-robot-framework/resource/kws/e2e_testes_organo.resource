@@ -1,6 +1,7 @@
 *** Settings ***
 Resource    ../common/libraries.resource
 Resource    ../common/keywords.resource
+Resource    ../common/variables.resource
 Resource    ../pages_obj/organo_main.resource
 
 
