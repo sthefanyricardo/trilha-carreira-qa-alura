@@ -1,0 +1,20 @@
+1798356040274	geckodriver	INFO	Listening on 127.0.0.1:37715
+1798356040294	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... onette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofilezaTORc"
+[4454] Sandbox: CanCreateUserNamespace() unshare(CLONE_NEWPID): EPERM
+1798356040722	Marionette	INFO	Marionette enabled
+1798356040829	Marionette	INFO	Listening on port 44157
+WebDriver BiDi listening on ws://127.0.0.1:35417
+Read port: 44157
+1798356040955	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+1798356047786	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:582:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:566:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:710:9
+maximizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:519:13
+maximizeWindow@chrome://remote/content/marionette/driver.sys.mjs:2503:31
+1798356048414	Marionette	INFO	Stopped listening on port 44157
+1798356048902	webdriver::server	INFO	Shutting down

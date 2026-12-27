@@ -1,0 +1,1887 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.13.18 on linux)" generated="2026-12-27T07:19:38.144127" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/home/runner/work/trilha-carreira-qa-alura/trilha-carreira-qa-alura/automacao-robot-framework/tests">
+<suite id="s1-s1" name="E2E Testes Organo" source="/home/runner/work/trilha-carreira-qa-alura/trilha-carreira-qa-alura/automacao-robot-framework/tests/e2e_testes_organo.robot">
+<test id="s1-s1-t1" name="CT01 - Acessar a aplicação Organo" line="10">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:38.440694" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:38.440408" elapsed="8.319566"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:47.152187" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:47.152418" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56514b80108a &lt;unknown&gt;
+#1 0x56514aff4935 &lt;unknown&gt;
+#2 0x56514afe3cb4 &lt;unknown&gt;
+#3 0x56514afe2ab4 &lt;unknown&gt;
+#4 0x56514afe2faf &lt;unknown&gt;
+#5 0x56514b004a1a &lt;unknown&gt;
+#6 0x56514affb999 &lt;unknown&gt;
+#7 0x56514affb8ad &lt;unknown&gt;
+#8 0x56514afd8dec &lt;unknown&gt;
+#9 0x56514afd7c5f &lt;unknown&gt;
+#10 0x56514b0826ec &lt;unknown&gt;
+#11 0x56514b072ae3 &lt;unknown&gt;
+#12 0x56514b0723f1 &lt;unknown&gt;
+#13 0x56514b02cc27 &lt;unknown&gt;
+#14 0x56514b02bf3e &lt;unknown&gt;
+#15 0x56514b02ca11 &lt;unknown&gt;
+#16 0x56514b7c2a3c &lt;unknown&gt;
+#17 0x56514b7c127b &lt;unknown&gt;
+#18 0x56514b7abf25 &lt;unknown&gt;
+#19 0x56514b7c1eaa &lt;unknown&gt;
+#20 0x56514b7943e9 &lt;unknown&gt;
+#21 0x56514b7ea758 &lt;unknown&gt;
+#22 0x56514b7ea8f5 &lt;unknown&gt;
+#23 0x56514b7ff922 &lt;unknown&gt;
+#24 0x7f7e1729cb64 &lt;unknown&gt;
+#25 0x7f7e17329e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:46.760301" elapsed="0.393397">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56514b80108a &lt;unknown&gt;
+#1 0x56514aff4935 &lt;unknown&gt;
+#2 0x56514afe3cb4 &lt;unknown&gt;
+#3 0x56514afe2ab4 &lt;unknown&gt;
+#4 0x56514afe2faf &lt;unknown&gt;
+#5 0x56514b004a1a &lt;unknown&gt;
+#6 0x56514affb999 &lt;unknown&gt;
+#7 0x56514affb8ad &lt;unknown&gt;
+#8 0x56514afd8dec &lt;unknown&gt;
+#9 0x56514afd7c5f &lt;unknown&gt;
+#10 0x56514b0826ec &lt;unknown&gt;
+#11 0x56514b072ae3 &lt;unknown&gt;
+#12 0x56514b0723f1 &lt;unknown&gt;
+#13 0x56514b02cc27 &lt;unknown&gt;
+#14 0x56514b02bf3e &lt;unknown&gt;
+#15 0x56514b02ca11 &lt;unknown&gt;
+#16 0x56514b7c2a3c &lt;unknown&gt;
+#17 0x56514b7c127b &lt;unknown&gt;
+#18 0x56514b7abf25 &lt;unknown&gt;
+#19 0x56514b7c1eaa &lt;unknown&gt;
+#20 0x56514b7943e9 &lt;unknown&gt;
+#21 0x56514b7ea758 &lt;unknown&gt;
+#22 0x56514b7ea8f5 &lt;unknown&gt;
+#23 0x56514b7ff922 &lt;unknown&gt;
+#24 0x7f7e1729cb64 &lt;unknown&gt;
+#25 0x7f7e17329e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:38.439163" elapsed="8.714744">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56514b80108a &lt;unknown&gt;
+#1 0x56514aff4935 &lt;unknown&gt;
+#2 0x56514afe3cb4 &lt;unknown&gt;
+#3 0x56514afe2ab4 &lt;unknown&gt;
+#4 0x56514afe2faf &lt;unknown&gt;
+#5 0x56514b004a1a &lt;unknown&gt;
+#6 0x56514affb999 &lt;unknown&gt;
+#7 0x56514affb8ad &lt;unknown&gt;
+#8 0x56514afd8dec &lt;unknown&gt;
+#9 0x56514afd7c5f &lt;unknown&gt;
+#10 0x56514b0826ec &lt;unknown&gt;
+#11 0x56514b072ae3 &lt;unknown&gt;
+#12 0x56514b0723f1 &lt;unknown&gt;
+#13 0x56514b02cc27 &lt;unknown&gt;
+#14 0x56514b02bf3e &lt;unknown&gt;
+#15 0x56514b02ca11 &lt;unknown&gt;
+#16 0x56514b7c2a3c &lt;unknown&gt;
+#17 0x56514b7c127b &lt;unknown&gt;
+#18 0x56514b7abf25 &lt;unknown&gt;
+#19 0x56514b7c1eaa &lt;unknown&gt;
+#20 0x56514b7943e9 &lt;unknown&gt;
+#21 0x56514b7ea758 &lt;unknown&gt;
+#22 0x56514b7ea8f5 &lt;unknown&gt;
+#23 0x56514b7ff922 &lt;unknown&gt;
+#24 0x7f7e1729cb64 &lt;unknown&gt;
+#25 0x7f7e17329e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:38.438691" elapsed="8.715309">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56514b80108a &lt;unknown&gt;
+#1 0x56514aff4935 &lt;unknown&gt;
+#2 0x56514afe3cb4 &lt;unknown&gt;
+#3 0x56514afe2ab4 &lt;unknown&gt;
+#4 0x56514afe2faf &lt;unknown&gt;
+#5 0x56514b004a1a &lt;unknown&gt;
+#6 0x56514affb999 &lt;unknown&gt;
+#7 0x56514affb8ad &lt;unknown&gt;
+#8 0x56514afd8dec &lt;unknown&gt;
+#9 0x56514afd7c5f &lt;unknown&gt;
+#10 0x56514b0826ec &lt;unknown&gt;
+#11 0x56514b072ae3 &lt;unknown&gt;
+#12 0x56514b0723f1 &lt;unknown&gt;
+#13 0x56514b02cc27 &lt;unknown&gt;
+#14 0x56514b02bf3e &lt;unknown&gt;
+#15 0x56514b02ca11 &lt;unknown&gt;
+#16 0x56514b7c2a3c &lt;unknown&gt;
+#17 0x56514b7c127b &lt;unknown&gt;
+#18 0x56514b7abf25 &lt;unknown&gt;
+#19 0x56514b7c1eaa &lt;unknown&gt;
+#20 0x56514b7943e9 &lt;unknown&gt;
+#21 0x56514b7ea758 &lt;unknown&gt;
+#22 0x56514b7ea8f5 &lt;unknown&gt;
+#23 0x56514b7ff922 &lt;unknown&gt;
+#24 0x7f7e1729cb64 &lt;unknown&gt;
+#25 0x7f7e17329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:47.154504" elapsed="0.081496"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:47.154274" elapsed="0.081839"/>
+</kw>
+<doc>Acessa a aplicação Organo e verifica se a página inicial foi carregada corretamente</doc>
+<status status="FAIL" start="2026-12-27T07:19:38.437669" elapsed="8.798493">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56514b80108a &lt;unknown&gt;
+#1 0x56514aff4935 &lt;unknown&gt;
+#2 0x56514afe3cb4 &lt;unknown&gt;
+#3 0x56514afe2ab4 &lt;unknown&gt;
+#4 0x56514afe2faf &lt;unknown&gt;
+#5 0x56514b004a1a &lt;unknown&gt;
+#6 0x56514affb999 &lt;unknown&gt;
+#7 0x56514affb8ad &lt;unknown&gt;
+#8 0x56514afd8dec &lt;unknown&gt;
+#9 0x56514afd7c5f &lt;unknown&gt;
+#10 0x56514b0826ec &lt;unknown&gt;
+#11 0x56514b072ae3 &lt;unknown&gt;
+#12 0x56514b0723f1 &lt;unknown&gt;
+#13 0x56514b02cc27 &lt;unknown&gt;
+#14 0x56514b02bf3e &lt;unknown&gt;
+#15 0x56514b02ca11 &lt;unknown&gt;
+#16 0x56514b7c2a3c &lt;unknown&gt;
+#17 0x56514b7c127b &lt;unknown&gt;
+#18 0x56514b7abf25 &lt;unknown&gt;
+#19 0x56514b7c1eaa &lt;unknown&gt;
+#20 0x56514b7943e9 &lt;unknown&gt;
+#21 0x56514b7ea758 &lt;unknown&gt;
+#22 0x56514b7ea8f5 &lt;unknown&gt;
+#23 0x56514b7ff922 &lt;unknown&gt;
+#24 0x7f7e1729cb64 &lt;unknown&gt;
+#25 0x7f7e17329e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t2" name="CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso" line="14">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:47.237935" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:47.237696" elapsed="0.540488"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:48.164241" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:48.164401" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5630aff7b08a &lt;unknown&gt;
+#1 0x5630af76e935 &lt;unknown&gt;
+#2 0x5630af75dcb4 &lt;unknown&gt;
+#3 0x5630af75cab4 &lt;unknown&gt;
+#4 0x5630af75cfaf &lt;unknown&gt;
+#5 0x5630af77ea1a &lt;unknown&gt;
+#6 0x5630af775999 &lt;unknown&gt;
+#7 0x5630af7758ad &lt;unknown&gt;
+#8 0x5630af752dec &lt;unknown&gt;
+#9 0x5630af751c5f &lt;unknown&gt;
+#10 0x5630af7fc6ec &lt;unknown&gt;
+#11 0x5630af7ecae3 &lt;unknown&gt;
+#12 0x5630af7ec3f1 &lt;unknown&gt;
+#13 0x5630af7a6c27 &lt;unknown&gt;
+#14 0x5630af7a5f3e &lt;unknown&gt;
+#15 0x5630af7a6a11 &lt;unknown&gt;
+#16 0x5630aff3ca3c &lt;unknown&gt;
+#17 0x5630aff3b27b &lt;unknown&gt;
+#18 0x5630aff25f25 &lt;unknown&gt;
+#19 0x5630aff3beaa &lt;unknown&gt;
+#20 0x5630aff0e3e9 &lt;unknown&gt;
+#21 0x5630aff64758 &lt;unknown&gt;
+#22 0x5630aff648f5 &lt;unknown&gt;
+#23 0x5630aff79922 &lt;unknown&gt;
+#24 0x7fe83d89cb64 &lt;unknown&gt;
+#25 0x7fe83d929e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:47.778504" elapsed="0.386584">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5630aff7b08a &lt;unknown&gt;
+#1 0x5630af76e935 &lt;unknown&gt;
+#2 0x5630af75dcb4 &lt;unknown&gt;
+#3 0x5630af75cab4 &lt;unknown&gt;
+#4 0x5630af75cfaf &lt;unknown&gt;
+#5 0x5630af77ea1a &lt;unknown&gt;
+#6 0x5630af775999 &lt;unknown&gt;
+#7 0x5630af7758ad &lt;unknown&gt;
+#8 0x5630af752dec &lt;unknown&gt;
+#9 0x5630af751c5f &lt;unknown&gt;
+#10 0x5630af7fc6ec &lt;unknown&gt;
+#11 0x5630af7ecae3 &lt;unknown&gt;
+#12 0x5630af7ec3f1 &lt;unknown&gt;
+#13 0x5630af7a6c27 &lt;unknown&gt;
+#14 0x5630af7a5f3e &lt;unknown&gt;
+#15 0x5630af7a6a11 &lt;unknown&gt;
+#16 0x5630aff3ca3c &lt;unknown&gt;
+#17 0x5630aff3b27b &lt;unknown&gt;
+#18 0x5630aff25f25 &lt;unknown&gt;
+#19 0x5630aff3beaa &lt;unknown&gt;
+#20 0x5630aff0e3e9 &lt;unknown&gt;
+#21 0x5630aff64758 &lt;unknown&gt;
+#22 0x5630aff648f5 &lt;unknown&gt;
+#23 0x5630aff79922 &lt;unknown&gt;
+#24 0x7fe83d89cb64 &lt;unknown&gt;
+#25 0x7fe83d929e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:47.237257" elapsed="0.927985">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5630aff7b08a &lt;unknown&gt;
+#1 0x5630af76e935 &lt;unknown&gt;
+#2 0x5630af75dcb4 &lt;unknown&gt;
+#3 0x5630af75cab4 &lt;unknown&gt;
+#4 0x5630af75cfaf &lt;unknown&gt;
+#5 0x5630af77ea1a &lt;unknown&gt;
+#6 0x5630af775999 &lt;unknown&gt;
+#7 0x5630af7758ad &lt;unknown&gt;
+#8 0x5630af752dec &lt;unknown&gt;
+#9 0x5630af751c5f &lt;unknown&gt;
+#10 0x5630af7fc6ec &lt;unknown&gt;
+#11 0x5630af7ecae3 &lt;unknown&gt;
+#12 0x5630af7ec3f1 &lt;unknown&gt;
+#13 0x5630af7a6c27 &lt;unknown&gt;
+#14 0x5630af7a5f3e &lt;unknown&gt;
+#15 0x5630af7a6a11 &lt;unknown&gt;
+#16 0x5630aff3ca3c &lt;unknown&gt;
+#17 0x5630aff3b27b &lt;unknown&gt;
+#18 0x5630aff25f25 &lt;unknown&gt;
+#19 0x5630aff3beaa &lt;unknown&gt;
+#20 0x5630aff0e3e9 &lt;unknown&gt;
+#21 0x5630aff64758 &lt;unknown&gt;
+#22 0x5630aff648f5 &lt;unknown&gt;
+#23 0x5630aff79922 &lt;unknown&gt;
+#24 0x7fe83d89cb64 &lt;unknown&gt;
+#25 0x7fe83d929e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:47.236941" elapsed="0.928380">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5630aff7b08a &lt;unknown&gt;
+#1 0x5630af76e935 &lt;unknown&gt;
+#2 0x5630af75dcb4 &lt;unknown&gt;
+#3 0x5630af75cab4 &lt;unknown&gt;
+#4 0x5630af75cfaf &lt;unknown&gt;
+#5 0x5630af77ea1a &lt;unknown&gt;
+#6 0x5630af775999 &lt;unknown&gt;
+#7 0x5630af7758ad &lt;unknown&gt;
+#8 0x5630af752dec &lt;unknown&gt;
+#9 0x5630af751c5f &lt;unknown&gt;
+#10 0x5630af7fc6ec &lt;unknown&gt;
+#11 0x5630af7ecae3 &lt;unknown&gt;
+#12 0x5630af7ec3f1 &lt;unknown&gt;
+#13 0x5630af7a6c27 &lt;unknown&gt;
+#14 0x5630af7a5f3e &lt;unknown&gt;
+#15 0x5630af7a6a11 &lt;unknown&gt;
+#16 0x5630aff3ca3c &lt;unknown&gt;
+#17 0x5630aff3b27b &lt;unknown&gt;
+#18 0x5630aff25f25 &lt;unknown&gt;
+#19 0x5630aff3beaa &lt;unknown&gt;
+#20 0x5630aff0e3e9 &lt;unknown&gt;
+#21 0x5630aff64758 &lt;unknown&gt;
+#22 0x5630aff648f5 &lt;unknown&gt;
+#23 0x5630aff79922 &lt;unknown&gt;
+#24 0x7fe83d89cb64 &lt;unknown&gt;
+#25 0x7fe83d929e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:48.165867" elapsed="0.076117"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:48.165605" elapsed="0.076501"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche o formulário e verifica se o card foi criado na seção do time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:19:47.236444" elapsed="1.005715">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5630aff7b08a &lt;unknown&gt;
+#1 0x5630af76e935 &lt;unknown&gt;
+#2 0x5630af75dcb4 &lt;unknown&gt;
+#3 0x5630af75cab4 &lt;unknown&gt;
+#4 0x5630af75cfaf &lt;unknown&gt;
+#5 0x5630af77ea1a &lt;unknown&gt;
+#6 0x5630af775999 &lt;unknown&gt;
+#7 0x5630af7758ad &lt;unknown&gt;
+#8 0x5630af752dec &lt;unknown&gt;
+#9 0x5630af751c5f &lt;unknown&gt;
+#10 0x5630af7fc6ec &lt;unknown&gt;
+#11 0x5630af7ecae3 &lt;unknown&gt;
+#12 0x5630af7ec3f1 &lt;unknown&gt;
+#13 0x5630af7a6c27 &lt;unknown&gt;
+#14 0x5630af7a5f3e &lt;unknown&gt;
+#15 0x5630af7a6a11 &lt;unknown&gt;
+#16 0x5630aff3ca3c &lt;unknown&gt;
+#17 0x5630aff3b27b &lt;unknown&gt;
+#18 0x5630aff25f25 &lt;unknown&gt;
+#19 0x5630aff3beaa &lt;unknown&gt;
+#20 0x5630aff0e3e9 &lt;unknown&gt;
+#21 0x5630aff64758 &lt;unknown&gt;
+#22 0x5630aff648f5 &lt;unknown&gt;
+#23 0x5630aff79922 &lt;unknown&gt;
+#24 0x7fe83d89cb64 &lt;unknown&gt;
+#25 0x7fe83d929e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t3" name="CT03 - Acessar a aplicação Organo e não preencher os campos obrigatórios do formulário" line="20">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:48.243476" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:48.243330" elapsed="0.487289"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:49.113756" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:49.113977" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55680864508a &lt;unknown&gt;
+#1 0x556807e38935 &lt;unknown&gt;
+#2 0x556807e27cb4 &lt;unknown&gt;
+#3 0x556807e26ab4 &lt;unknown&gt;
+#4 0x556807e26faf &lt;unknown&gt;
+#5 0x556807e48a1a &lt;unknown&gt;
+#6 0x556807e3f999 &lt;unknown&gt;
+#7 0x556807e3f8ad &lt;unknown&gt;
+#8 0x556807e1cdec &lt;unknown&gt;
+#9 0x556807e1bc5f &lt;unknown&gt;
+#10 0x556807ec66ec &lt;unknown&gt;
+#11 0x556807eb6ae3 &lt;unknown&gt;
+#12 0x556807eb63f1 &lt;unknown&gt;
+#13 0x556807e70c27 &lt;unknown&gt;
+#14 0x556807e6ff3e &lt;unknown&gt;
+#15 0x556807e70a11 &lt;unknown&gt;
+#16 0x556808606a3c &lt;unknown&gt;
+#17 0x55680860527b &lt;unknown&gt;
+#18 0x5568085eff25 &lt;unknown&gt;
+#19 0x556808605eaa &lt;unknown&gt;
+#20 0x5568085d83e9 &lt;unknown&gt;
+#21 0x55680862e758 &lt;unknown&gt;
+#22 0x55680862e8f5 &lt;unknown&gt;
+#23 0x556808643922 &lt;unknown&gt;
+#24 0x7f26f7e9cb64 &lt;unknown&gt;
+#25 0x7f26f7f29e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:48.730976" elapsed="0.383698">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55680864508a &lt;unknown&gt;
+#1 0x556807e38935 &lt;unknown&gt;
+#2 0x556807e27cb4 &lt;unknown&gt;
+#3 0x556807e26ab4 &lt;unknown&gt;
+#4 0x556807e26faf &lt;unknown&gt;
+#5 0x556807e48a1a &lt;unknown&gt;
+#6 0x556807e3f999 &lt;unknown&gt;
+#7 0x556807e3f8ad &lt;unknown&gt;
+#8 0x556807e1cdec &lt;unknown&gt;
+#9 0x556807e1bc5f &lt;unknown&gt;
+#10 0x556807ec66ec &lt;unknown&gt;
+#11 0x556807eb6ae3 &lt;unknown&gt;
+#12 0x556807eb63f1 &lt;unknown&gt;
+#13 0x556807e70c27 &lt;unknown&gt;
+#14 0x556807e6ff3e &lt;unknown&gt;
+#15 0x556807e70a11 &lt;unknown&gt;
+#16 0x556808606a3c &lt;unknown&gt;
+#17 0x55680860527b &lt;unknown&gt;
+#18 0x5568085eff25 &lt;unknown&gt;
+#19 0x556808605eaa &lt;unknown&gt;
+#20 0x5568085d83e9 &lt;unknown&gt;
+#21 0x55680862e758 &lt;unknown&gt;
+#22 0x55680862e8f5 &lt;unknown&gt;
+#23 0x556808643922 &lt;unknown&gt;
+#24 0x7f26f7e9cb64 &lt;unknown&gt;
+#25 0x7f26f7f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:48.243023" elapsed="0.871817">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55680864508a &lt;unknown&gt;
+#1 0x556807e38935 &lt;unknown&gt;
+#2 0x556807e27cb4 &lt;unknown&gt;
+#3 0x556807e26ab4 &lt;unknown&gt;
+#4 0x556807e26faf &lt;unknown&gt;
+#5 0x556807e48a1a &lt;unknown&gt;
+#6 0x556807e3f999 &lt;unknown&gt;
+#7 0x556807e3f8ad &lt;unknown&gt;
+#8 0x556807e1cdec &lt;unknown&gt;
+#9 0x556807e1bc5f &lt;unknown&gt;
+#10 0x556807ec66ec &lt;unknown&gt;
+#11 0x556807eb6ae3 &lt;unknown&gt;
+#12 0x556807eb63f1 &lt;unknown&gt;
+#13 0x556807e70c27 &lt;unknown&gt;
+#14 0x556807e6ff3e &lt;unknown&gt;
+#15 0x556807e70a11 &lt;unknown&gt;
+#16 0x556808606a3c &lt;unknown&gt;
+#17 0x55680860527b &lt;unknown&gt;
+#18 0x5568085eff25 &lt;unknown&gt;
+#19 0x556808605eaa &lt;unknown&gt;
+#20 0x5568085d83e9 &lt;unknown&gt;
+#21 0x55680862e758 &lt;unknown&gt;
+#22 0x55680862e8f5 &lt;unknown&gt;
+#23 0x556808643922 &lt;unknown&gt;
+#24 0x7f26f7e9cb64 &lt;unknown&gt;
+#25 0x7f26f7f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:48.242810" elapsed="0.872111">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55680864508a &lt;unknown&gt;
+#1 0x556807e38935 &lt;unknown&gt;
+#2 0x556807e27cb4 &lt;unknown&gt;
+#3 0x556807e26ab4 &lt;unknown&gt;
+#4 0x556807e26faf &lt;unknown&gt;
+#5 0x556807e48a1a &lt;unknown&gt;
+#6 0x556807e3f999 &lt;unknown&gt;
+#7 0x556807e3f8ad &lt;unknown&gt;
+#8 0x556807e1cdec &lt;unknown&gt;
+#9 0x556807e1bc5f &lt;unknown&gt;
+#10 0x556807ec66ec &lt;unknown&gt;
+#11 0x556807eb6ae3 &lt;unknown&gt;
+#12 0x556807eb63f1 &lt;unknown&gt;
+#13 0x556807e70c27 &lt;unknown&gt;
+#14 0x556807e6ff3e &lt;unknown&gt;
+#15 0x556807e70a11 &lt;unknown&gt;
+#16 0x556808606a3c &lt;unknown&gt;
+#17 0x55680860527b &lt;unknown&gt;
+#18 0x5568085eff25 &lt;unknown&gt;
+#19 0x556808605eaa &lt;unknown&gt;
+#20 0x5568085d83e9 &lt;unknown&gt;
+#21 0x55680862e758 &lt;unknown&gt;
+#22 0x55680862e8f5 &lt;unknown&gt;
+#23 0x556808643922 &lt;unknown&gt;
+#24 0x7f26f7e9cb64 &lt;unknown&gt;
+#25 0x7f26f7f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:49.115449" elapsed="0.067313"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:49.115212" elapsed="0.067702"/>
+</kw>
+<doc>Acessa a aplicação Organo, mantém os campos obrigatórios vazios e verifica se a mensagem de erro é exibida informando quais
+são os campos obrigatórios</doc>
+<status status="FAIL" start="2026-12-27T07:19:48.242454" elapsed="0.940507">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55680864508a &lt;unknown&gt;
+#1 0x556807e38935 &lt;unknown&gt;
+#2 0x556807e27cb4 &lt;unknown&gt;
+#3 0x556807e26ab4 &lt;unknown&gt;
+#4 0x556807e26faf &lt;unknown&gt;
+#5 0x556807e48a1a &lt;unknown&gt;
+#6 0x556807e3f999 &lt;unknown&gt;
+#7 0x556807e3f8ad &lt;unknown&gt;
+#8 0x556807e1cdec &lt;unknown&gt;
+#9 0x556807e1bc5f &lt;unknown&gt;
+#10 0x556807ec66ec &lt;unknown&gt;
+#11 0x556807eb6ae3 &lt;unknown&gt;
+#12 0x556807eb63f1 &lt;unknown&gt;
+#13 0x556807e70c27 &lt;unknown&gt;
+#14 0x556807e6ff3e &lt;unknown&gt;
+#15 0x556807e70a11 &lt;unknown&gt;
+#16 0x556808606a3c &lt;unknown&gt;
+#17 0x55680860527b &lt;unknown&gt;
+#18 0x5568085eff25 &lt;unknown&gt;
+#19 0x556808605eaa &lt;unknown&gt;
+#20 0x5568085d83e9 &lt;unknown&gt;
+#21 0x55680862e758 &lt;unknown&gt;
+#22 0x55680862e8f5 &lt;unknown&gt;
+#23 0x556808643922 &lt;unknown&gt;
+#24 0x7f26f7e9cb64 &lt;unknown&gt;
+#25 0x7f26f7f29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t4" name="CT04 - Acessar a aplicação Organo e preencher somente os campos obrigatórios do formulario" line="27">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:49.184721" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:49.184518" elapsed="0.494557"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:50.078578" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:50.078759" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5617f6bde08a &lt;unknown&gt;
+#1 0x5617f63d1935 &lt;unknown&gt;
+#2 0x5617f63c0cb4 &lt;unknown&gt;
+#3 0x5617f63bfab4 &lt;unknown&gt;
+#4 0x5617f63bffaf &lt;unknown&gt;
+#5 0x5617f63e1a1a &lt;unknown&gt;
+#6 0x5617f63d8999 &lt;unknown&gt;
+#7 0x5617f63d88ad &lt;unknown&gt;
+#8 0x5617f63b5dec &lt;unknown&gt;
+#9 0x5617f63b4c5f &lt;unknown&gt;
+#10 0x5617f645f6ec &lt;unknown&gt;
+#11 0x5617f644fae3 &lt;unknown&gt;
+#12 0x5617f644f3f1 &lt;unknown&gt;
+#13 0x5617f6409c27 &lt;unknown&gt;
+#14 0x5617f6408f3e &lt;unknown&gt;
+#15 0x5617f6409a11 &lt;unknown&gt;
+#16 0x5617f6b9fa3c &lt;unknown&gt;
+#17 0x5617f6b9e27b &lt;unknown&gt;
+#18 0x5617f6b88f25 &lt;unknown&gt;
+#19 0x5617f6b9eeaa &lt;unknown&gt;
+#20 0x5617f6b713e9 &lt;unknown&gt;
+#21 0x5617f6bc7758 &lt;unknown&gt;
+#22 0x5617f6bc78f5 &lt;unknown&gt;
+#23 0x5617f6bdc922 &lt;unknown&gt;
+#24 0x7ff7fc29cb64 &lt;unknown&gt;
+#25 0x7ff7fc329e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.679402" elapsed="0.400048">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5617f6bde08a &lt;unknown&gt;
+#1 0x5617f63d1935 &lt;unknown&gt;
+#2 0x5617f63c0cb4 &lt;unknown&gt;
+#3 0x5617f63bfab4 &lt;unknown&gt;
+#4 0x5617f63bffaf &lt;unknown&gt;
+#5 0x5617f63e1a1a &lt;unknown&gt;
+#6 0x5617f63d8999 &lt;unknown&gt;
+#7 0x5617f63d88ad &lt;unknown&gt;
+#8 0x5617f63b5dec &lt;unknown&gt;
+#9 0x5617f63b4c5f &lt;unknown&gt;
+#10 0x5617f645f6ec &lt;unknown&gt;
+#11 0x5617f644fae3 &lt;unknown&gt;
+#12 0x5617f644f3f1 &lt;unknown&gt;
+#13 0x5617f6409c27 &lt;unknown&gt;
+#14 0x5617f6408f3e &lt;unknown&gt;
+#15 0x5617f6409a11 &lt;unknown&gt;
+#16 0x5617f6b9fa3c &lt;unknown&gt;
+#17 0x5617f6b9e27b &lt;unknown&gt;
+#18 0x5617f6b88f25 &lt;unknown&gt;
+#19 0x5617f6b9eeaa &lt;unknown&gt;
+#20 0x5617f6b713e9 &lt;unknown&gt;
+#21 0x5617f6bc7758 &lt;unknown&gt;
+#22 0x5617f6bc78f5 &lt;unknown&gt;
+#23 0x5617f6bdc922 &lt;unknown&gt;
+#24 0x7ff7fc29cb64 &lt;unknown&gt;
+#25 0x7ff7fc329e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.184095" elapsed="0.895527">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5617f6bde08a &lt;unknown&gt;
+#1 0x5617f63d1935 &lt;unknown&gt;
+#2 0x5617f63c0cb4 &lt;unknown&gt;
+#3 0x5617f63bfab4 &lt;unknown&gt;
+#4 0x5617f63bffaf &lt;unknown&gt;
+#5 0x5617f63e1a1a &lt;unknown&gt;
+#6 0x5617f63d8999 &lt;unknown&gt;
+#7 0x5617f63d88ad &lt;unknown&gt;
+#8 0x5617f63b5dec &lt;unknown&gt;
+#9 0x5617f63b4c5f &lt;unknown&gt;
+#10 0x5617f645f6ec &lt;unknown&gt;
+#11 0x5617f644fae3 &lt;unknown&gt;
+#12 0x5617f644f3f1 &lt;unknown&gt;
+#13 0x5617f6409c27 &lt;unknown&gt;
+#14 0x5617f6408f3e &lt;unknown&gt;
+#15 0x5617f6409a11 &lt;unknown&gt;
+#16 0x5617f6b9fa3c &lt;unknown&gt;
+#17 0x5617f6b9e27b &lt;unknown&gt;
+#18 0x5617f6b88f25 &lt;unknown&gt;
+#19 0x5617f6b9eeaa &lt;unknown&gt;
+#20 0x5617f6b713e9 &lt;unknown&gt;
+#21 0x5617f6bc7758 &lt;unknown&gt;
+#22 0x5617f6bc78f5 &lt;unknown&gt;
+#23 0x5617f6bdc922 &lt;unknown&gt;
+#24 0x7ff7fc29cb64 &lt;unknown&gt;
+#25 0x7ff7fc329e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.183758" elapsed="0.895944">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5617f6bde08a &lt;unknown&gt;
+#1 0x5617f63d1935 &lt;unknown&gt;
+#2 0x5617f63c0cb4 &lt;unknown&gt;
+#3 0x5617f63bfab4 &lt;unknown&gt;
+#4 0x5617f63bffaf &lt;unknown&gt;
+#5 0x5617f63e1a1a &lt;unknown&gt;
+#6 0x5617f63d8999 &lt;unknown&gt;
+#7 0x5617f63d88ad &lt;unknown&gt;
+#8 0x5617f63b5dec &lt;unknown&gt;
+#9 0x5617f63b4c5f &lt;unknown&gt;
+#10 0x5617f645f6ec &lt;unknown&gt;
+#11 0x5617f644fae3 &lt;unknown&gt;
+#12 0x5617f644f3f1 &lt;unknown&gt;
+#13 0x5617f6409c27 &lt;unknown&gt;
+#14 0x5617f6408f3e &lt;unknown&gt;
+#15 0x5617f6409a11 &lt;unknown&gt;
+#16 0x5617f6b9fa3c &lt;unknown&gt;
+#17 0x5617f6b9e27b &lt;unknown&gt;
+#18 0x5617f6b88f25 &lt;unknown&gt;
+#19 0x5617f6b9eeaa &lt;unknown&gt;
+#20 0x5617f6b713e9 &lt;unknown&gt;
+#21 0x5617f6bc7758 &lt;unknown&gt;
+#22 0x5617f6bc78f5 &lt;unknown&gt;
+#23 0x5617f6bdc922 &lt;unknown&gt;
+#24 0x7ff7fc29cb64 &lt;unknown&gt;
+#25 0x7ff7fc329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:50.080253" elapsed="0.067471"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:50.080012" elapsed="0.067862"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche somente os campos obrigatórios do formulário e verifica se o card foi criado na seção do
+time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.183257" elapsed="0.964665">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5617f6bde08a &lt;unknown&gt;
+#1 0x5617f63d1935 &lt;unknown&gt;
+#2 0x5617f63c0cb4 &lt;unknown&gt;
+#3 0x5617f63bfab4 &lt;unknown&gt;
+#4 0x5617f63bffaf &lt;unknown&gt;
+#5 0x5617f63e1a1a &lt;unknown&gt;
+#6 0x5617f63d8999 &lt;unknown&gt;
+#7 0x5617f63d88ad &lt;unknown&gt;
+#8 0x5617f63b5dec &lt;unknown&gt;
+#9 0x5617f63b4c5f &lt;unknown&gt;
+#10 0x5617f645f6ec &lt;unknown&gt;
+#11 0x5617f644fae3 &lt;unknown&gt;
+#12 0x5617f644f3f1 &lt;unknown&gt;
+#13 0x5617f6409c27 &lt;unknown&gt;
+#14 0x5617f6408f3e &lt;unknown&gt;
+#15 0x5617f6409a11 &lt;unknown&gt;
+#16 0x5617f6b9fa3c &lt;unknown&gt;
+#17 0x5617f6b9e27b &lt;unknown&gt;
+#18 0x5617f6b88f25 &lt;unknown&gt;
+#19 0x5617f6b9eeaa &lt;unknown&gt;
+#20 0x5617f6b713e9 &lt;unknown&gt;
+#21 0x5617f6bc7758 &lt;unknown&gt;
+#22 0x5617f6bc78f5 &lt;unknown&gt;
+#23 0x5617f6bdc922 &lt;unknown&gt;
+#24 0x7ff7fc29cb64 &lt;unknown&gt;
+#25 0x7ff7fc329e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t5" name="CT05 - Acessar a aplicação Organo sem preencher o campo nome no formulário" line="34">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:50.149614" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:50.149431" elapsed="0.489722"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:51.029828" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:51.030019" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55f6332f008a &lt;unknown&gt;
+#1 0x55f632ae3935 &lt;unknown&gt;
+#2 0x55f632ad2cb4 &lt;unknown&gt;
+#3 0x55f632ad1ab4 &lt;unknown&gt;
+#4 0x55f632ad1faf &lt;unknown&gt;
+#5 0x55f632af3a1a &lt;unknown&gt;
+#6 0x55f632aea999 &lt;unknown&gt;
+#7 0x55f632aea8ad &lt;unknown&gt;
+#8 0x55f632ac7dec &lt;unknown&gt;
+#9 0x55f632ac6c5f &lt;unknown&gt;
+#10 0x55f632b716ec &lt;unknown&gt;
+#11 0x55f632b61ae3 &lt;unknown&gt;
+#12 0x55f632b613f1 &lt;unknown&gt;
+#13 0x55f632b1bc27 &lt;unknown&gt;
+#14 0x55f632b1af3e &lt;unknown&gt;
+#15 0x55f632b1ba11 &lt;unknown&gt;
+#16 0x55f6332b1a3c &lt;unknown&gt;
+#17 0x55f6332b027b &lt;unknown&gt;
+#18 0x55f63329af25 &lt;unknown&gt;
+#19 0x55f6332b0eaa &lt;unknown&gt;
+#20 0x55f6332833e9 &lt;unknown&gt;
+#21 0x55f6332d9758 &lt;unknown&gt;
+#22 0x55f6332d98f5 &lt;unknown&gt;
+#23 0x55f6332ee922 &lt;unknown&gt;
+#24 0x7f13a0e9cb64 &lt;unknown&gt;
+#25 0x7f13a0f29e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.639417" elapsed="0.391250">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55f6332f008a &lt;unknown&gt;
+#1 0x55f632ae3935 &lt;unknown&gt;
+#2 0x55f632ad2cb4 &lt;unknown&gt;
+#3 0x55f632ad1ab4 &lt;unknown&gt;
+#4 0x55f632ad1faf &lt;unknown&gt;
+#5 0x55f632af3a1a &lt;unknown&gt;
+#6 0x55f632aea999 &lt;unknown&gt;
+#7 0x55f632aea8ad &lt;unknown&gt;
+#8 0x55f632ac7dec &lt;unknown&gt;
+#9 0x55f632ac6c5f &lt;unknown&gt;
+#10 0x55f632b716ec &lt;unknown&gt;
+#11 0x55f632b61ae3 &lt;unknown&gt;
+#12 0x55f632b613f1 &lt;unknown&gt;
+#13 0x55f632b1bc27 &lt;unknown&gt;
+#14 0x55f632b1af3e &lt;unknown&gt;
+#15 0x55f632b1ba11 &lt;unknown&gt;
+#16 0x55f6332b1a3c &lt;unknown&gt;
+#17 0x55f6332b027b &lt;unknown&gt;
+#18 0x55f63329af25 &lt;unknown&gt;
+#19 0x55f6332b0eaa &lt;unknown&gt;
+#20 0x55f6332833e9 &lt;unknown&gt;
+#21 0x55f6332d9758 &lt;unknown&gt;
+#22 0x55f6332d98f5 &lt;unknown&gt;
+#23 0x55f6332ee922 &lt;unknown&gt;
+#24 0x7f13a0e9cb64 &lt;unknown&gt;
+#25 0x7f13a0f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.149007" elapsed="0.881819">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55f6332f008a &lt;unknown&gt;
+#1 0x55f632ae3935 &lt;unknown&gt;
+#2 0x55f632ad2cb4 &lt;unknown&gt;
+#3 0x55f632ad1ab4 &lt;unknown&gt;
+#4 0x55f632ad1faf &lt;unknown&gt;
+#5 0x55f632af3a1a &lt;unknown&gt;
+#6 0x55f632aea999 &lt;unknown&gt;
+#7 0x55f632aea8ad &lt;unknown&gt;
+#8 0x55f632ac7dec &lt;unknown&gt;
+#9 0x55f632ac6c5f &lt;unknown&gt;
+#10 0x55f632b716ec &lt;unknown&gt;
+#11 0x55f632b61ae3 &lt;unknown&gt;
+#12 0x55f632b613f1 &lt;unknown&gt;
+#13 0x55f632b1bc27 &lt;unknown&gt;
+#14 0x55f632b1af3e &lt;unknown&gt;
+#15 0x55f632b1ba11 &lt;unknown&gt;
+#16 0x55f6332b1a3c &lt;unknown&gt;
+#17 0x55f6332b027b &lt;unknown&gt;
+#18 0x55f63329af25 &lt;unknown&gt;
+#19 0x55f6332b0eaa &lt;unknown&gt;
+#20 0x55f6332833e9 &lt;unknown&gt;
+#21 0x55f6332d9758 &lt;unknown&gt;
+#22 0x55f6332d98f5 &lt;unknown&gt;
+#23 0x55f6332ee922 &lt;unknown&gt;
+#24 0x7f13a0e9cb64 &lt;unknown&gt;
+#25 0x7f13a0f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.148662" elapsed="0.882279">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55f6332f008a &lt;unknown&gt;
+#1 0x55f632ae3935 &lt;unknown&gt;
+#2 0x55f632ad2cb4 &lt;unknown&gt;
+#3 0x55f632ad1ab4 &lt;unknown&gt;
+#4 0x55f632ad1faf &lt;unknown&gt;
+#5 0x55f632af3a1a &lt;unknown&gt;
+#6 0x55f632aea999 &lt;unknown&gt;
+#7 0x55f632aea8ad &lt;unknown&gt;
+#8 0x55f632ac7dec &lt;unknown&gt;
+#9 0x55f632ac6c5f &lt;unknown&gt;
+#10 0x55f632b716ec &lt;unknown&gt;
+#11 0x55f632b61ae3 &lt;unknown&gt;
+#12 0x55f632b613f1 &lt;unknown&gt;
+#13 0x55f632b1bc27 &lt;unknown&gt;
+#14 0x55f632b1af3e &lt;unknown&gt;
+#15 0x55f632b1ba11 &lt;unknown&gt;
+#16 0x55f6332b1a3c &lt;unknown&gt;
+#17 0x55f6332b027b &lt;unknown&gt;
+#18 0x55f63329af25 &lt;unknown&gt;
+#19 0x55f6332b0eaa &lt;unknown&gt;
+#20 0x55f6332833e9 &lt;unknown&gt;
+#21 0x55f6332d9758 &lt;unknown&gt;
+#22 0x55f6332d98f5 &lt;unknown&gt;
+#23 0x55f6332ee922 &lt;unknown&gt;
+#24 0x7f13a0e9cb64 &lt;unknown&gt;
+#25 0x7f13a0f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:51.031432" elapsed="0.068859"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:51.031190" elapsed="0.069205"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo nome e verifica se a mensagem de erro
+é exibida no campo nome</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.148190" elapsed="0.952247">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55f6332f008a &lt;unknown&gt;
+#1 0x55f632ae3935 &lt;unknown&gt;
+#2 0x55f632ad2cb4 &lt;unknown&gt;
+#3 0x55f632ad1ab4 &lt;unknown&gt;
+#4 0x55f632ad1faf &lt;unknown&gt;
+#5 0x55f632af3a1a &lt;unknown&gt;
+#6 0x55f632aea999 &lt;unknown&gt;
+#7 0x55f632aea8ad &lt;unknown&gt;
+#8 0x55f632ac7dec &lt;unknown&gt;
+#9 0x55f632ac6c5f &lt;unknown&gt;
+#10 0x55f632b716ec &lt;unknown&gt;
+#11 0x55f632b61ae3 &lt;unknown&gt;
+#12 0x55f632b613f1 &lt;unknown&gt;
+#13 0x55f632b1bc27 &lt;unknown&gt;
+#14 0x55f632b1af3e &lt;unknown&gt;
+#15 0x55f632b1ba11 &lt;unknown&gt;
+#16 0x55f6332b1a3c &lt;unknown&gt;
+#17 0x55f6332b027b &lt;unknown&gt;
+#18 0x55f63329af25 &lt;unknown&gt;
+#19 0x55f6332b0eaa &lt;unknown&gt;
+#20 0x55f6332833e9 &lt;unknown&gt;
+#21 0x55f6332d9758 &lt;unknown&gt;
+#22 0x55f6332d98f5 &lt;unknown&gt;
+#23 0x55f6332ee922 &lt;unknown&gt;
+#24 0x7f13a0e9cb64 &lt;unknown&gt;
+#25 0x7f13a0f29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t6" name="CT06 - Acessar a aplicação Organo sem preencher o campo cargo no formulário" line="41">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:51.102164" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:51.101959" elapsed="0.484032"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:51.979340" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:51.979498" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55fbde01408a &lt;unknown&gt;
+#1 0x55fbdd807935 &lt;unknown&gt;
+#2 0x55fbdd7f6cb4 &lt;unknown&gt;
+#3 0x55fbdd7f5ab4 &lt;unknown&gt;
+#4 0x55fbdd7f5faf &lt;unknown&gt;
+#5 0x55fbdd817a1a &lt;unknown&gt;
+#6 0x55fbdd80e999 &lt;unknown&gt;
+#7 0x55fbdd80e8ad &lt;unknown&gt;
+#8 0x55fbdd7ebdec &lt;unknown&gt;
+#9 0x55fbdd7eac5f &lt;unknown&gt;
+#10 0x55fbdd8956ec &lt;unknown&gt;
+#11 0x55fbdd885ae3 &lt;unknown&gt;
+#12 0x55fbdd8853f1 &lt;unknown&gt;
+#13 0x55fbdd83fc27 &lt;unknown&gt;
+#14 0x55fbdd83ef3e &lt;unknown&gt;
+#15 0x55fbdd83fa11 &lt;unknown&gt;
+#16 0x55fbddfd5a3c &lt;unknown&gt;
+#17 0x55fbddfd427b &lt;unknown&gt;
+#18 0x55fbddfbef25 &lt;unknown&gt;
+#19 0x55fbddfd4eaa &lt;unknown&gt;
+#20 0x55fbddfa73e9 &lt;unknown&gt;
+#21 0x55fbddffd758 &lt;unknown&gt;
+#22 0x55fbddffd8f5 &lt;unknown&gt;
+#23 0x55fbde012922 &lt;unknown&gt;
+#24 0x7f1524a9cb64 &lt;unknown&gt;
+#25 0x7f1524b29e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.586292" elapsed="0.393862">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55fbde01408a &lt;unknown&gt;
+#1 0x55fbdd807935 &lt;unknown&gt;
+#2 0x55fbdd7f6cb4 &lt;unknown&gt;
+#3 0x55fbdd7f5ab4 &lt;unknown&gt;
+#4 0x55fbdd7f5faf &lt;unknown&gt;
+#5 0x55fbdd817a1a &lt;unknown&gt;
+#6 0x55fbdd80e999 &lt;unknown&gt;
+#7 0x55fbdd80e8ad &lt;unknown&gt;
+#8 0x55fbdd7ebdec &lt;unknown&gt;
+#9 0x55fbdd7eac5f &lt;unknown&gt;
+#10 0x55fbdd8956ec &lt;unknown&gt;
+#11 0x55fbdd885ae3 &lt;unknown&gt;
+#12 0x55fbdd8853f1 &lt;unknown&gt;
+#13 0x55fbdd83fc27 &lt;unknown&gt;
+#14 0x55fbdd83ef3e &lt;unknown&gt;
+#15 0x55fbdd83fa11 &lt;unknown&gt;
+#16 0x55fbddfd5a3c &lt;unknown&gt;
+#17 0x55fbddfd427b &lt;unknown&gt;
+#18 0x55fbddfbef25 &lt;unknown&gt;
+#19 0x55fbddfd4eaa &lt;unknown&gt;
+#20 0x55fbddfa73e9 &lt;unknown&gt;
+#21 0x55fbddffd758 &lt;unknown&gt;
+#22 0x55fbddffd8f5 &lt;unknown&gt;
+#23 0x55fbde012922 &lt;unknown&gt;
+#24 0x7f1524a9cb64 &lt;unknown&gt;
+#25 0x7f1524b29e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.101502" elapsed="0.878798">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55fbde01408a &lt;unknown&gt;
+#1 0x55fbdd807935 &lt;unknown&gt;
+#2 0x55fbdd7f6cb4 &lt;unknown&gt;
+#3 0x55fbdd7f5ab4 &lt;unknown&gt;
+#4 0x55fbdd7f5faf &lt;unknown&gt;
+#5 0x55fbdd817a1a &lt;unknown&gt;
+#6 0x55fbdd80e999 &lt;unknown&gt;
+#7 0x55fbdd80e8ad &lt;unknown&gt;
+#8 0x55fbdd7ebdec &lt;unknown&gt;
+#9 0x55fbdd7eac5f &lt;unknown&gt;
+#10 0x55fbdd8956ec &lt;unknown&gt;
+#11 0x55fbdd885ae3 &lt;unknown&gt;
+#12 0x55fbdd8853f1 &lt;unknown&gt;
+#13 0x55fbdd83fc27 &lt;unknown&gt;
+#14 0x55fbdd83ef3e &lt;unknown&gt;
+#15 0x55fbdd83fa11 &lt;unknown&gt;
+#16 0x55fbddfd5a3c &lt;unknown&gt;
+#17 0x55fbddfd427b &lt;unknown&gt;
+#18 0x55fbddfbef25 &lt;unknown&gt;
+#19 0x55fbddfd4eaa &lt;unknown&gt;
+#20 0x55fbddfa73e9 &lt;unknown&gt;
+#21 0x55fbddffd758 &lt;unknown&gt;
+#22 0x55fbddffd8f5 &lt;unknown&gt;
+#23 0x55fbde012922 &lt;unknown&gt;
+#24 0x7f1524a9cb64 &lt;unknown&gt;
+#25 0x7f1524b29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.101202" elapsed="0.879173">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55fbde01408a &lt;unknown&gt;
+#1 0x55fbdd807935 &lt;unknown&gt;
+#2 0x55fbdd7f6cb4 &lt;unknown&gt;
+#3 0x55fbdd7f5ab4 &lt;unknown&gt;
+#4 0x55fbdd7f5faf &lt;unknown&gt;
+#5 0x55fbdd817a1a &lt;unknown&gt;
+#6 0x55fbdd80e999 &lt;unknown&gt;
+#7 0x55fbdd80e8ad &lt;unknown&gt;
+#8 0x55fbdd7ebdec &lt;unknown&gt;
+#9 0x55fbdd7eac5f &lt;unknown&gt;
+#10 0x55fbdd8956ec &lt;unknown&gt;
+#11 0x55fbdd885ae3 &lt;unknown&gt;
+#12 0x55fbdd8853f1 &lt;unknown&gt;
+#13 0x55fbdd83fc27 &lt;unknown&gt;
+#14 0x55fbdd83ef3e &lt;unknown&gt;
+#15 0x55fbdd83fa11 &lt;unknown&gt;
+#16 0x55fbddfd5a3c &lt;unknown&gt;
+#17 0x55fbddfd427b &lt;unknown&gt;
+#18 0x55fbddfbef25 &lt;unknown&gt;
+#19 0x55fbddfd4eaa &lt;unknown&gt;
+#20 0x55fbddfa73e9 &lt;unknown&gt;
+#21 0x55fbddffd758 &lt;unknown&gt;
+#22 0x55fbddffd8f5 &lt;unknown&gt;
+#23 0x55fbde012922 &lt;unknown&gt;
+#24 0x7f1524a9cb64 &lt;unknown&gt;
+#25 0x7f1524b29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:51.980976" elapsed="0.067374"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:51.980704" elapsed="0.067746"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo cargo e verifica se a mensagem de erro
+é exibida no campo cargo</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.100706" elapsed="0.947786">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x55fbde01408a &lt;unknown&gt;
+#1 0x55fbdd807935 &lt;unknown&gt;
+#2 0x55fbdd7f6cb4 &lt;unknown&gt;
+#3 0x55fbdd7f5ab4 &lt;unknown&gt;
+#4 0x55fbdd7f5faf &lt;unknown&gt;
+#5 0x55fbdd817a1a &lt;unknown&gt;
+#6 0x55fbdd80e999 &lt;unknown&gt;
+#7 0x55fbdd80e8ad &lt;unknown&gt;
+#8 0x55fbdd7ebdec &lt;unknown&gt;
+#9 0x55fbdd7eac5f &lt;unknown&gt;
+#10 0x55fbdd8956ec &lt;unknown&gt;
+#11 0x55fbdd885ae3 &lt;unknown&gt;
+#12 0x55fbdd8853f1 &lt;unknown&gt;
+#13 0x55fbdd83fc27 &lt;unknown&gt;
+#14 0x55fbdd83ef3e &lt;unknown&gt;
+#15 0x55fbdd83fa11 &lt;unknown&gt;
+#16 0x55fbddfd5a3c &lt;unknown&gt;
+#17 0x55fbddfd427b &lt;unknown&gt;
+#18 0x55fbddfbef25 &lt;unknown&gt;
+#19 0x55fbddfd4eaa &lt;unknown&gt;
+#20 0x55fbddfa73e9 &lt;unknown&gt;
+#21 0x55fbddffd758 &lt;unknown&gt;
+#22 0x55fbddffd8f5 &lt;unknown&gt;
+#23 0x55fbde012922 &lt;unknown&gt;
+#24 0x7f1524a9cb64 &lt;unknown&gt;
+#25 0x7f1524b29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t7" name="CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário" line="48">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:52.050165" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:52.049962" elapsed="0.488563"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:52.946360" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:52.946547" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x561b26d7208a &lt;unknown&gt;
+#1 0x561b26565935 &lt;unknown&gt;
+#2 0x561b26554cb4 &lt;unknown&gt;
+#3 0x561b26553ab4 &lt;unknown&gt;
+#4 0x561b26553faf &lt;unknown&gt;
+#5 0x561b26575a1a &lt;unknown&gt;
+#6 0x561b2656c999 &lt;unknown&gt;
+#7 0x561b2656c8ad &lt;unknown&gt;
+#8 0x561b26549dec &lt;unknown&gt;
+#9 0x561b26548c5f &lt;unknown&gt;
+#10 0x561b265f36ec &lt;unknown&gt;
+#11 0x561b265e3ae3 &lt;unknown&gt;
+#12 0x561b265e33f1 &lt;unknown&gt;
+#13 0x561b2659dc27 &lt;unknown&gt;
+#14 0x561b2659cf3e &lt;unknown&gt;
+#15 0x561b2659da11 &lt;unknown&gt;
+#16 0x561b26d33a3c &lt;unknown&gt;
+#17 0x561b26d3227b &lt;unknown&gt;
+#18 0x561b26d1cf25 &lt;unknown&gt;
+#19 0x561b26d32eaa &lt;unknown&gt;
+#20 0x561b26d053e9 &lt;unknown&gt;
+#21 0x561b26d5b758 &lt;unknown&gt;
+#22 0x561b26d5b8f5 &lt;unknown&gt;
+#23 0x561b26d70922 &lt;unknown&gt;
+#24 0x7f8a2de9cb64 &lt;unknown&gt;
+#25 0x7f8a2df29e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:52.538719" elapsed="0.408524">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x561b26d7208a &lt;unknown&gt;
+#1 0x561b26565935 &lt;unknown&gt;
+#2 0x561b26554cb4 &lt;unknown&gt;
+#3 0x561b26553ab4 &lt;unknown&gt;
+#4 0x561b26553faf &lt;unknown&gt;
+#5 0x561b26575a1a &lt;unknown&gt;
+#6 0x561b2656c999 &lt;unknown&gt;
+#7 0x561b2656c8ad &lt;unknown&gt;
+#8 0x561b26549dec &lt;unknown&gt;
+#9 0x561b26548c5f &lt;unknown&gt;
+#10 0x561b265f36ec &lt;unknown&gt;
+#11 0x561b265e3ae3 &lt;unknown&gt;
+#12 0x561b265e33f1 &lt;unknown&gt;
+#13 0x561b2659dc27 &lt;unknown&gt;
+#14 0x561b2659cf3e &lt;unknown&gt;
+#15 0x561b2659da11 &lt;unknown&gt;
+#16 0x561b26d33a3c &lt;unknown&gt;
+#17 0x561b26d3227b &lt;unknown&gt;
+#18 0x561b26d1cf25 &lt;unknown&gt;
+#19 0x561b26d32eaa &lt;unknown&gt;
+#20 0x561b26d053e9 &lt;unknown&gt;
+#21 0x561b26d5b758 &lt;unknown&gt;
+#22 0x561b26d5b8f5 &lt;unknown&gt;
+#23 0x561b26d70922 &lt;unknown&gt;
+#24 0x7f8a2de9cb64 &lt;unknown&gt;
+#25 0x7f8a2df29e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:52.049518" elapsed="0.897870">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x561b26d7208a &lt;unknown&gt;
+#1 0x561b26565935 &lt;unknown&gt;
+#2 0x561b26554cb4 &lt;unknown&gt;
+#3 0x561b26553ab4 &lt;unknown&gt;
+#4 0x561b26553faf &lt;unknown&gt;
+#5 0x561b26575a1a &lt;unknown&gt;
+#6 0x561b2656c999 &lt;unknown&gt;
+#7 0x561b2656c8ad &lt;unknown&gt;
+#8 0x561b26549dec &lt;unknown&gt;
+#9 0x561b26548c5f &lt;unknown&gt;
+#10 0x561b265f36ec &lt;unknown&gt;
+#11 0x561b265e3ae3 &lt;unknown&gt;
+#12 0x561b265e33f1 &lt;unknown&gt;
+#13 0x561b2659dc27 &lt;unknown&gt;
+#14 0x561b2659cf3e &lt;unknown&gt;
+#15 0x561b2659da11 &lt;unknown&gt;
+#16 0x561b26d33a3c &lt;unknown&gt;
+#17 0x561b26d3227b &lt;unknown&gt;
+#18 0x561b26d1cf25 &lt;unknown&gt;
+#19 0x561b26d32eaa &lt;unknown&gt;
+#20 0x561b26d053e9 &lt;unknown&gt;
+#21 0x561b26d5b758 &lt;unknown&gt;
+#22 0x561b26d5b8f5 &lt;unknown&gt;
+#23 0x561b26d70922 &lt;unknown&gt;
+#24 0x7f8a2de9cb64 &lt;unknown&gt;
+#25 0x7f8a2df29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:52.049216" elapsed="0.898252">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x561b26d7208a &lt;unknown&gt;
+#1 0x561b26565935 &lt;unknown&gt;
+#2 0x561b26554cb4 &lt;unknown&gt;
+#3 0x561b26553ab4 &lt;unknown&gt;
+#4 0x561b26553faf &lt;unknown&gt;
+#5 0x561b26575a1a &lt;unknown&gt;
+#6 0x561b2656c999 &lt;unknown&gt;
+#7 0x561b2656c8ad &lt;unknown&gt;
+#8 0x561b26549dec &lt;unknown&gt;
+#9 0x561b26548c5f &lt;unknown&gt;
+#10 0x561b265f36ec &lt;unknown&gt;
+#11 0x561b265e3ae3 &lt;unknown&gt;
+#12 0x561b265e33f1 &lt;unknown&gt;
+#13 0x561b2659dc27 &lt;unknown&gt;
+#14 0x561b2659cf3e &lt;unknown&gt;
+#15 0x561b2659da11 &lt;unknown&gt;
+#16 0x561b26d33a3c &lt;unknown&gt;
+#17 0x561b26d3227b &lt;unknown&gt;
+#18 0x561b26d1cf25 &lt;unknown&gt;
+#19 0x561b26d32eaa &lt;unknown&gt;
+#20 0x561b26d053e9 &lt;unknown&gt;
+#21 0x561b26d5b758 &lt;unknown&gt;
+#22 0x561b26d5b8f5 &lt;unknown&gt;
+#23 0x561b26d70922 &lt;unknown&gt;
+#24 0x7f8a2de9cb64 &lt;unknown&gt;
+#25 0x7f8a2df29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:52.948025" elapsed="0.068389"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:52.947748" elapsed="0.068787"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo time e verifica se a mensagem de erro
+é exibida na lista de opções de time</doc>
+<status status="FAIL" start="2026-12-27T07:19:52.048748" elapsed="0.967835">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x561b26d7208a &lt;unknown&gt;
+#1 0x561b26565935 &lt;unknown&gt;
+#2 0x561b26554cb4 &lt;unknown&gt;
+#3 0x561b26553ab4 &lt;unknown&gt;
+#4 0x561b26553faf &lt;unknown&gt;
+#5 0x561b26575a1a &lt;unknown&gt;
+#6 0x561b2656c999 &lt;unknown&gt;
+#7 0x561b2656c8ad &lt;unknown&gt;
+#8 0x561b26549dec &lt;unknown&gt;
+#9 0x561b26548c5f &lt;unknown&gt;
+#10 0x561b265f36ec &lt;unknown&gt;
+#11 0x561b265e3ae3 &lt;unknown&gt;
+#12 0x561b265e33f1 &lt;unknown&gt;
+#13 0x561b2659dc27 &lt;unknown&gt;
+#14 0x561b2659cf3e &lt;unknown&gt;
+#15 0x561b2659da11 &lt;unknown&gt;
+#16 0x561b26d33a3c &lt;unknown&gt;
+#17 0x561b26d3227b &lt;unknown&gt;
+#18 0x561b26d1cf25 &lt;unknown&gt;
+#19 0x561b26d32eaa &lt;unknown&gt;
+#20 0x561b26d053e9 &lt;unknown&gt;
+#21 0x561b26d5b758 &lt;unknown&gt;
+#22 0x561b26d5b8f5 &lt;unknown&gt;
+#23 0x561b26d70922 &lt;unknown&gt;
+#24 0x7f8a2de9cb64 &lt;unknown&gt;
+#25 0x7f8a2df29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t8" name="CT08 - Acessar a aplicação Organo e criar mais de um card no time Programação com sucesso" line="55">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:53.017997" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:53.017859" elapsed="0.530063"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:53.961826" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:53.962011" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5613eee1408a &lt;unknown&gt;
+#1 0x5613ee607935 &lt;unknown&gt;
+#2 0x5613ee5f6cb4 &lt;unknown&gt;
+#3 0x5613ee5f5ab4 &lt;unknown&gt;
+#4 0x5613ee5f5faf &lt;unknown&gt;
+#5 0x5613ee617a1a &lt;unknown&gt;
+#6 0x5613ee60e999 &lt;unknown&gt;
+#7 0x5613ee60e8ad &lt;unknown&gt;
+#8 0x5613ee5ebdec &lt;unknown&gt;
+#9 0x5613ee5eac5f &lt;unknown&gt;
+#10 0x5613ee6956ec &lt;unknown&gt;
+#11 0x5613ee685ae3 &lt;unknown&gt;
+#12 0x5613ee6853f1 &lt;unknown&gt;
+#13 0x5613ee63fc27 &lt;unknown&gt;
+#14 0x5613ee63ef3e &lt;unknown&gt;
+#15 0x5613ee63fa11 &lt;unknown&gt;
+#16 0x5613eedd5a3c &lt;unknown&gt;
+#17 0x5613eedd427b &lt;unknown&gt;
+#18 0x5613eedbef25 &lt;unknown&gt;
+#19 0x5613eedd4eaa &lt;unknown&gt;
+#20 0x5613eeda73e9 &lt;unknown&gt;
+#21 0x5613eedfd758 &lt;unknown&gt;
+#22 0x5613eedfd8f5 &lt;unknown&gt;
+#23 0x5613eee12922 &lt;unknown&gt;
+#24 0x7fa02389cb64 &lt;unknown&gt;
+#25 0x7fa023929e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:53.548247" elapsed="0.414429">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5613eee1408a &lt;unknown&gt;
+#1 0x5613ee607935 &lt;unknown&gt;
+#2 0x5613ee5f6cb4 &lt;unknown&gt;
+#3 0x5613ee5f5ab4 &lt;unknown&gt;
+#4 0x5613ee5f5faf &lt;unknown&gt;
+#5 0x5613ee617a1a &lt;unknown&gt;
+#6 0x5613ee60e999 &lt;unknown&gt;
+#7 0x5613ee60e8ad &lt;unknown&gt;
+#8 0x5613ee5ebdec &lt;unknown&gt;
+#9 0x5613ee5eac5f &lt;unknown&gt;
+#10 0x5613ee6956ec &lt;unknown&gt;
+#11 0x5613ee685ae3 &lt;unknown&gt;
+#12 0x5613ee6853f1 &lt;unknown&gt;
+#13 0x5613ee63fc27 &lt;unknown&gt;
+#14 0x5613ee63ef3e &lt;unknown&gt;
+#15 0x5613ee63fa11 &lt;unknown&gt;
+#16 0x5613eedd5a3c &lt;unknown&gt;
+#17 0x5613eedd427b &lt;unknown&gt;
+#18 0x5613eedbef25 &lt;unknown&gt;
+#19 0x5613eedd4eaa &lt;unknown&gt;
+#20 0x5613eeda73e9 &lt;unknown&gt;
+#21 0x5613eedfd758 &lt;unknown&gt;
+#22 0x5613eedfd8f5 &lt;unknown&gt;
+#23 0x5613eee12922 &lt;unknown&gt;
+#24 0x7fa02389cb64 &lt;unknown&gt;
+#25 0x7fa023929e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:53.017533" elapsed="0.945306">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5613eee1408a &lt;unknown&gt;
+#1 0x5613ee607935 &lt;unknown&gt;
+#2 0x5613ee5f6cb4 &lt;unknown&gt;
+#3 0x5613ee5f5ab4 &lt;unknown&gt;
+#4 0x5613ee5f5faf &lt;unknown&gt;
+#5 0x5613ee617a1a &lt;unknown&gt;
+#6 0x5613ee60e999 &lt;unknown&gt;
+#7 0x5613ee60e8ad &lt;unknown&gt;
+#8 0x5613ee5ebdec &lt;unknown&gt;
+#9 0x5613ee5eac5f &lt;unknown&gt;
+#10 0x5613ee6956ec &lt;unknown&gt;
+#11 0x5613ee685ae3 &lt;unknown&gt;
+#12 0x5613ee6853f1 &lt;unknown&gt;
+#13 0x5613ee63fc27 &lt;unknown&gt;
+#14 0x5613ee63ef3e &lt;unknown&gt;
+#15 0x5613ee63fa11 &lt;unknown&gt;
+#16 0x5613eedd5a3c &lt;unknown&gt;
+#17 0x5613eedd427b &lt;unknown&gt;
+#18 0x5613eedbef25 &lt;unknown&gt;
+#19 0x5613eedd4eaa &lt;unknown&gt;
+#20 0x5613eeda73e9 &lt;unknown&gt;
+#21 0x5613eedfd758 &lt;unknown&gt;
+#22 0x5613eedfd8f5 &lt;unknown&gt;
+#23 0x5613eee12922 &lt;unknown&gt;
+#24 0x7fa02389cb64 &lt;unknown&gt;
+#25 0x7fa023929e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:53.017318" elapsed="0.945600">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5613eee1408a &lt;unknown&gt;
+#1 0x5613ee607935 &lt;unknown&gt;
+#2 0x5613ee5f6cb4 &lt;unknown&gt;
+#3 0x5613ee5f5ab4 &lt;unknown&gt;
+#4 0x5613ee5f5faf &lt;unknown&gt;
+#5 0x5613ee617a1a &lt;unknown&gt;
+#6 0x5613ee60e999 &lt;unknown&gt;
+#7 0x5613ee60e8ad &lt;unknown&gt;
+#8 0x5613ee5ebdec &lt;unknown&gt;
+#9 0x5613ee5eac5f &lt;unknown&gt;
+#10 0x5613ee6956ec &lt;unknown&gt;
+#11 0x5613ee685ae3 &lt;unknown&gt;
+#12 0x5613ee6853f1 &lt;unknown&gt;
+#13 0x5613ee63fc27 &lt;unknown&gt;
+#14 0x5613ee63ef3e &lt;unknown&gt;
+#15 0x5613ee63fa11 &lt;unknown&gt;
+#16 0x5613eedd5a3c &lt;unknown&gt;
+#17 0x5613eedd427b &lt;unknown&gt;
+#18 0x5613eedbef25 &lt;unknown&gt;
+#19 0x5613eedd4eaa &lt;unknown&gt;
+#20 0x5613eeda73e9 &lt;unknown&gt;
+#21 0x5613eedfd758 &lt;unknown&gt;
+#22 0x5613eedfd8f5 &lt;unknown&gt;
+#23 0x5613eee12922 &lt;unknown&gt;
+#24 0x7fa02389cb64 &lt;unknown&gt;
+#25 0x7fa023929e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:53.963431" elapsed="0.068399"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:53.963195" elapsed="0.068752"/>
+</kw>
+<doc>Cria três cards no time Programação e verifica se todos aparecem na seção do time</doc>
+<status status="FAIL" start="2026-12-27T07:19:53.016928" elapsed="1.015065">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5613eee1408a &lt;unknown&gt;
+#1 0x5613ee607935 &lt;unknown&gt;
+#2 0x5613ee5f6cb4 &lt;unknown&gt;
+#3 0x5613ee5f5ab4 &lt;unknown&gt;
+#4 0x5613ee5f5faf &lt;unknown&gt;
+#5 0x5613ee617a1a &lt;unknown&gt;
+#6 0x5613ee60e999 &lt;unknown&gt;
+#7 0x5613ee60e8ad &lt;unknown&gt;
+#8 0x5613ee5ebdec &lt;unknown&gt;
+#9 0x5613ee5eac5f &lt;unknown&gt;
+#10 0x5613ee6956ec &lt;unknown&gt;
+#11 0x5613ee685ae3 &lt;unknown&gt;
+#12 0x5613ee6853f1 &lt;unknown&gt;
+#13 0x5613ee63fc27 &lt;unknown&gt;
+#14 0x5613ee63ef3e &lt;unknown&gt;
+#15 0x5613ee63fa11 &lt;unknown&gt;
+#16 0x5613eedd5a3c &lt;unknown&gt;
+#17 0x5613eedd427b &lt;unknown&gt;
+#18 0x5613eedbef25 &lt;unknown&gt;
+#19 0x5613eedd4eaa &lt;unknown&gt;
+#20 0x5613eeda73e9 &lt;unknown&gt;
+#21 0x5613eedfd758 &lt;unknown&gt;
+#22 0x5613eedfd8f5 &lt;unknown&gt;
+#23 0x5613eee12922 &lt;unknown&gt;
+#24 0x7fa02389cb64 &lt;unknown&gt;
+#25 0x7fa023929e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t9" name="CT09 - Acessar a aplicação Organo e criar mais de um card no time Front-End com sucesso" line="61">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:54.033358" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:54.033215" elapsed="0.495934"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:54.929532" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-9.png"&gt;&lt;img src="selenium-screenshot-9.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:54.929735" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56039a41f08a &lt;unknown&gt;
+#1 0x560399c12935 &lt;unknown&gt;
+#2 0x560399c01cb4 &lt;unknown&gt;
+#3 0x560399c00ab4 &lt;unknown&gt;
+#4 0x560399c00faf &lt;unknown&gt;
+#5 0x560399c22a1a &lt;unknown&gt;
+#6 0x560399c19999 &lt;unknown&gt;
+#7 0x560399c198ad &lt;unknown&gt;
+#8 0x560399bf6dec &lt;unknown&gt;
+#9 0x560399bf5c5f &lt;unknown&gt;
+#10 0x560399ca06ec &lt;unknown&gt;
+#11 0x560399c90ae3 &lt;unknown&gt;
+#12 0x560399c903f1 &lt;unknown&gt;
+#13 0x560399c4ac27 &lt;unknown&gt;
+#14 0x560399c49f3e &lt;unknown&gt;
+#15 0x560399c4aa11 &lt;unknown&gt;
+#16 0x56039a3e0a3c &lt;unknown&gt;
+#17 0x56039a3df27b &lt;unknown&gt;
+#18 0x56039a3c9f25 &lt;unknown&gt;
+#19 0x56039a3dfeaa &lt;unknown&gt;
+#20 0x56039a3b23e9 &lt;unknown&gt;
+#21 0x56039a408758 &lt;unknown&gt;
+#22 0x56039a4088f5 &lt;unknown&gt;
+#23 0x56039a41d922 &lt;unknown&gt;
+#24 0x7fa6c509cb64 &lt;unknown&gt;
+#25 0x7fa6c5129e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:54.529822" elapsed="0.400621">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56039a41f08a &lt;unknown&gt;
+#1 0x560399c12935 &lt;unknown&gt;
+#2 0x560399c01cb4 &lt;unknown&gt;
+#3 0x560399c00ab4 &lt;unknown&gt;
+#4 0x560399c00faf &lt;unknown&gt;
+#5 0x560399c22a1a &lt;unknown&gt;
+#6 0x560399c19999 &lt;unknown&gt;
+#7 0x560399c198ad &lt;unknown&gt;
+#8 0x560399bf6dec &lt;unknown&gt;
+#9 0x560399bf5c5f &lt;unknown&gt;
+#10 0x560399ca06ec &lt;unknown&gt;
+#11 0x560399c90ae3 &lt;unknown&gt;
+#12 0x560399c903f1 &lt;unknown&gt;
+#13 0x560399c4ac27 &lt;unknown&gt;
+#14 0x560399c49f3e &lt;unknown&gt;
+#15 0x560399c4aa11 &lt;unknown&gt;
+#16 0x56039a3e0a3c &lt;unknown&gt;
+#17 0x56039a3df27b &lt;unknown&gt;
+#18 0x56039a3c9f25 &lt;unknown&gt;
+#19 0x56039a3dfeaa &lt;unknown&gt;
+#20 0x56039a3b23e9 &lt;unknown&gt;
+#21 0x56039a408758 &lt;unknown&gt;
+#22 0x56039a4088f5 &lt;unknown&gt;
+#23 0x56039a41d922 &lt;unknown&gt;
+#24 0x7fa6c509cb64 &lt;unknown&gt;
+#25 0x7fa6c5129e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:54.032897" elapsed="0.897694">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56039a41f08a &lt;unknown&gt;
+#1 0x560399c12935 &lt;unknown&gt;
+#2 0x560399c01cb4 &lt;unknown&gt;
+#3 0x560399c00ab4 &lt;unknown&gt;
+#4 0x560399c00faf &lt;unknown&gt;
+#5 0x560399c22a1a &lt;unknown&gt;
+#6 0x560399c19999 &lt;unknown&gt;
+#7 0x560399c198ad &lt;unknown&gt;
+#8 0x560399bf6dec &lt;unknown&gt;
+#9 0x560399bf5c5f &lt;unknown&gt;
+#10 0x560399ca06ec &lt;unknown&gt;
+#11 0x560399c90ae3 &lt;unknown&gt;
+#12 0x560399c903f1 &lt;unknown&gt;
+#13 0x560399c4ac27 &lt;unknown&gt;
+#14 0x560399c49f3e &lt;unknown&gt;
+#15 0x560399c4aa11 &lt;unknown&gt;
+#16 0x56039a3e0a3c &lt;unknown&gt;
+#17 0x56039a3df27b &lt;unknown&gt;
+#18 0x56039a3c9f25 &lt;unknown&gt;
+#19 0x56039a3dfeaa &lt;unknown&gt;
+#20 0x56039a3b23e9 &lt;unknown&gt;
+#21 0x56039a408758 &lt;unknown&gt;
+#22 0x56039a4088f5 &lt;unknown&gt;
+#23 0x56039a41d922 &lt;unknown&gt;
+#24 0x7fa6c509cb64 &lt;unknown&gt;
+#25 0x7fa6c5129e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:54.032653" elapsed="0.898015">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56039a41f08a &lt;unknown&gt;
+#1 0x560399c12935 &lt;unknown&gt;
+#2 0x560399c01cb4 &lt;unknown&gt;
+#3 0x560399c00ab4 &lt;unknown&gt;
+#4 0x560399c00faf &lt;unknown&gt;
+#5 0x560399c22a1a &lt;unknown&gt;
+#6 0x560399c19999 &lt;unknown&gt;
+#7 0x560399c198ad &lt;unknown&gt;
+#8 0x560399bf6dec &lt;unknown&gt;
+#9 0x560399bf5c5f &lt;unknown&gt;
+#10 0x560399ca06ec &lt;unknown&gt;
+#11 0x560399c90ae3 &lt;unknown&gt;
+#12 0x560399c903f1 &lt;unknown&gt;
+#13 0x560399c4ac27 &lt;unknown&gt;
+#14 0x560399c49f3e &lt;unknown&gt;
+#15 0x560399c4aa11 &lt;unknown&gt;
+#16 0x56039a3e0a3c &lt;unknown&gt;
+#17 0x56039a3df27b &lt;unknown&gt;
+#18 0x56039a3c9f25 &lt;unknown&gt;
+#19 0x56039a3dfeaa &lt;unknown&gt;
+#20 0x56039a3b23e9 &lt;unknown&gt;
+#21 0x56039a408758 &lt;unknown&gt;
+#22 0x56039a4088f5 &lt;unknown&gt;
+#23 0x56039a41d922 &lt;unknown&gt;
+#24 0x7fa6c509cb64 &lt;unknown&gt;
+#25 0x7fa6c5129e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:54.931209" elapsed="0.067940"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:54.930972" elapsed="0.068281"/>
+</kw>
+<doc>Cria dois cards no time Front-End e verifica a quantidade na seção correta</doc>
+<status status="FAIL" start="2026-12-27T07:19:54.032257" elapsed="0.967039">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x56039a41f08a &lt;unknown&gt;
+#1 0x560399c12935 &lt;unknown&gt;
+#2 0x560399c01cb4 &lt;unknown&gt;
+#3 0x560399c00ab4 &lt;unknown&gt;
+#4 0x560399c00faf &lt;unknown&gt;
+#5 0x560399c22a1a &lt;unknown&gt;
+#6 0x560399c19999 &lt;unknown&gt;
+#7 0x560399c198ad &lt;unknown&gt;
+#8 0x560399bf6dec &lt;unknown&gt;
+#9 0x560399bf5c5f &lt;unknown&gt;
+#10 0x560399ca06ec &lt;unknown&gt;
+#11 0x560399c90ae3 &lt;unknown&gt;
+#12 0x560399c903f1 &lt;unknown&gt;
+#13 0x560399c4ac27 &lt;unknown&gt;
+#14 0x560399c49f3e &lt;unknown&gt;
+#15 0x560399c4aa11 &lt;unknown&gt;
+#16 0x56039a3e0a3c &lt;unknown&gt;
+#17 0x56039a3df27b &lt;unknown&gt;
+#18 0x56039a3c9f25 &lt;unknown&gt;
+#19 0x56039a3dfeaa &lt;unknown&gt;
+#20 0x56039a3b23e9 &lt;unknown&gt;
+#21 0x56039a408758 &lt;unknown&gt;
+#22 0x56039a4088f5 &lt;unknown&gt;
+#23 0x56039a41d922 &lt;unknown&gt;
+#24 0x7fa6c509cb64 &lt;unknown&gt;
+#25 0x7fa6c5129e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t10" name="CT10 - Acessar a aplicação Organo e criar um card para todos os times com sucesso" line="67">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:55.000546" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:55.000402" elapsed="0.469930"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:55.862455" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-10.png"&gt;&lt;img src="selenium-screenshot-10.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:19:55.862635" level="FAIL">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5595ead8008a &lt;unknown&gt;
+#1 0x5595ea573935 &lt;unknown&gt;
+#2 0x5595ea562cb4 &lt;unknown&gt;
+#3 0x5595ea561ab4 &lt;unknown&gt;
+#4 0x5595ea561faf &lt;unknown&gt;
+#5 0x5595ea583a1a &lt;unknown&gt;
+#6 0x5595ea57a999 &lt;unknown&gt;
+#7 0x5595ea57a8ad &lt;unknown&gt;
+#8 0x5595ea557dec &lt;unknown&gt;
+#9 0x5595ea556c5f &lt;unknown&gt;
+#10 0x5595ea6016ec &lt;unknown&gt;
+#11 0x5595ea5f1ae3 &lt;unknown&gt;
+#12 0x5595ea5f13f1 &lt;unknown&gt;
+#13 0x5595ea5abc27 &lt;unknown&gt;
+#14 0x5595ea5aaf3e &lt;unknown&gt;
+#15 0x5595ea5aba11 &lt;unknown&gt;
+#16 0x5595ead41a3c &lt;unknown&gt;
+#17 0x5595ead4027b &lt;unknown&gt;
+#18 0x5595ead2af25 &lt;unknown&gt;
+#19 0x5595ead40eaa &lt;unknown&gt;
+#20 0x5595ead133e9 &lt;unknown&gt;
+#21 0x5595ead69758 &lt;unknown&gt;
+#22 0x5595ead698f5 &lt;unknown&gt;
+#23 0x5595ead7e922 &lt;unknown&gt;
+#24 0x7f045fc9cb64 &lt;unknown&gt;
+#25 0x7f045fd29e8c &lt;unknown&gt;
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-12-27T07:19:55.470603" elapsed="0.392755">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5595ead8008a &lt;unknown&gt;
+#1 0x5595ea573935 &lt;unknown&gt;
+#2 0x5595ea562cb4 &lt;unknown&gt;
+#3 0x5595ea561ab4 &lt;unknown&gt;
+#4 0x5595ea561faf &lt;unknown&gt;
+#5 0x5595ea583a1a &lt;unknown&gt;
+#6 0x5595ea57a999 &lt;unknown&gt;
+#7 0x5595ea57a8ad &lt;unknown&gt;
+#8 0x5595ea557dec &lt;unknown&gt;
+#9 0x5595ea556c5f &lt;unknown&gt;
+#10 0x5595ea6016ec &lt;unknown&gt;
+#11 0x5595ea5f1ae3 &lt;unknown&gt;
+#12 0x5595ea5f13f1 &lt;unknown&gt;
+#13 0x5595ea5abc27 &lt;unknown&gt;
+#14 0x5595ea5aaf3e &lt;unknown&gt;
+#15 0x5595ea5aba11 &lt;unknown&gt;
+#16 0x5595ead41a3c &lt;unknown&gt;
+#17 0x5595ead4027b &lt;unknown&gt;
+#18 0x5595ead2af25 &lt;unknown&gt;
+#19 0x5595ead40eaa &lt;unknown&gt;
+#20 0x5595ead133e9 &lt;unknown&gt;
+#21 0x5595ead69758 &lt;unknown&gt;
+#22 0x5595ead698f5 &lt;unknown&gt;
+#23 0x5595ead7e922 &lt;unknown&gt;
+#24 0x7f045fc9cb64 &lt;unknown&gt;
+#25 0x7f045fd29e8c &lt;unknown&gt;
+</status>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:55.000088" elapsed="0.863417">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5595ead8008a &lt;unknown&gt;
+#1 0x5595ea573935 &lt;unknown&gt;
+#2 0x5595ea562cb4 &lt;unknown&gt;
+#3 0x5595ea561ab4 &lt;unknown&gt;
+#4 0x5595ea561faf &lt;unknown&gt;
+#5 0x5595ea583a1a &lt;unknown&gt;
+#6 0x5595ea57a999 &lt;unknown&gt;
+#7 0x5595ea57a8ad &lt;unknown&gt;
+#8 0x5595ea557dec &lt;unknown&gt;
+#9 0x5595ea556c5f &lt;unknown&gt;
+#10 0x5595ea6016ec &lt;unknown&gt;
+#11 0x5595ea5f1ae3 &lt;unknown&gt;
+#12 0x5595ea5f13f1 &lt;unknown&gt;
+#13 0x5595ea5abc27 &lt;unknown&gt;
+#14 0x5595ea5aaf3e &lt;unknown&gt;
+#15 0x5595ea5aba11 &lt;unknown&gt;
+#16 0x5595ead41a3c &lt;unknown&gt;
+#17 0x5595ead4027b &lt;unknown&gt;
+#18 0x5595ead2af25 &lt;unknown&gt;
+#19 0x5595ead40eaa &lt;unknown&gt;
+#20 0x5595ead133e9 &lt;unknown&gt;
+#21 0x5595ead69758 &lt;unknown&gt;
+#22 0x5595ead698f5 &lt;unknown&gt;
+#23 0x5595ead7e922 &lt;unknown&gt;
+#24 0x7f045fc9cb64 &lt;unknown&gt;
+#25 0x7f045fd29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:54.999881" elapsed="0.863703">WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5595ead8008a &lt;unknown&gt;
+#1 0x5595ea573935 &lt;unknown&gt;
+#2 0x5595ea562cb4 &lt;unknown&gt;
+#3 0x5595ea561ab4 &lt;unknown&gt;
+#4 0x5595ea561faf &lt;unknown&gt;
+#5 0x5595ea583a1a &lt;unknown&gt;
+#6 0x5595ea57a999 &lt;unknown&gt;
+#7 0x5595ea57a8ad &lt;unknown&gt;
+#8 0x5595ea557dec &lt;unknown&gt;
+#9 0x5595ea556c5f &lt;unknown&gt;
+#10 0x5595ea6016ec &lt;unknown&gt;
+#11 0x5595ea5f1ae3 &lt;unknown&gt;
+#12 0x5595ea5f13f1 &lt;unknown&gt;
+#13 0x5595ea5abc27 &lt;unknown&gt;
+#14 0x5595ea5aaf3e &lt;unknown&gt;
+#15 0x5595ea5aba11 &lt;unknown&gt;
+#16 0x5595ead41a3c &lt;unknown&gt;
+#17 0x5595ead4027b &lt;unknown&gt;
+#18 0x5595ead2af25 &lt;unknown&gt;
+#19 0x5595ead40eaa &lt;unknown&gt;
+#20 0x5595ead133e9 &lt;unknown&gt;
+#21 0x5595ead69758 &lt;unknown&gt;
+#22 0x5595ead698f5 &lt;unknown&gt;
+#23 0x5595ead7e922 &lt;unknown&gt;
+#24 0x7f045fc9cb64 &lt;unknown&gt;
+#25 0x7f045fd29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:55.864136" elapsed="0.069382"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:55.863895" elapsed="0.069737"/>
+</kw>
+<doc>Cria um card para cada time disponível e verifica se cada time possui um card na seção correta</doc>
+<status status="FAIL" start="2026-12-27T07:19:54.999526" elapsed="0.934151">Setup failed:
+WebDriverException: Message: unknown error: JavaScript code failed
+from unknown command: 'Runtime.evaluate' wasn't found
+  (Session info: chrome=158.0.8127.88)
+Stacktrace:
+#0 0x5595ead8008a &lt;unknown&gt;
+#1 0x5595ea573935 &lt;unknown&gt;
+#2 0x5595ea562cb4 &lt;unknown&gt;
+#3 0x5595ea561ab4 &lt;unknown&gt;
+#4 0x5595ea561faf &lt;unknown&gt;
+#5 0x5595ea583a1a &lt;unknown&gt;
+#6 0x5595ea57a999 &lt;unknown&gt;
+#7 0x5595ea57a8ad &lt;unknown&gt;
+#8 0x5595ea557dec &lt;unknown&gt;
+#9 0x5595ea556c5f &lt;unknown&gt;
+#10 0x5595ea6016ec &lt;unknown&gt;
+#11 0x5595ea5f1ae3 &lt;unknown&gt;
+#12 0x5595ea5f13f1 &lt;unknown&gt;
+#13 0x5595ea5abc27 &lt;unknown&gt;
+#14 0x5595ea5aaf3e &lt;unknown&gt;
+#15 0x5595ea5aba11 &lt;unknown&gt;
+#16 0x5595ead41a3c &lt;unknown&gt;
+#17 0x5595ead4027b &lt;unknown&gt;
+#18 0x5595ead2af25 &lt;unknown&gt;
+#19 0x5595ead40eaa &lt;unknown&gt;
+#20 0x5595ead133e9 &lt;unknown&gt;
+#21 0x5595ead69758 &lt;unknown&gt;
+#22 0x5595ead698f5 &lt;unknown&gt;
+#23 0x5595ead7e922 &lt;unknown&gt;
+#24 0x7f045fc9cb64 &lt;unknown&gt;
+#25 0x7f045fd29e8c &lt;unknown&gt;
+</status>
+</test>
+<status status="FAIL" start="2026-12-27T07:19:38.164543" elapsed="17.769611"/>
+</suite>
+<status status="FAIL" start="2026-12-27T07:19:38.144885" elapsed="17.789636"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="10" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="10" skip="0">Tests</stat>
+<stat name="E2E Testes Organo" id="s1-s1" pass="0" fail="10" skip="0">Tests.E2E Testes Organo</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

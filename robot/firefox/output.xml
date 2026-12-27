@@ -1,0 +1,3041 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.13.18 on linux)" generated="2026-12-27T07:19:36.409579" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/home/runner/work/trilha-carreira-qa-alura/trilha-carreira-qa-alura/automacao-robot-framework/tests">
+<suite id="s1-s1" name="E2E Testes Organo" source="/home/runner/work/trilha-carreira-qa-alura/trilha-carreira-qa-alura/automacao-robot-framework/tests/e2e_testes_organo.robot">
+<test id="s1-s1-t1" name="CT01 - Acessar a aplicação Organo" line="10">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:36.765708" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:36.765347" elapsed="14.221584"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:19:50.987258" elapsed="5.003853"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:19:36.763591" elapsed="19.227681"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:19:36.763021" elapsed="19.228322"/>
+</kw>
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:19:55.992200" elapsed="0.013661"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:19:55.991908" elapsed="0.014063"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:56.069187" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:19:56.006209" elapsed="0.063097"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:19:55.991588" elapsed="0.077812"/>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:56.069967" elapsed="0.503249"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:56.069691" elapsed="0.503653"/>
+</kw>
+<doc>Acessa a aplicação Organo e verifica se a página inicial foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:19:36.761671" elapsed="19.811732"/>
+</test>
+<test id="s1-s1-t2" name="CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso" line="14">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:56.575210" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:19:56.574979" elapsed="2.546966"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:19:59.122304" elapsed="5.003691"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:19:56.574543" elapsed="7.551607"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:19:56.574282" elapsed="7.551929"/>
+</kw>
+<kw name="Dado que eu esteja na aplicação Organo e preencha os campos do formulário" owner="e2e_testes_organo">
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.127233" elapsed="0.013115"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:20:04.126962" elapsed="0.013500"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.186632" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.140672" elapsed="0.046066"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:04.126737" elapsed="0.060088"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.187647" elapsed="0.032184"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:04.187405" elapsed="0.032537"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.220429" level="INFO">Typing text 'Akemi' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.220152" elapsed="0.039879"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.260743" level="INFO">Typing text 'Desenvolvedora' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.260366" elapsed="0.039182"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.300192" level="INFO">Typing text 'https://picsum.photos/200/300' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.299826" elapsed="0.089603"/>
+</kw>
+<arg>${NOME_COLABORADOR}</arg>
+<arg>${CARGO_COLABORADOR}</arg>
+<arg>${IMAGEM_COLABORADOR}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:04.187026" elapsed="0.202729"/>
+</kw>
+<kw name="Selecionar o time &quot;Programação&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.395209" elapsed="0.029248"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:04.394595" elapsed="0.030040"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:04.425204" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.424839" elapsed="0.000396"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.425596" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.425391" elapsed="0.142671"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.568624" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.568350" elapsed="0.059059"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:20:04.390556" elapsed="0.236975"/>
+</kw>
+<doc>Preenche os campos do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:04.126460" elapsed="0.501126"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.628357" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.628135" elapsed="0.069498"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:04.627801" elapsed="0.069953"/>
+</kw>
+<kw name="Então um card será criado na seção do time esperado" owner="e2e_testes_organo">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.706870" level="INFO">Element 'class:colaborador' is displayed.</msg>
+<arg>${CARD_COLABORADOR}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.698329" elapsed="0.008647"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:04.754656" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:20:04.754856" level="FAIL">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</msg>
+<arg>${CARD_COLABORADOR}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="FAIL" start="2026-12-27T07:20:04.707220" elapsed="0.049481">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-12-27T07:20:04.756975" elapsed="0.000033"/>
+</kw>
+<doc>Verifica se o card foi criado na seção do time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:20:04.697988" elapsed="0.059179">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:20:04.757719" elapsed="0.549482"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:20:04.757463" elapsed="0.549864"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche o formulário e verifica se o card foi criado na seção do time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:19:56.573789" elapsed="8.733603">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</test>
+<test id="s1-s1-t3" name="CT03 - Acessar a aplicação Organo e não preencher os campos obrigatórios do formulário" line="20">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:05.309103" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:20:05.308893" elapsed="2.455486"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:20:07.764748" elapsed="5.007894"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:20:05.308491" elapsed="7.464392"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:20:05.308231" elapsed="7.464792"/>
+</kw>
+<kw name="Dado que eu esteja na aplicação Organo e não preencho os campos do formulário" owner="e2e_testes_organo">
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:20:12.774393" elapsed="0.013294"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:20:12.774147" elapsed="0.013649"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:12.833994" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:12.788006" elapsed="0.046114"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:12.773891" elapsed="0.060319"/>
+</kw>
+<doc>Mantém os campos obrigatórios vazios para testar as validações</doc>
+<status status="PASS" start="2026-12-27T07:20:12.773514" elapsed="0.060747"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:12.834972" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:12.834755" elapsed="0.080924"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:12.834458" elapsed="0.081344"/>
+</kw>
+<kw name="Então uma mensagem de erro será exibida informando quais são os campos obrigatórios" owner="e2e_testes_organo">
+<kw name="Então será exibida uma mensagem de erro no campo nome" owner="e2e_testes_organo">
+<kw name="Validar mensagem de erro de campo obrigatório" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:12.917056" elapsed="0.010265"/>
+</kw>
+<arg>${LOCATOR}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:12.916810" elapsed="0.010651"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:12.928101" level="INFO">Verifying element 'id:form-nome-erro' contains exact text 'O campo nome deve ser preenchido'.</msg>
+<arg>${LOCATOR}</arg>
+<arg>${MENSAGEM}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-12-27T07:20:12.927697" elapsed="0.008841"/>
+</kw>
+<arg>${ERRO_CAMPO_NOME}</arg>
+<arg>${MSG_ERRO_NOME}</arg>
+<doc>Valida se a mensagem de erro do campo obrigatório é exibida corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:12.916549" elapsed="0.020091"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ERRO_CAMPO_NOME}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-27T07:20:12.936800" elapsed="0.280813"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:13.253236" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.217896" elapsed="0.035454"/>
+</kw>
+<doc>Verifica se a mensagem de erro é exibida no campo nome</doc>
+<status status="PASS" start="2026-12-27T07:20:12.916345" elapsed="0.337106"/>
+</kw>
+<kw name="Então será exibida uma mensagem de erro no campo cargo" owner="e2e_testes_organo">
+<kw name="Validar mensagem de erro de campo obrigatório" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.254468" elapsed="0.009293"/>
+</kw>
+<arg>${LOCATOR}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:13.254237" elapsed="0.009635"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:13.264375" level="INFO">Verifying element 'id:form-cargo-erro' contains exact text 'O campo cargo deve ser preenchido'.</msg>
+<arg>${LOCATOR}</arg>
+<arg>${MENSAGEM}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.264078" elapsed="0.007995"/>
+</kw>
+<arg>${ERRO_CAMPO_CARGO}</arg>
+<arg>${MSG_ERRO_CARGO}</arg>
+<doc>Valida se a mensagem de erro do campo obrigatório é exibida corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:13.253934" elapsed="0.018254"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ERRO_CAMPO_CARGO}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.272359" elapsed="0.266831"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:13.574725" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.539476" elapsed="0.035376"/>
+</kw>
+<doc>Verifica se a mensagem de erro é exibida no campo cargo</doc>
+<status status="PASS" start="2026-12-27T07:20:13.253664" elapsed="0.321285"/>
+</kw>
+<kw name="Então será exibida uma mensagem de erro na lista de opções de time" owner="e2e_testes_organo">
+<kw name="Validar mensagem de erro de campo obrigatório" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.576001" elapsed="0.008700"/>
+</kw>
+<arg>${LOCATOR}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:13.575734" elapsed="0.009074"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:13.585272" level="INFO">Verifying element 'id:form-times-erro' contains exact text 'Selecione um time para essa pessoa'.</msg>
+<arg>${LOCATOR}</arg>
+<arg>${MENSAGEM}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.584973" elapsed="0.007866"/>
+</kw>
+<arg>${ERRO_CAMPO_TIME}</arg>
+<arg>${MSG_ERRO_TIME}</arg>
+<doc>Valida se a mensagem de erro do campo obrigatório é exibida corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:13.575471" elapsed="0.017469"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ERRO_CAMPO_TIME}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.593127" elapsed="0.260827"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:13.888219" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.854257" elapsed="0.034073"/>
+</kw>
+<doc>Verifica se a mensagem de erro é exibida na lista de opções de time</doc>
+<status status="PASS" start="2026-12-27T07:20:13.575201" elapsed="0.313246"/>
+</kw>
+<doc>Verifica se a mensagem de erro é exibida informando quais são os campos obrigatórios</doc>
+<status status="PASS" start="2026-12-27T07:20:12.916035" elapsed="0.972466"/>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:20:13.889036" elapsed="0.488928"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:20:13.888770" elapsed="0.489361"/>
+</kw>
+<doc>Acessa a aplicação Organo, mantém os campos obrigatórios vazios e verifica se a mensagem de erro é exibida informando quais
+são os campos obrigatórios</doc>
+<status status="PASS" start="2026-12-27T07:20:05.307772" elapsed="9.070418"/>
+</test>
+<test id="s1-s1-t4" name="CT04 - Acessar a aplicação Organo e preencher somente os campos obrigatórios do formulario" line="27">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:14.380035" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:20:14.379857" elapsed="2.431944"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:20:16.812199" elapsed="5.006972"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:20:14.379436" elapsed="7.439862"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:20:14.379141" elapsed="7.440214"/>
+</kw>
+<kw name="Dado que eu esteja na aplicação Organo e preencha somente os campos obrigatórios do formulario" owner="e2e_testes_organo">
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.820371" elapsed="0.015330"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:20:21.820127" elapsed="0.015688"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:21.882792" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.836026" elapsed="0.046884"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:21.819897" elapsed="0.063106"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.883853" elapsed="0.010653"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:21.883620" elapsed="0.010994"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:21.895118" level="INFO">Typing text 'Akemi' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.894807" elapsed="0.040763"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:21.936329" level="INFO">Typing text 'Desenvolvedora' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.935906" elapsed="0.033572"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:21.970406" level="INFO">Typing text '' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.969986" elapsed="0.009179"/>
+</kw>
+<arg>${NOME_COLABORADOR}</arg>
+<arg>${CARGO_COLABORADOR}</arg>
+<arg>${EMPTY}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:21.883250" elapsed="0.096020"/>
+</kw>
+<kw name="Selecionar o time &quot;Programação&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.980088" elapsed="0.008227"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:21.979818" elapsed="0.008602"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:21.988906" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.988607" elapsed="0.000329"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:21.989312" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:21.989114" elapsed="0.100791"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:22.090495" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:22.090213" elapsed="0.058672"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:20:21.979513" elapsed="0.169494"/>
+</kw>
+<doc>Preenche os campos obrigatórios e deixa a imagem vazia</doc>
+<status status="PASS" start="2026-12-27T07:20:21.819608" elapsed="0.329484"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:22.149927" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:22.149642" elapsed="0.071836"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:22.149310" elapsed="0.072435"/>
+</kw>
+<kw name="Então um card será criado na seção do time esperado" owner="e2e_testes_organo">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:22.239745" level="INFO">Element 'class:colaborador' is displayed.</msg>
+<arg>${CARD_COLABORADOR}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:22.223480" elapsed="0.016479"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:22.292233" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-9.png"&gt;&lt;img src="selenium-screenshot-9.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:20:22.292401" level="FAIL">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</msg>
+<arg>${CARD_COLABORADOR}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="FAIL" start="2026-12-27T07:20:22.241395" elapsed="0.051968">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-12-27T07:20:22.293612" elapsed="0.000035"/>
+</kw>
+<doc>Verifica se o card foi criado na seção do time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:20:22.222316" elapsed="0.071438">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:20:22.294321" elapsed="0.497296"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:20:22.294029" elapsed="0.497712"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche somente os campos obrigatórios do formulário e verifica se o card foi criado na seção do
+time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:20:14.378493" elapsed="8.413304">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</test>
+<test id="s1-s1-t5" name="CT05 - Acessar a aplicação Organo sem preencher o campo nome no formulário" line="34">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:22.793412" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:20:22.793237" elapsed="2.473896"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:20:25.267454" elapsed="5.003884"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:20:22.792811" elapsed="7.478648"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:20:22.792554" elapsed="7.478960"/>
+</kw>
+<kw name="Dado que eu preencha os campos obrigatórios no formulário exceto o campo nome" owner="e2e_testes_organo">
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.272500" elapsed="0.013535"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:20:30.272263" elapsed="0.013917"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.332768" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-10.png"&gt;&lt;img src="selenium-screenshot-10.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.286399" elapsed="0.046478"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:30.272033" elapsed="0.060933"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.333812" elapsed="0.010493"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:30.333583" elapsed="0.010831"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.344861" level="INFO">Typing text '' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.344600" elapsed="0.018505"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.363599" level="INFO">Typing text 'Desenvolvedora' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.363333" elapsed="0.043104"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.407015" level="INFO">Typing text 'https://picsum.photos/200/300' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.406741" elapsed="0.045460"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>${CARGO_COLABORADOR}</arg>
+<arg>${IMAGEM_COLABORADOR}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:30.333217" elapsed="0.119100"/>
+</kw>
+<kw name="Selecionar o time &quot;Programação&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.453139" elapsed="0.008283"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:30.452866" elapsed="0.008662"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:30.461987" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.461718" elapsed="0.000296"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.462370" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.462184" elapsed="0.086984"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.549710" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.549440" elapsed="0.058819"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:20:30.452566" elapsed="0.155818"/>
+</kw>
+<doc>Preenche os campos obrigatórios no formulário exceto o campo nome</doc>
+<status status="PASS" start="2026-12-27T07:20:30.271757" elapsed="0.336680"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.609219" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.608969" elapsed="0.072246"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:30.608660" elapsed="0.072797"/>
+</kw>
+<kw name="Então será exibida uma mensagem de erro no campo nome" owner="e2e_testes_organo">
+<kw name="Validar mensagem de erro de campo obrigatório" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.684058" elapsed="0.015700"/>
+</kw>
+<arg>${LOCATOR}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:30.683456" elapsed="0.016421"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:30.700366" level="INFO">Verifying element 'id:form-nome-erro' contains exact text 'O campo nome deve ser preenchido'.</msg>
+<arg>${LOCATOR}</arg>
+<arg>${MENSAGEM}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.700087" elapsed="0.009749"/>
+</kw>
+<arg>${ERRO_CAMPO_NOME}</arg>
+<arg>${MSG_ERRO_NOME}</arg>
+<doc>Valida se a mensagem de erro do campo obrigatório é exibida corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:30.682675" elapsed="0.027269"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ERRO_CAMPO_NOME}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.710158" elapsed="0.281513"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:31.026017" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-11.png"&gt;&lt;img src="selenium-screenshot-11.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:30.991955" elapsed="0.034224"/>
+</kw>
+<doc>Verifica se a mensagem de erro é exibida no campo nome</doc>
+<status status="PASS" start="2026-12-27T07:20:30.681986" elapsed="0.344290"/>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:20:31.026826" elapsed="0.493929"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:20:31.026556" elapsed="0.494330"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo nome e verifica se a mensagem de erro
+é exibida no campo nome</doc>
+<status status="PASS" start="2026-12-27T07:20:22.792132" elapsed="8.728807"/>
+</test>
+<test id="s1-s1-t6" name="CT06 - Acessar a aplicação Organo sem preencher o campo cargo no formulário" line="41">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:31.522609" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:20:31.522442" elapsed="2.468321"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:20:33.991118" elapsed="5.008247"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:20:31.522011" elapsed="7.477474"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:20:31.521724" elapsed="7.477814"/>
+</kw>
+<kw name="Dado que eu preencha os campos obrigatórios no formulário exceto o campo cargo" owner="e2e_testes_organo">
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.000521" elapsed="0.013289"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:20:39.000286" elapsed="0.013640"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.058967" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-12.png"&gt;&lt;img src="selenium-screenshot-12.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.014183" elapsed="0.044961"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:39.000069" elapsed="0.059174"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.062223" elapsed="0.010006"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:39.059809" elapsed="0.012517"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.072732" level="INFO">Typing text 'Akemi' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.072493" elapsed="0.038737"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.111781" level="INFO">Typing text '' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.111509" elapsed="0.008029"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.120065" level="INFO">Typing text 'https://picsum.photos/200/300' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.119755" elapsed="0.052840"/>
+</kw>
+<arg>${NOME_COLABORADOR}</arg>
+<arg>${EMPTY}</arg>
+<arg>${IMAGEM_COLABORADOR}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:39.059453" elapsed="0.113283"/>
+</kw>
+<kw name="Selecionar o time &quot;Programação&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.173818" elapsed="0.013688"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:39.173491" elapsed="0.014122"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:39.188074" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.187792" elapsed="0.000310"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.188458" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.188239" elapsed="0.092481"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.281438" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.281070" elapsed="0.061246"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:20:39.173066" elapsed="0.169368"/>
+</kw>
+<doc>Preenche os campos obrigatórios no formulário exceto o campo cargo</doc>
+<status status="PASS" start="2026-12-27T07:20:38.999778" elapsed="0.342708"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.343311" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.343088" elapsed="0.068263"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:39.342735" elapsed="0.068738"/>
+</kw>
+<kw name="Então será exibida uma mensagem de erro no campo cargo" owner="e2e_testes_organo">
+<kw name="Validar mensagem de erro de campo obrigatório" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.412506" elapsed="0.008404"/>
+</kw>
+<arg>${LOCATOR}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:39.412277" elapsed="0.008738"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.421474" level="INFO">Verifying element 'id:form-cargo-erro' contains exact text 'O campo cargo deve ser preenchido'.</msg>
+<arg>${LOCATOR}</arg>
+<arg>${MENSAGEM}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.421215" elapsed="0.008353"/>
+</kw>
+<arg>${ERRO_CAMPO_CARGO}</arg>
+<arg>${MSG_ERRO_CARGO}</arg>
+<doc>Valida se a mensagem de erro do campo obrigatório é exibida corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:39.411994" elapsed="0.017672"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ERRO_CAMPO_CARGO}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.429822" elapsed="0.276775"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:39.743031" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-13.png"&gt;&lt;img src="selenium-screenshot-13.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.706883" elapsed="0.036303"/>
+</kw>
+<doc>Verifica se a mensagem de erro é exibida no campo cargo</doc>
+<status status="PASS" start="2026-12-27T07:20:39.411701" elapsed="0.331585"/>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:20:39.743849" elapsed="0.495324"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:20:39.743569" elapsed="0.495729"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo cargo e verifica se a mensagem de erro
+é exibida no campo cargo</doc>
+<status status="PASS" start="2026-12-27T07:20:31.521268" elapsed="8.718083"/>
+</test>
+<test id="s1-s1-t7" name="CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário" line="48">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:40.240936" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:20:40.240767" elapsed="2.542998"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:20:42.784102" elapsed="5.003767"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:20:40.240366" elapsed="7.547626"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:20:40.240103" elapsed="7.547981"/>
+</kw>
+<kw name="Dado que eu preencha os campos obrigatórios no formulário e não selecione um time na lista de opções" owner="e2e_testes_organo">
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:20:47.789125" elapsed="0.013618"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:20:47.788827" elapsed="0.014029"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:47.850364" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-14.png"&gt;&lt;img src="selenium-screenshot-14.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:47.803095" elapsed="0.047380"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:47.788613" elapsed="0.061958"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:47.851382" elapsed="0.010401"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:47.851140" elapsed="0.010755"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:47.862399" level="INFO">Typing text 'Akemi' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:47.862130" elapsed="0.038331"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:47.901163" level="INFO">Typing text 'Desenvolvedora' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:47.900772" elapsed="0.035671"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:47.936936" level="INFO">Typing text 'https://picsum.photos/200/300' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:47.936676" elapsed="0.052756"/>
+</kw>
+<arg>${NOME_COLABORADOR}</arg>
+<arg>${CARGO_COLABORADOR}</arg>
+<arg>${IMAGEM_COLABORADOR}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:47.850780" elapsed="0.138773"/>
+</kw>
+<doc>Preenche os campos obrigatórios no formulário e não seleciona um time na lista de opções</doc>
+<status status="PASS" start="2026-12-27T07:20:47.788333" elapsed="0.201274"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:47.990361" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:47.990145" elapsed="0.085747"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:47.989813" elapsed="0.086203"/>
+</kw>
+<kw name="Então será exibida uma mensagem de erro na lista de opções de time" owner="e2e_testes_organo">
+<kw name="Validar mensagem de erro de campo obrigatório" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:48.077095" elapsed="0.008565"/>
+</kw>
+<arg>${LOCATOR}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:48.076843" elapsed="0.008969"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:48.086401" level="INFO">Verifying element 'id:form-times-erro' contains exact text 'Selecione um time para essa pessoa'.</msg>
+<arg>${LOCATOR}</arg>
+<arg>${MENSAGEM}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-12-27T07:20:48.086062" elapsed="0.008905"/>
+</kw>
+<arg>${ERRO_CAMPO_TIME}</arg>
+<arg>${MSG_ERRO_TIME}</arg>
+<doc>Valida se a mensagem de erro do campo obrigatório é exibida corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:48.076560" elapsed="0.018541"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${ERRO_CAMPO_TIME}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-27T07:20:48.095259" elapsed="0.282091"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:48.411668" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-15.png"&gt;&lt;img src="selenium-screenshot-15.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:48.377649" elapsed="0.034133"/>
+</kw>
+<doc>Verifica se a mensagem de erro é exibida na lista de opções de time</doc>
+<status status="PASS" start="2026-12-27T07:20:48.076277" elapsed="0.335603"/>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:20:48.412469" elapsed="0.490800"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:20:48.412185" elapsed="0.491206"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo time e verifica se a mensagem de erro
+é exibida na lista de opções de time</doc>
+<status status="PASS" start="2026-12-27T07:20:40.239661" elapsed="8.663779"/>
+</test>
+<test id="s1-s1-t8" name="CT08 - Acessar a aplicação Organo e criar mais de um card no time Programação com sucesso" line="55">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:48.905088" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:20:48.904882" elapsed="2.396823"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:20:51.302111" elapsed="5.011212"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:20:48.904483" elapsed="7.408963"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:20:48.904202" elapsed="7.409303"/>
+</kw>
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.314298" elapsed="0.013088"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:20:56.314027" elapsed="0.013475"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.374134" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-16.png"&gt;&lt;img src="selenium-screenshot-16.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.327725" elapsed="0.046526"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:20:56.313741" elapsed="0.060606"/>
+</kw>
+<kw name="Quando criar &quot;3&quot; cards no time &quot;Programação&quot;" owner="e2e_testes_organo" source_name="Quando criar &quot;${quant_func}&quot; cards no time &quot;${time_especificado}&quot;">
+<for flavor="IN RANGE">
+<iter>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:56.375648" level="INFO">${NOME} = João</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:20:56.375489" elapsed="0.000185"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:56.375877" level="INFO">${CARGO} = Desenhista técnico (eletricidade e eletrônica)</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:20:56.375768" elapsed="0.000131"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:56.376274" level="INFO">${IMAGEM} = https://placekittens.com/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:20:56.376000" elapsed="0.000300"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.376929" elapsed="0.012815"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:56.376715" elapsed="0.013139"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.390328" level="INFO">Typing text 'João' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.390037" elapsed="0.036645"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.427187" level="INFO">Typing text 'Desenhista técnico (eletricidade e eletrônica)' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.426907" elapsed="0.074937"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.502388" level="INFO">Typing text 'https://placekittens.com/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.502115" elapsed="0.046673"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:56.376445" elapsed="0.172459"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:20:56.375270" elapsed="0.173692"/>
+</kw>
+<kw name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.549829" elapsed="0.007979"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:56.549587" elapsed="0.008328"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:56.558405" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.558136" elapsed="0.000296"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.558751" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.558571" elapsed="0.085371"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.644498" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.644232" elapsed="0.058704"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:20:56.549277" elapsed="0.153813"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.703862" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.703639" elapsed="0.067064"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:56.703316" elapsed="0.067509"/>
+</kw>
+<var name="${INDICE}">0</var>
+<status status="PASS" start="2026-12-27T07:20:56.375127" elapsed="0.395739"/>
+</iter>
+<iter>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:56.771679" level="INFO">${NOME} = Dante</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:20:56.771524" elapsed="0.000182"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:56.771912" level="INFO">${CARGO} = Escrivão de polícia</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:20:56.771800" elapsed="0.000134"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:56.772328" level="INFO">${IMAGEM} = https://dummyimage.com/100x100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:20:56.772092" elapsed="0.000258"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.772985" elapsed="0.007784"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:56.772769" elapsed="0.008111"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.781501" level="INFO">Typing text 'Dante' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.781115" elapsed="0.013982"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.795566" level="INFO">Typing text 'Escrivão de polícia' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.795313" elapsed="0.030990"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.826921" level="INFO">Typing text 'https://dummyimage.com/100x100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.826586" elapsed="0.042624"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:56.772492" elapsed="0.096845"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:20:56.771275" elapsed="0.098138"/>
+</kw>
+<kw name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.870404" elapsed="0.013290"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:56.870113" elapsed="0.013873"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:56.884960" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.884449" elapsed="0.000558"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.885523" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.885217" elapsed="0.081042"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:56.966770" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:56.966515" elapsed="0.057591"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:20:56.869728" elapsed="0.154495"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.024989" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.024746" elapsed="0.061240"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:57.024436" elapsed="0.061692"/>
+</kw>
+<var name="${INDICE}">1</var>
+<status status="PASS" start="2026-12-27T07:20:56.771040" elapsed="0.315130"/>
+</iter>
+<iter>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:57.086951" level="INFO">${NOME} = Maysa</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:20:57.086792" elapsed="0.000186"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:57.087243" level="INFO">${CARGO} = Músico intérprete instrumentista</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:20:57.087093" elapsed="0.000216"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:20:57.087868" level="INFO">${IMAGEM} = https://placekittens.com/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:20:57.087476" elapsed="0.000435"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.088612" elapsed="0.008620"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:57.088381" elapsed="0.008955"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.097785" level="INFO">Typing text 'Maysa' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.097523" elapsed="0.014731"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.112799" level="INFO">Typing text 'Músico intérprete instrumentista' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.112540" elapsed="0.038961"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.151977" level="INFO">Typing text 'https://placekittens.com/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.151726" elapsed="0.041471"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:57.088074" elapsed="0.105247"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:20:57.086519" elapsed="0.106866"/>
+</kw>
+<kw name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.194376" elapsed="0.008804"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:20:57.194109" elapsed="0.009192"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:57.203792" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.203516" elapsed="0.000304"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.204190" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.203967" elapsed="0.082400"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.286898" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.286631" elapsed="0.057887"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:20:57.193733" elapsed="0.150914"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.345434" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.345220" elapsed="0.062227"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:20:57.344874" elapsed="0.062691"/>
+</kw>
+<var name="${INDICE}">2</var>
+<status status="PASS" start="2026-12-27T07:20:57.086330" elapsed="0.321276"/>
+</iter>
+<var>${INDICE}</var>
+<value>${quant_func}</value>
+<status status="PASS" start="2026-12-27T07:20:56.374871" elapsed="1.032787"/>
+</for>
+<doc>Cria a quantidade de cards informada no time selecionado</doc>
+<status status="PASS" start="2026-12-27T07:20:56.374623" elapsed="1.033132"/>
+</kw>
+<kw name="Então os &quot;3&quot; cards serão exibidos na seção do time &quot;Programação&quot;" owner="e2e_testes_organo" source_name="Então os &quot;${quant_cards}&quot; cards serão exibidos na seção do time &quot;${time_especificado}&quot;">
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:20:57.408676" level="INFO">${LOCATOR_CARDS} = xpath://section[h3[normalize-space(.)='Programação']]//div[@class='colaborador']</msg>
+<var>${LOCATOR_CARDS}</var>
+<arg>${LOCALIZADOR_CARDS}</arg>
+<arg>time_especificado=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.408446" elapsed="0.000256"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.423654" level="INFO">${TOTAL_CARDS} = 3</msg>
+<var>${TOTAL_CARDS}</var>
+<arg>${LOCATOR_CARDS}</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.408826" elapsed="0.014877"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-12-27T07:20:57.424353" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${TOTAL_CARDS}</arg>
+<arg>${quant_cards}</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.423916" elapsed="0.000521"/>
+</kw>
+<if>
+<branch type="IF" condition="${TOTAL_CARDS} &gt; 0">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.473337" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-17.png"&gt;&lt;img src="selenium-screenshot-17.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:20:57.473510" level="FAIL">MoveTargetOutOfBoundsException: Message: Move target (234, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</msg>
+<arg>${LOCATOR_CARDS}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="FAIL" start="2026-12-27T07:20:57.424803" elapsed="0.049674">MoveTargetOutOfBoundsException: Message: Move target (234, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<status status="FAIL" start="2026-12-27T07:20:57.424551" elapsed="0.050032">MoveTargetOutOfBoundsException: Message: Move target (234, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</branch>
+<status status="FAIL" start="2026-12-27T07:20:57.424518" elapsed="0.050135">MoveTargetOutOfBoundsException: Message: Move target (234, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-12-27T07:20:57.474859" elapsed="0.000034"/>
+</kw>
+<doc>Verifica a quantidade de cards na seção do time informado</doc>
+<status status="FAIL" start="2026-12-27T07:20:57.408098" elapsed="0.066886">MoveTargetOutOfBoundsException: Message: Move target (234, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.475605" elapsed="0.394755"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:20:57.475343" elapsed="0.395142"/>
+</kw>
+<doc>Cria três cards no time Programação e verifica se todos aparecem na seção do time</doc>
+<status status="FAIL" start="2026-12-27T07:20:48.903750" elapsed="8.966790">MoveTargetOutOfBoundsException: Message: Move target (234, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</test>
+<test id="s1-s1-t9" name="CT09 - Acessar a aplicação Organo e criar mais de um card no time Front-End com sucesso" line="61">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:20:57.872211" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:20:57.872005" elapsed="2.432516"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:21:00.305002" elapsed="5.004622"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:20:57.871605" elapsed="7.438142"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:20:57.871329" elapsed="7.438476"/>
+</kw>
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.310607" elapsed="0.013642"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:21:05.310361" elapsed="0.014005"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.371257" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-18.png"&gt;&lt;img src="selenium-screenshot-18.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.324580" elapsed="0.046806"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:21:05.310056" elapsed="0.061427"/>
+</kw>
+<kw name="Quando criar &quot;2&quot; cards no time &quot;Front-End&quot;" owner="e2e_testes_organo" source_name="Quando criar &quot;${quant_func}&quot; cards no time &quot;${time_especificado}&quot;">
+<for flavor="IN RANGE">
+<iter>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:05.372713" level="INFO">${NOME} = Ana Laura</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:05.372563" elapsed="0.000174"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:05.372933" level="INFO">${CARGO} = Analista de mídias sociais</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:05.372828" elapsed="0.000127"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:05.373299" level="INFO">${IMAGEM} = https://placekittens.com/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:05.373073" elapsed="0.000248"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.375522" elapsed="0.010762"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:05.375171" elapsed="0.011220"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.386825" level="INFO">Typing text 'Ana Laura' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.386570" elapsed="0.049337"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.436464" level="INFO">Typing text 'Analista de mídias sociais' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.436191" elapsed="0.045972"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.482688" level="INFO">Typing text 'https://placekittens.com/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.482416" elapsed="0.050724"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:05.373455" elapsed="0.159806"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:05.372351" elapsed="0.160966"/>
+</kw>
+<kw name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.534171" elapsed="0.008833"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:05.533899" elapsed="0.009280"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:05.543819" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Front-End')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.543448" elapsed="0.000408"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.544341" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.544084" elapsed="0.092321"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.636980" level="INFO">Clicking element '//option[contains(.,'Front-End')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.636717" elapsed="0.058120"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:05.533589" elapsed="0.161366"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.695738" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.695525" elapsed="0.067315"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:05.695215" elapsed="0.067768"/>
+</kw>
+<var name="${INDICE}">0</var>
+<status status="PASS" start="2026-12-27T07:21:05.372214" elapsed="0.390819"/>
+</iter>
+<iter>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:05.763835" level="INFO">${NOME} = Paulo</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:05.763678" elapsed="0.000184"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:05.764071" level="INFO">${CARGO} = Mecânico de manutenção de máquinas operatrizes (lavra de madeira)</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:05.763950" elapsed="0.000144"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:05.764413" level="INFO">${IMAGEM} = https://placekittens.com/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:05.764188" elapsed="0.000248"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.765066" elapsed="0.016000"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:05.764834" elapsed="0.016472"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.782331" level="INFO">Typing text 'Paulo' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.781721" elapsed="0.021851"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.804117" level="INFO">Typing text 'Mecânico de manutenção de máquinas operatrizes (lavra de madeira)' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.803814" elapsed="0.077130"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.881529" level="INFO">Typing text 'https://placekittens.com/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.881239" elapsed="0.037584"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:05.764567" elapsed="0.154375"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:05.763427" elapsed="0.155576"/>
+</kw>
+<kw name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.919846" elapsed="0.007815"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:05.919610" elapsed="0.008165"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:05.928276" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Front-End')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.927972" elapsed="0.000333"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:05.928646" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:05.928454" elapsed="0.078339"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:06.007353" level="INFO">Clicking element '//option[contains(.,'Front-End')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:06.007084" elapsed="0.057798"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:05.919303" elapsed="0.145702"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:06.065778" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:06.065562" elapsed="0.061788"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:06.065256" elapsed="0.062215"/>
+</kw>
+<var name="${INDICE}">1</var>
+<status status="PASS" start="2026-12-27T07:21:05.763228" elapsed="0.364283"/>
+</iter>
+<var>${INDICE}</var>
+<value>${quant_func}</value>
+<status status="PASS" start="2026-12-27T07:21:05.371989" elapsed="0.755573"/>
+</for>
+<doc>Cria a quantidade de cards informada no time selecionado</doc>
+<status status="PASS" start="2026-12-27T07:21:05.371750" elapsed="0.755894"/>
+</kw>
+<kw name="Então os &quot;2&quot; cards serão exibidos na seção do time &quot;Front-End&quot;" owner="e2e_testes_organo" source_name="Então os &quot;${quant_cards}&quot; cards serão exibidos na seção do time &quot;${time_especificado}&quot;">
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:06.128504" level="INFO">${LOCATOR_CARDS} = xpath://section[h3[normalize-space(.)='Front-End']]//div[@class='colaborador']</msg>
+<var>${LOCATOR_CARDS}</var>
+<arg>${LOCALIZADOR_CARDS}</arg>
+<arg>time_especificado=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:06.128289" elapsed="0.000240"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:06.131298" level="INFO">${TOTAL_CARDS} = 2</msg>
+<var>${TOTAL_CARDS}</var>
+<arg>${LOCATOR_CARDS}</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:06.128646" elapsed="0.002696"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-12-27T07:21:06.131943" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${TOTAL_CARDS}</arg>
+<arg>${quant_cards}</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-12-27T07:21:06.131600" elapsed="0.000403"/>
+</kw>
+<if>
+<branch type="IF" condition="${TOTAL_CARDS} &gt; 0">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:06.177704" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-19.png"&gt;&lt;img src="selenium-screenshot-19.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:21:06.177865" level="FAIL">MoveTargetOutOfBoundsException: Message: Move target (336, 1155) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</msg>
+<arg>${LOCATOR_CARDS}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="FAIL" start="2026-12-27T07:21:06.132365" elapsed="0.046411">MoveTargetOutOfBoundsException: Message: Move target (336, 1155) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<status status="FAIL" start="2026-12-27T07:21:06.132144" elapsed="0.046742">MoveTargetOutOfBoundsException: Message: Move target (336, 1155) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</branch>
+<status status="FAIL" start="2026-12-27T07:21:06.132114" elapsed="0.046835">MoveTargetOutOfBoundsException: Message: Move target (336, 1155) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-12-27T07:21:06.179196" elapsed="0.000034"/>
+</kw>
+<doc>Verifica a quantidade de cards na seção do time informado</doc>
+<status status="FAIL" start="2026-12-27T07:21:06.127941" elapsed="0.051383">MoveTargetOutOfBoundsException: Message: Move target (336, 1155) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:21:06.179830" elapsed="0.404588"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:21:06.179586" elapsed="0.404960"/>
+</kw>
+<doc>Cria dois cards no time Front-End e verifica a quantidade na seção correta</doc>
+<status status="FAIL" start="2026-12-27T07:20:57.870870" elapsed="8.713734">MoveTargetOutOfBoundsException: Message: Move target (336, 1155) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</test>
+<test id="s1-s1-t10" name="CT10 - Acessar a aplicação Organo e criar um card para todos os times com sucesso" line="67">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:06.586369" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-27T07:21:06.586194" elapsed="2.545003"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-27T07:21:09.131547" elapsed="5.015465"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="PASS" start="2026-12-27T07:21:06.585778" elapsed="7.561384"/>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="PASS" start="2026-12-27T07:21:06.585498" elapsed="7.561723"/>
+</kw>
+<kw name="Dado que eu esteja na aplicação Organo e valido a página inicial" owner="e2e_testes_organo">
+<kw name="Validar que a página contém o texto" owner="kws_shared">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${TEXTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.147994" elapsed="0.013383"/>
+</kw>
+<arg>${MSG_TELA_INICIAL}</arg>
+<doc>Verifica se a página contém o texto especificado</doc>
+<status status="PASS" start="2026-12-27T07:21:14.147747" elapsed="0.013746"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.207286" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-20.png"&gt;&lt;img src="selenium-screenshot-20.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.161703" elapsed="0.045694"/>
+</kw>
+<doc>Verifica se a aplicação Organo foi carregada corretamente</doc>
+<status status="PASS" start="2026-12-27T07:21:14.147462" elapsed="0.060054"/>
+</kw>
+<kw name="Quando criar um card em cada time disponível" owner="e2e_testes_organo">
+<for flavor="IN ENUMERATE">
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-27T07:21:14.208648" level="INFO">Criando o card 0 no time Programação</msg>
+<arg>Criando o card ${INDICE} no time ${TIME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.208365" elapsed="0.000328"/>
+</kw>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.209210" level="INFO">${NOME} = Camila</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:14.209028" elapsed="0.000204"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.209424" level="INFO">${CARGO} = Armador de estrutura de concreto armado</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:14.209322" elapsed="0.000122"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.209754" level="INFO">${IMAGEM} = https://placekittens.com/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:14.209537" elapsed="0.000241"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.210446" elapsed="0.010049"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:14.210236" elapsed="0.010379"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.221096" level="INFO">Typing text 'Camila' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.220795" elapsed="0.039605"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.260898" level="INFO">Typing text 'Armador de estrutura de concreto armado' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.260635" elapsed="0.060743"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.321895" level="INFO">Typing text 'https://placekittens.com/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.321621" elapsed="0.046997"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:14.209919" elapsed="0.158815"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:14.208834" elapsed="0.159957"/>
+</kw>
+<kw name="Selecionar o time &quot;${TIME}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.369637" elapsed="0.008082"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:14.369391" elapsed="0.008438"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:14.378309" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Programação')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.378012" elapsed="0.000325"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.378698" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.378493" elapsed="0.098652"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.477782" level="INFO">Clicking element '//option[contains(.,'Programação')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.477447" elapsed="0.062354"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:14.369076" elapsed="0.170847"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.540717" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.540491" elapsed="0.084336"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:14.540179" elapsed="0.084771"/>
+</kw>
+<var name="${INDICE}">0</var>
+<var name="${TIME}">Programação</var>
+<status status="PASS" start="2026-12-27T07:21:14.208184" elapsed="0.416807"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-27T07:21:14.625732" level="INFO">Criando o card 1 no time Front-End</msg>
+<arg>Criando o card ${INDICE} no time ${TIME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.625408" elapsed="0.000367"/>
+</kw>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.626305" level="INFO">${NOME} = José Pedro</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:14.626168" elapsed="0.000159"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.627972" level="INFO">${CARGO} = Diretor de crédito rural</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:14.626414" elapsed="0.001598"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.628427" level="INFO">${IMAGEM} = https://dummyimage.com/100x100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:14.628179" elapsed="0.000272"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.629138" elapsed="0.008895"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:14.628905" elapsed="0.009271"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.638651" level="INFO">Typing text 'José Pedro' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.638399" elapsed="0.020399"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.659295" level="INFO">Typing text 'Diretor de crédito rural' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.659015" elapsed="0.034537"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.694038" level="INFO">Typing text 'https://dummyimage.com/100x100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.693779" elapsed="0.038313"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:14.628612" elapsed="0.103594"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:14.625926" elapsed="0.106337"/>
+</kw>
+<kw name="Selecionar o time &quot;${TIME}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.733086" elapsed="0.009147"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:14.732821" elapsed="0.009542"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:14.742923" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Front-End')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.742600" elapsed="0.000358"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.743424" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.743178" elapsed="0.073575"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.817318" level="INFO">Clicking element '//option[contains(.,'Front-End')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.817016" elapsed="0.058481"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:14.732518" elapsed="0.143100"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.876397" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.876175" elapsed="0.062593"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:14.875838" elapsed="0.063094"/>
+</kw>
+<var name="${INDICE}">1</var>
+<var name="${TIME}">Front-End</var>
+<status status="PASS" start="2026-12-27T07:21:14.625187" elapsed="0.313797"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-27T07:21:14.940002" level="INFO">Criando o card 2 no time Data Science</msg>
+<arg>Criando o card ${INDICE} no time ${TIME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.939513" elapsed="0.000586"/>
+</kw>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.940824" level="INFO">${NOME} = Aylla</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:14.940649" elapsed="0.000216"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.941144" level="INFO">${CARGO} = Cirurgião dentista - endodontista</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:14.940986" elapsed="0.000188"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:14.941576" level="INFO">${IMAGEM} = https://placekittens.com/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:14.941299" elapsed="0.000312"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.942507" elapsed="0.009168"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:14.942214" elapsed="0.009563"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.952228" level="INFO">Typing text 'Aylla' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.951948" elapsed="0.014392"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:14.966814" level="INFO">Typing text 'Cirurgião dentista - endodontista' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:14.966559" elapsed="0.038566"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.005746" level="INFO">Typing text 'https://placekittens.com/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.005415" elapsed="0.037901"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:14.941820" elapsed="0.101607"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:14.940351" elapsed="0.103139"/>
+</kw>
+<kw name="Selecionar o time &quot;${TIME}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.044307" elapsed="0.007564"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:15.044038" elapsed="0.007942"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:15.052524" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Data Science')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.052253" elapsed="0.000298"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.052881" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.052697" elapsed="0.073654"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.126882" level="INFO">Clicking element '//option[contains(.,'Data Science')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.126618" elapsed="0.058063"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:15.043740" elapsed="0.141064"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.185578" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.185362" elapsed="0.062298"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:15.185019" elapsed="0.062762"/>
+</kw>
+<var name="${INDICE}">2</var>
+<var name="${TIME}">Data Science</var>
+<status status="PASS" start="2026-12-27T07:21:14.939232" elapsed="0.308586"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-27T07:21:15.248549" level="INFO">Criando o card 3 no time Devops</msg>
+<arg>Criando o card ${INDICE} no time ${TIME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.248231" elapsed="0.000360"/>
+</kw>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.249111" level="INFO">${NOME} = Murilo</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:15.248952" elapsed="0.000182"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.249326" level="INFO">${CARGO} = Operador de caminhão (minas e pedreiras)</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:15.249221" elapsed="0.000126"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.249649" level="INFO">${IMAGEM} = https://placekittens.com/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:15.249433" elapsed="0.000241"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.250341" elapsed="0.007357"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:15.250117" elapsed="0.007699"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.258292" level="INFO">Typing text 'Murilo' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.257997" elapsed="0.015237"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.273684" level="INFO">Typing text 'Operador de caminhão (minas e pedreiras)' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.273442" elapsed="0.044778"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.318692" level="INFO">Typing text 'https://placekittens.com/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.318443" elapsed="0.036298"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:15.249815" elapsed="0.105041"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:15.248743" elapsed="0.106177"/>
+</kw>
+<kw name="Selecionar o time &quot;${TIME}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.355747" elapsed="0.007592"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:15.355507" elapsed="0.007931"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:15.363875" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Devops')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.363618" elapsed="0.000282"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.364253" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.364037" elapsed="0.078648"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.443206" level="INFO">Clicking element '//option[contains(.,'Devops')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.442928" elapsed="0.057449"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:15.355202" elapsed="0.145290"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.501226" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.501000" elapsed="0.061337"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:15.500703" elapsed="0.061755"/>
+</kw>
+<var name="${INDICE}">3</var>
+<var name="${TIME}">Devops</var>
+<status status="PASS" start="2026-12-27T07:21:15.247990" elapsed="0.314507"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-27T07:21:15.563236" level="INFO">Criando o card 4 no time UX e Design</msg>
+<arg>Criando o card ${INDICE} no time ${TIME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.562894" elapsed="0.000432"/>
+</kw>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.563841" level="INFO">${NOME} = Ana Lívia</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:15.563704" elapsed="0.000160"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.564066" level="INFO">${CARGO} = Auxiliar técnico de sinalização nautica</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:15.563948" elapsed="0.000140"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.564404" level="INFO">${IMAGEM} = https://dummyimage.com/100x100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:15.564179" elapsed="0.000247"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.565033" elapsed="0.008729"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:15.564824" elapsed="0.009067"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.574444" level="INFO">Typing text 'Ana Lívia' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.574129" elapsed="0.018334"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.592957" level="INFO">Typing text 'Auxiliar técnico de sinalização nautica' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.592693" elapsed="0.041771"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.634955" level="INFO">Typing text 'https://dummyimage.com/100x100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.634693" elapsed="0.033731"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:15.564557" elapsed="0.103979"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:15.563489" elapsed="0.105103"/>
+</kw>
+<kw name="Selecionar o time &quot;${TIME}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.669423" elapsed="0.007414"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:15.669180" elapsed="0.007764"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:15.677435" level="INFO">${LOCATOR_TIME} = //option[contains(.,'UX e Design')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.677162" elapsed="0.000299"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.677796" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.677607" elapsed="0.075605"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.753739" level="INFO">Clicking element '//option[contains(.,'UX e Design')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.753475" elapsed="0.058039"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:15.668853" elapsed="0.142778"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.812387" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.812167" elapsed="0.061410"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:15.811846" elapsed="0.061846"/>
+</kw>
+<var name="${INDICE}">4</var>
+<var name="${TIME}">UX e Design</var>
+<status status="PASS" start="2026-12-27T07:21:15.562677" elapsed="0.311053"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-27T07:21:15.874451" level="INFO">Criando o card 5 no time Mobile</msg>
+<arg>Criando o card ${INDICE} no time ${TIME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.874126" elapsed="0.000368"/>
+</kw>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.875005" level="INFO">${NOME} = Dom</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:15.874861" elapsed="0.000170"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.875246" level="INFO">${CARGO} = Cartonageiro, a máquina</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:15.875137" elapsed="0.000131"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:15.875566" level="INFO">${IMAGEM} = https://picsum.photos/100/100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:15.875359" elapsed="0.000229"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.876774" elapsed="0.007931"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:15.876528" elapsed="0.008278"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.885264" level="INFO">Typing text 'Dom' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.884983" elapsed="0.011431"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.896849" level="INFO">Typing text 'Cartonageiro, a máquina' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.896613" elapsed="0.028869"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.925915" level="INFO">Typing text 'https://picsum.photos/100/100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.925679" elapsed="0.032220"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:15.875721" elapsed="0.082275"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:15.874647" elapsed="0.083439"/>
+</kw>
+<kw name="Selecionar o time &quot;${TIME}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.958847" elapsed="0.007070"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:15.958622" elapsed="0.007386"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:15.966450" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Mobile')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.966201" elapsed="0.000277"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:15.966787" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:15.966618" elapsed="0.074458"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.041566" level="INFO">Clicking element '//option[contains(.,'Mobile')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.041321" elapsed="0.057212"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:15.958329" elapsed="0.140315"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.099420" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.099205" elapsed="0.060759"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:16.098854" elapsed="0.061245"/>
+</kw>
+<var name="${INDICE}">5</var>
+<var name="${TIME}">Mobile</var>
+<status status="PASS" start="2026-12-27T07:21:15.873901" elapsed="0.286242"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-27T07:21:16.160817" level="INFO">Criando o card 6 no time Inovação e Gestão</msg>
+<arg>Criando o card ${INDICE} no time ${TIME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.160509" elapsed="0.000349"/>
+</kw>
+<kw name="Preencher formulário com dados fictícios" owner="e2e_testes_organo">
+<kw name="First Name" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:16.161405" level="INFO">${NOME} = Igor</msg>
+<var>${NOME}</var>
+<status status="PASS" start="2026-12-27T07:21:16.161232" elapsed="0.000205"/>
+</kw>
+<kw name="Job" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:16.161641" level="INFO">${CARGO} = Marmorista (construção)</msg>
+<var>${CARGO}</var>
+<status status="PASS" start="2026-12-27T07:21:16.161530" elapsed="0.000133"/>
+</kw>
+<kw name="Image Url" owner="FakerLibrary">
+<msg time="2026-12-27T07:21:16.161966" level="INFO">${IMAGEM} = https://dummyimage.com/100x100</msg>
+<var>${IMAGEM}</var>
+<arg>width=100</arg>
+<arg>height=100</arg>
+<doc>Returns URL to placeholder image
+Example: http://placehold.it/640x480</doc>
+<status status="PASS" start="2026-12-27T07:21:16.161755" elapsed="0.000233"/>
+</kw>
+<kw name="Preencher campos de texto do formulário" owner="e2e_testes_organo">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.162650" elapsed="0.008451"/>
+</kw>
+<arg>${CAMPO_NOME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:16.162439" elapsed="0.008770"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.171638" level="INFO">Typing text 'Igor' into text field 'id:form-nome'.</msg>
+<arg>${CAMPO_NOME}</arg>
+<arg>${NOME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.171387" elapsed="0.011279"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.183162" level="INFO">Typing text 'Marmorista (construção)' into text field 'id:form-cargo'.</msg>
+<arg>${CAMPO_CARGO}</arg>
+<arg>${CARGO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.182876" elapsed="0.027956"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.211342" level="INFO">Typing text 'https://dummyimage.com/100x100' into text field 'id:form-imagem'.</msg>
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.211088" elapsed="0.033972"/>
+</kw>
+<arg>${NOME}</arg>
+<arg>${CARGO}</arg>
+<arg>${IMAGEM}</arg>
+<doc>Preenche os campos de texto do formulário na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:16.162165" elapsed="0.083026"/>
+</kw>
+<doc>Gera nome, cargo e imagem fictícios com locale brasileiro</doc>
+<status status="PASS" start="2026-12-27T07:21:16.161006" elapsed="0.084249"/>
+</kw>
+<kw name="Selecionar o time &quot;${TIME}&quot; na lista de opções do formulário" owner="e2e_testes_organo" source_name="Selecionar o time &quot;${time_especificado}&quot; na lista de opções do formulário">
+<kw name="Validar que o elemento está visível na página" owner="kws_shared">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ELEMENTO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.246058" elapsed="0.007283"/>
+</kw>
+<arg>${CAMPO_TIME}</arg>
+<doc>Verifica se o elemento está visível na página</doc>
+<status status="PASS" start="2026-12-27T07:21:16.245808" elapsed="0.007637"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:16.253882" level="INFO">${LOCATOR_TIME} = //option[contains(.,'Inovação e Gestão')]</msg>
+<var>${LOCATOR_TIME}</var>
+<arg>${OPCOES_SELECAO}</arg>
+<arg>OPCOES=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.253626" elapsed="0.000283"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.254320" level="INFO">Clicking element 'css:div.lista-suspensa select'.</msg>
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.254133" elapsed="0.072659"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.327364" level="INFO">Clicking element '//option[contains(.,'Inovação e Gestão')]'.</msg>
+<arg>${LOCATOR_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.327072" elapsed="0.057544"/>
+</kw>
+<doc>Formata o locator do time e seleciona a opção no formulário</doc>
+<status status="PASS" start="2026-12-27T07:21:16.245511" elapsed="0.139221"/>
+</kw>
+<kw name="Quando realizar o clique no botão &quot;Criar Card&quot;" owner="e2e_testes_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.385492" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${CAMPO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.385275" elapsed="0.060494"/>
+</kw>
+<doc>Realiza o clique no botão "Criar Card" na aplicação Organo</doc>
+<status status="PASS" start="2026-12-27T07:21:16.384947" elapsed="0.060938"/>
+</kw>
+<var name="${INDICE}">6</var>
+<var name="${TIME}">Inovação e Gestão</var>
+<status status="PASS" start="2026-12-27T07:21:16.160310" elapsed="0.285612"/>
+</iter>
+<var>${INDICE}</var>
+<var>${TIME}</var>
+<value>@{TIMES_DISPONIVEIS}</value>
+<status status="PASS" start="2026-12-27T07:21:14.207968" elapsed="2.238014"/>
+</for>
+<doc>Cria um card em cada time da lista do Page Object</doc>
+<status status="PASS" start="2026-12-27T07:21:14.207759" elapsed="2.238356"/>
+</kw>
+<kw name="Então cada time terá um card" owner="e2e_testes_organo">
+<for flavor="IN ENUMERATE">
+<iter>
+<kw name="Então os &quot;1&quot; cards serão exibidos na seção do time &quot;${TIME}&quot;" owner="e2e_testes_organo" source_name="Então os &quot;${quant_cards}&quot; cards serão exibidos na seção do time &quot;${time_especificado}&quot;">
+<kw name="Format String" owner="String">
+<msg time="2026-12-27T07:21:16.447427" level="INFO">${LOCATOR_CARDS} = xpath://section[h3[normalize-space(.)='Programação']]//div[@class='colaborador']</msg>
+<var>${LOCATOR_CARDS}</var>
+<arg>${LOCALIZADOR_CARDS}</arg>
+<arg>time_especificado=${time_especificado}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.447220" elapsed="0.000235"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.449684" level="INFO">${TOTAL_CARDS} = 1</msg>
+<var>${TOTAL_CARDS}</var>
+<arg>${LOCATOR_CARDS}</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.447583" elapsed="0.002142"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-12-27T07:21:16.450208" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${TOTAL_CARDS}</arg>
+<arg>${quant_cards}</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.449903" elapsed="0.000357"/>
+</kw>
+<if>
+<branch type="IF" condition="${TOTAL_CARDS} &gt; 0">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:21:16.497837" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-21.png"&gt;&lt;img src="selenium-screenshot-21.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-27T07:21:16.498001" level="FAIL">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</msg>
+<arg>${LOCATOR_CARDS}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="FAIL" start="2026-12-27T07:21:16.450543" elapsed="0.048364">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<status status="FAIL" start="2026-12-27T07:21:16.450342" elapsed="0.048667">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</branch>
+<status status="FAIL" start="2026-12-27T07:21:16.450321" elapsed="0.048773">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-12-27T07:21:16.499300" elapsed="0.000032"/>
+</kw>
+<doc>Verifica a quantidade de cards na seção do time informado</doc>
+<status status="FAIL" start="2026-12-27T07:21:16.446917" elapsed="0.052533">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<var name="${INDICE}">0</var>
+<var name="${TIME}">Programação</var>
+<status status="FAIL" start="2026-12-27T07:21:16.446697" elapsed="0.052809">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</iter>
+<var>${INDICE}</var>
+<var>${TIME}</var>
+<value>@{TIMES_DISPONIVEIS}</value>
+<status status="FAIL" start="2026-12-27T07:21:16.446551" elapsed="0.053055">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</for>
+<doc>Verifica se cada time recebeu exatamente um card</doc>
+<status status="FAIL" start="2026-12-27T07:21:16.446344" elapsed="0.053362">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:21:16.500235" elapsed="0.502087"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:21:16.499961" elapsed="0.502487"/>
+</kw>
+<doc>Cria um card para cada time disponível e verifica se cada time possui um card na seção correta</doc>
+<status status="FAIL" start="2026-12-27T07:21:06.584932" elapsed="10.417571">MoveTargetOutOfBoundsException: Message: Move target (640, 1050) is out of bounds of viewport dimensions (1280, 887)
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+MoveTargetOutOfBoundsError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:488:5
+assertTargetInViewPort@chrome://remote/content/shared/webdriver/Actions.sys.mjs:3280:11
+#assertInViewPort@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:63:17
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:187:42
+</status>
+</test>
+<status status="FAIL" start="2026-12-27T07:19:36.435908" elapsed="100.567195"/>
+</suite>
+<status status="FAIL" start="2026-12-27T07:19:36.410443" elapsed="100.593252"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="5" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="5" fail="5" skip="0">Tests</stat>
+<stat name="E2E Testes Organo" id="s1-s1" pass="5" fail="5" skip="0">Tests.E2E Testes Organo</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

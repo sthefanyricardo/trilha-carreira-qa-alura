@@ -1,0 +1,1387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.13.18 on linux)" generated="2026-12-27T07:19:40.162296" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/home/runner/work/trilha-carreira-qa-alura/trilha-carreira-qa-alura/automacao-robot-framework/tests">
+<suite id="s1-s1" name="E2E Testes Organo" source="/home/runner/work/trilha-carreira-qa-alura/trilha-carreira-qa-alura/automacao-robot-framework/tests/e2e_testes_organo.robot">
+<test id="s1-s1-t1" name="CT01 - Acessar a aplicação Organo" line="10">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:40.506983" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:49.119020" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:49.119240" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55b31a8d0d8e &lt;unknown&gt;
+#1 0x55b31a174a74 &lt;unknown&gt;
+#2 0x55b31a1b9e37 &lt;unknown&gt;
+#3 0x55b31a1b2f4d &lt;unknown&gt;
+#4 0x55b31a205e49 &lt;unknown&gt;
+#5 0x55b31a1c17bd &lt;unknown&gt;
+#6 0x55b31a1c2501 &lt;unknown&gt;
+#7 0x55b31a89a2fc &lt;unknown&gt;
+#8 0x55b31a8988f1 &lt;unknown&gt;
+#9 0x55b31a89825d &lt;unknown&gt;
+#10 0x55b31a888678 &lt;unknown&gt;
+#11 0x55b31a89912d &lt;unknown&gt;
+#12 0x55b31a8726c7 &lt;unknown&gt;
+#13 0x55b31a8bc898 &lt;unknown&gt;
+#14 0x55b31a8bca92 &lt;unknown&gt;
+#15 0x55b31a8cf873 &lt;unknown&gt;
+#16 0x7f515a29cb64 &lt;unknown&gt;
+#17 0x7f515a329e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:40.506665" elapsed="8.614760">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55b31a8d0d8e &lt;unknown&gt;
+#1 0x55b31a174a74 &lt;unknown&gt;
+#2 0x55b31a1b9e37 &lt;unknown&gt;
+#3 0x55b31a1b2f4d &lt;unknown&gt;
+#4 0x55b31a205e49 &lt;unknown&gt;
+#5 0x55b31a1c17bd &lt;unknown&gt;
+#6 0x55b31a1c2501 &lt;unknown&gt;
+#7 0x55b31a89a2fc &lt;unknown&gt;
+#8 0x55b31a8988f1 &lt;unknown&gt;
+#9 0x55b31a89825d &lt;unknown&gt;
+#10 0x55b31a888678 &lt;unknown&gt;
+#11 0x55b31a89912d &lt;unknown&gt;
+#12 0x55b31a8726c7 &lt;unknown&gt;
+#13 0x55b31a8bc898 &lt;unknown&gt;
+#14 0x55b31a8bca92 &lt;unknown&gt;
+#15 0x55b31a8cf873 &lt;unknown&gt;
+#16 0x7f515a29cb64 &lt;unknown&gt;
+#17 0x7f515a329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:49.121713" elapsed="0.000032"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:40.505569" elapsed="8.616321">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55b31a8d0d8e &lt;unknown&gt;
+#1 0x55b31a174a74 &lt;unknown&gt;
+#2 0x55b31a1b9e37 &lt;unknown&gt;
+#3 0x55b31a1b2f4d &lt;unknown&gt;
+#4 0x55b31a205e49 &lt;unknown&gt;
+#5 0x55b31a1c17bd &lt;unknown&gt;
+#6 0x55b31a1c2501 &lt;unknown&gt;
+#7 0x55b31a89a2fc &lt;unknown&gt;
+#8 0x55b31a8988f1 &lt;unknown&gt;
+#9 0x55b31a89825d &lt;unknown&gt;
+#10 0x55b31a888678 &lt;unknown&gt;
+#11 0x55b31a89912d &lt;unknown&gt;
+#12 0x55b31a8726c7 &lt;unknown&gt;
+#13 0x55b31a8bc898 &lt;unknown&gt;
+#14 0x55b31a8bca92 &lt;unknown&gt;
+#15 0x55b31a8cf873 &lt;unknown&gt;
+#16 0x7f515a29cb64 &lt;unknown&gt;
+#17 0x7f515a329e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:40.505153" elapsed="8.616821">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55b31a8d0d8e &lt;unknown&gt;
+#1 0x55b31a174a74 &lt;unknown&gt;
+#2 0x55b31a1b9e37 &lt;unknown&gt;
+#3 0x55b31a1b2f4d &lt;unknown&gt;
+#4 0x55b31a205e49 &lt;unknown&gt;
+#5 0x55b31a1c17bd &lt;unknown&gt;
+#6 0x55b31a1c2501 &lt;unknown&gt;
+#7 0x55b31a89a2fc &lt;unknown&gt;
+#8 0x55b31a8988f1 &lt;unknown&gt;
+#9 0x55b31a89825d &lt;unknown&gt;
+#10 0x55b31a888678 &lt;unknown&gt;
+#11 0x55b31a89912d &lt;unknown&gt;
+#12 0x55b31a8726c7 &lt;unknown&gt;
+#13 0x55b31a8bc898 &lt;unknown&gt;
+#14 0x55b31a8bca92 &lt;unknown&gt;
+#15 0x55b31a8cf873 &lt;unknown&gt;
+#16 0x7f515a29cb64 &lt;unknown&gt;
+#17 0x7f515a329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:49.122448" elapsed="0.000103"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:49.122237" elapsed="0.000356"/>
+</kw>
+<doc>Acessa a aplicação Organo e verifica se a página inicial foi carregada corretamente</doc>
+<status status="FAIL" start="2026-12-27T07:19:40.504096" elapsed="8.618525">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55b31a8d0d8e &lt;unknown&gt;
+#1 0x55b31a174a74 &lt;unknown&gt;
+#2 0x55b31a1b9e37 &lt;unknown&gt;
+#3 0x55b31a1b2f4d &lt;unknown&gt;
+#4 0x55b31a205e49 &lt;unknown&gt;
+#5 0x55b31a1c17bd &lt;unknown&gt;
+#6 0x55b31a1c2501 &lt;unknown&gt;
+#7 0x55b31a89a2fc &lt;unknown&gt;
+#8 0x55b31a8988f1 &lt;unknown&gt;
+#9 0x55b31a89825d &lt;unknown&gt;
+#10 0x55b31a888678 &lt;unknown&gt;
+#11 0x55b31a89912d &lt;unknown&gt;
+#12 0x55b31a8726c7 &lt;unknown&gt;
+#13 0x55b31a8bc898 &lt;unknown&gt;
+#14 0x55b31a8bca92 &lt;unknown&gt;
+#15 0x55b31a8cf873 &lt;unknown&gt;
+#16 0x7f515a29cb64 &lt;unknown&gt;
+#17 0x7f515a329e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t2" name="CT02 - Acessar a aplicação Organo e preencher o formulário com sucesso" line="14">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:49.124177" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:49.406975" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:49.407148" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55a8b6738d8e &lt;unknown&gt;
+#1 0x55a8b5fdca74 &lt;unknown&gt;
+#2 0x55a8b6021e37 &lt;unknown&gt;
+#3 0x55a8b601af4d &lt;unknown&gt;
+#4 0x55a8b606de49 &lt;unknown&gt;
+#5 0x55a8b60297bd &lt;unknown&gt;
+#6 0x55a8b602a501 &lt;unknown&gt;
+#7 0x55a8b67022fc &lt;unknown&gt;
+#8 0x55a8b67008f1 &lt;unknown&gt;
+#9 0x55a8b670025d &lt;unknown&gt;
+#10 0x55a8b66f0678 &lt;unknown&gt;
+#11 0x55a8b670112d &lt;unknown&gt;
+#12 0x55a8b66da6c7 &lt;unknown&gt;
+#13 0x55a8b6724898 &lt;unknown&gt;
+#14 0x55a8b6724a92 &lt;unknown&gt;
+#15 0x55a8b6737873 &lt;unknown&gt;
+#16 0x7f27fac9cb64 &lt;unknown&gt;
+#17 0x7f27fad29e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.123955" elapsed="0.284677">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55a8b6738d8e &lt;unknown&gt;
+#1 0x55a8b5fdca74 &lt;unknown&gt;
+#2 0x55a8b6021e37 &lt;unknown&gt;
+#3 0x55a8b601af4d &lt;unknown&gt;
+#4 0x55a8b606de49 &lt;unknown&gt;
+#5 0x55a8b60297bd &lt;unknown&gt;
+#6 0x55a8b602a501 &lt;unknown&gt;
+#7 0x55a8b67022fc &lt;unknown&gt;
+#8 0x55a8b67008f1 &lt;unknown&gt;
+#9 0x55a8b670025d &lt;unknown&gt;
+#10 0x55a8b66f0678 &lt;unknown&gt;
+#11 0x55a8b670112d &lt;unknown&gt;
+#12 0x55a8b66da6c7 &lt;unknown&gt;
+#13 0x55a8b6724898 &lt;unknown&gt;
+#14 0x55a8b6724a92 &lt;unknown&gt;
+#15 0x55a8b6737873 &lt;unknown&gt;
+#16 0x7f27fac9cb64 &lt;unknown&gt;
+#17 0x7f27fad29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:49.408881" elapsed="0.000032"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.123489" elapsed="0.285517">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55a8b6738d8e &lt;unknown&gt;
+#1 0x55a8b5fdca74 &lt;unknown&gt;
+#2 0x55a8b6021e37 &lt;unknown&gt;
+#3 0x55a8b601af4d &lt;unknown&gt;
+#4 0x55a8b606de49 &lt;unknown&gt;
+#5 0x55a8b60297bd &lt;unknown&gt;
+#6 0x55a8b602a501 &lt;unknown&gt;
+#7 0x55a8b67022fc &lt;unknown&gt;
+#8 0x55a8b67008f1 &lt;unknown&gt;
+#9 0x55a8b670025d &lt;unknown&gt;
+#10 0x55a8b66f0678 &lt;unknown&gt;
+#11 0x55a8b670112d &lt;unknown&gt;
+#12 0x55a8b66da6c7 &lt;unknown&gt;
+#13 0x55a8b6724898 &lt;unknown&gt;
+#14 0x55a8b6724a92 &lt;unknown&gt;
+#15 0x55a8b6737873 &lt;unknown&gt;
+#16 0x7f27fac9cb64 &lt;unknown&gt;
+#17 0x7f27fad29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.123248" elapsed="0.285830">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55a8b6738d8e &lt;unknown&gt;
+#1 0x55a8b5fdca74 &lt;unknown&gt;
+#2 0x55a8b6021e37 &lt;unknown&gt;
+#3 0x55a8b601af4d &lt;unknown&gt;
+#4 0x55a8b606de49 &lt;unknown&gt;
+#5 0x55a8b60297bd &lt;unknown&gt;
+#6 0x55a8b602a501 &lt;unknown&gt;
+#7 0x55a8b67022fc &lt;unknown&gt;
+#8 0x55a8b67008f1 &lt;unknown&gt;
+#9 0x55a8b670025d &lt;unknown&gt;
+#10 0x55a8b66f0678 &lt;unknown&gt;
+#11 0x55a8b670112d &lt;unknown&gt;
+#12 0x55a8b66da6c7 &lt;unknown&gt;
+#13 0x55a8b6724898 &lt;unknown&gt;
+#14 0x55a8b6724a92 &lt;unknown&gt;
+#15 0x55a8b6737873 &lt;unknown&gt;
+#16 0x7f27fac9cb64 &lt;unknown&gt;
+#17 0x7f27fad29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:49.409541" elapsed="0.000095"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:49.409324" elapsed="0.000352"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche o formulário e verifica se o card foi criado na seção do time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.122859" elapsed="0.286848">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55a8b6738d8e &lt;unknown&gt;
+#1 0x55a8b5fdca74 &lt;unknown&gt;
+#2 0x55a8b6021e37 &lt;unknown&gt;
+#3 0x55a8b601af4d &lt;unknown&gt;
+#4 0x55a8b606de49 &lt;unknown&gt;
+#5 0x55a8b60297bd &lt;unknown&gt;
+#6 0x55a8b602a501 &lt;unknown&gt;
+#7 0x55a8b67022fc &lt;unknown&gt;
+#8 0x55a8b67008f1 &lt;unknown&gt;
+#9 0x55a8b670025d &lt;unknown&gt;
+#10 0x55a8b66f0678 &lt;unknown&gt;
+#11 0x55a8b670112d &lt;unknown&gt;
+#12 0x55a8b66da6c7 &lt;unknown&gt;
+#13 0x55a8b6724898 &lt;unknown&gt;
+#14 0x55a8b6724a92 &lt;unknown&gt;
+#15 0x55a8b6737873 &lt;unknown&gt;
+#16 0x7f27fac9cb64 &lt;unknown&gt;
+#17 0x7f27fad29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t3" name="CT03 - Acessar a aplicação Organo e não preencher os campos obrigatórios do formulário" line="20">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:49.410969" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:49.684211" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:49.684383" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5600fdda0d8e &lt;unknown&gt;
+#1 0x5600fd644a74 &lt;unknown&gt;
+#2 0x5600fd689e37 &lt;unknown&gt;
+#3 0x5600fd682f4d &lt;unknown&gt;
+#4 0x5600fd6d5e49 &lt;unknown&gt;
+#5 0x5600fd6917bd &lt;unknown&gt;
+#6 0x5600fd692501 &lt;unknown&gt;
+#7 0x5600fdd6a2fc &lt;unknown&gt;
+#8 0x5600fdd688f1 &lt;unknown&gt;
+#9 0x5600fdd6825d &lt;unknown&gt;
+#10 0x5600fdd58678 &lt;unknown&gt;
+#11 0x5600fdd6912d &lt;unknown&gt;
+#12 0x5600fdd426c7 &lt;unknown&gt;
+#13 0x5600fdd8c898 &lt;unknown&gt;
+#14 0x5600fdd8ca92 &lt;unknown&gt;
+#15 0x5600fdd9f873 &lt;unknown&gt;
+#16 0x7f9df2a9cb64 &lt;unknown&gt;
+#17 0x7f9df2b29e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.410795" elapsed="0.275049">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5600fdda0d8e &lt;unknown&gt;
+#1 0x5600fd644a74 &lt;unknown&gt;
+#2 0x5600fd689e37 &lt;unknown&gt;
+#3 0x5600fd682f4d &lt;unknown&gt;
+#4 0x5600fd6d5e49 &lt;unknown&gt;
+#5 0x5600fd6917bd &lt;unknown&gt;
+#6 0x5600fd692501 &lt;unknown&gt;
+#7 0x5600fdd6a2fc &lt;unknown&gt;
+#8 0x5600fdd688f1 &lt;unknown&gt;
+#9 0x5600fdd6825d &lt;unknown&gt;
+#10 0x5600fdd58678 &lt;unknown&gt;
+#11 0x5600fdd6912d &lt;unknown&gt;
+#12 0x5600fdd426c7 &lt;unknown&gt;
+#13 0x5600fdd8c898 &lt;unknown&gt;
+#14 0x5600fdd8ca92 &lt;unknown&gt;
+#15 0x5600fdd9f873 &lt;unknown&gt;
+#16 0x7f9df2a9cb64 &lt;unknown&gt;
+#17 0x7f9df2b29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:49.686070" elapsed="0.000029"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.410509" elapsed="0.275680">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5600fdda0d8e &lt;unknown&gt;
+#1 0x5600fd644a74 &lt;unknown&gt;
+#2 0x5600fd689e37 &lt;unknown&gt;
+#3 0x5600fd682f4d &lt;unknown&gt;
+#4 0x5600fd6d5e49 &lt;unknown&gt;
+#5 0x5600fd6917bd &lt;unknown&gt;
+#6 0x5600fd692501 &lt;unknown&gt;
+#7 0x5600fdd6a2fc &lt;unknown&gt;
+#8 0x5600fdd688f1 &lt;unknown&gt;
+#9 0x5600fdd6825d &lt;unknown&gt;
+#10 0x5600fdd58678 &lt;unknown&gt;
+#11 0x5600fdd6912d &lt;unknown&gt;
+#12 0x5600fdd426c7 &lt;unknown&gt;
+#13 0x5600fdd8c898 &lt;unknown&gt;
+#14 0x5600fdd8ca92 &lt;unknown&gt;
+#15 0x5600fdd9f873 &lt;unknown&gt;
+#16 0x7f9df2a9cb64 &lt;unknown&gt;
+#17 0x7f9df2b29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.410307" elapsed="0.275991">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5600fdda0d8e &lt;unknown&gt;
+#1 0x5600fd644a74 &lt;unknown&gt;
+#2 0x5600fd689e37 &lt;unknown&gt;
+#3 0x5600fd682f4d &lt;unknown&gt;
+#4 0x5600fd6d5e49 &lt;unknown&gt;
+#5 0x5600fd6917bd &lt;unknown&gt;
+#6 0x5600fd692501 &lt;unknown&gt;
+#7 0x5600fdd6a2fc &lt;unknown&gt;
+#8 0x5600fdd688f1 &lt;unknown&gt;
+#9 0x5600fdd6825d &lt;unknown&gt;
+#10 0x5600fdd58678 &lt;unknown&gt;
+#11 0x5600fdd6912d &lt;unknown&gt;
+#12 0x5600fdd426c7 &lt;unknown&gt;
+#13 0x5600fdd8c898 &lt;unknown&gt;
+#14 0x5600fdd8ca92 &lt;unknown&gt;
+#15 0x5600fdd9f873 &lt;unknown&gt;
+#16 0x7f9df2a9cb64 &lt;unknown&gt;
+#17 0x7f9df2b29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:49.686745" elapsed="0.000111"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:49.686538" elapsed="0.000358"/>
+</kw>
+<doc>Acessa a aplicação Organo, mantém os campos obrigatórios vazios e verifica se a mensagem de erro é exibida informando quais
+são os campos obrigatórios</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.409950" elapsed="0.276973">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5600fdda0d8e &lt;unknown&gt;
+#1 0x5600fd644a74 &lt;unknown&gt;
+#2 0x5600fd689e37 &lt;unknown&gt;
+#3 0x5600fd682f4d &lt;unknown&gt;
+#4 0x5600fd6d5e49 &lt;unknown&gt;
+#5 0x5600fd6917bd &lt;unknown&gt;
+#6 0x5600fd692501 &lt;unknown&gt;
+#7 0x5600fdd6a2fc &lt;unknown&gt;
+#8 0x5600fdd688f1 &lt;unknown&gt;
+#9 0x5600fdd6825d &lt;unknown&gt;
+#10 0x5600fdd58678 &lt;unknown&gt;
+#11 0x5600fdd6912d &lt;unknown&gt;
+#12 0x5600fdd426c7 &lt;unknown&gt;
+#13 0x5600fdd8c898 &lt;unknown&gt;
+#14 0x5600fdd8ca92 &lt;unknown&gt;
+#15 0x5600fdd9f873 &lt;unknown&gt;
+#16 0x7f9df2a9cb64 &lt;unknown&gt;
+#17 0x7f9df2b29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t4" name="CT04 - Acessar a aplicação Organo e preencher somente os campos obrigatórios do formulario" line="27">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:49.688358" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:49.968372" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:49.968537" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55e4649f0d8e &lt;unknown&gt;
+#1 0x55e464294a74 &lt;unknown&gt;
+#2 0x55e4642d9e37 &lt;unknown&gt;
+#3 0x55e4642d2f4d &lt;unknown&gt;
+#4 0x55e464325e49 &lt;unknown&gt;
+#5 0x55e4642e17bd &lt;unknown&gt;
+#6 0x55e4642e2501 &lt;unknown&gt;
+#7 0x55e4649ba2fc &lt;unknown&gt;
+#8 0x55e4649b88f1 &lt;unknown&gt;
+#9 0x55e4649b825d &lt;unknown&gt;
+#10 0x55e4649a8678 &lt;unknown&gt;
+#11 0x55e4649b912d &lt;unknown&gt;
+#12 0x55e4649926c7 &lt;unknown&gt;
+#13 0x55e4649dc898 &lt;unknown&gt;
+#14 0x55e4649dca92 &lt;unknown&gt;
+#15 0x55e4649ef873 &lt;unknown&gt;
+#16 0x7f52d1c9cb64 &lt;unknown&gt;
+#17 0x7f52d1d29e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.688186" elapsed="0.281826">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55e4649f0d8e &lt;unknown&gt;
+#1 0x55e464294a74 &lt;unknown&gt;
+#2 0x55e4642d9e37 &lt;unknown&gt;
+#3 0x55e4642d2f4d &lt;unknown&gt;
+#4 0x55e464325e49 &lt;unknown&gt;
+#5 0x55e4642e17bd &lt;unknown&gt;
+#6 0x55e4642e2501 &lt;unknown&gt;
+#7 0x55e4649ba2fc &lt;unknown&gt;
+#8 0x55e4649b88f1 &lt;unknown&gt;
+#9 0x55e4649b825d &lt;unknown&gt;
+#10 0x55e4649a8678 &lt;unknown&gt;
+#11 0x55e4649b912d &lt;unknown&gt;
+#12 0x55e4649926c7 &lt;unknown&gt;
+#13 0x55e4649dc898 &lt;unknown&gt;
+#14 0x55e4649dca92 &lt;unknown&gt;
+#15 0x55e4649ef873 &lt;unknown&gt;
+#16 0x7f52d1c9cb64 &lt;unknown&gt;
+#17 0x7f52d1d29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:49.970247" elapsed="0.000029"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.687764" elapsed="0.282602">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55e4649f0d8e &lt;unknown&gt;
+#1 0x55e464294a74 &lt;unknown&gt;
+#2 0x55e4642d9e37 &lt;unknown&gt;
+#3 0x55e4642d2f4d &lt;unknown&gt;
+#4 0x55e464325e49 &lt;unknown&gt;
+#5 0x55e4642e17bd &lt;unknown&gt;
+#6 0x55e4642e2501 &lt;unknown&gt;
+#7 0x55e4649ba2fc &lt;unknown&gt;
+#8 0x55e4649b88f1 &lt;unknown&gt;
+#9 0x55e4649b825d &lt;unknown&gt;
+#10 0x55e4649a8678 &lt;unknown&gt;
+#11 0x55e4649b912d &lt;unknown&gt;
+#12 0x55e4649926c7 &lt;unknown&gt;
+#13 0x55e4649dc898 &lt;unknown&gt;
+#14 0x55e4649dca92 &lt;unknown&gt;
+#15 0x55e4649ef873 &lt;unknown&gt;
+#16 0x7f52d1c9cb64 &lt;unknown&gt;
+#17 0x7f52d1d29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.687521" elapsed="0.282918">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55e4649f0d8e &lt;unknown&gt;
+#1 0x55e464294a74 &lt;unknown&gt;
+#2 0x55e4642d9e37 &lt;unknown&gt;
+#3 0x55e4642d2f4d &lt;unknown&gt;
+#4 0x55e464325e49 &lt;unknown&gt;
+#5 0x55e4642e17bd &lt;unknown&gt;
+#6 0x55e4642e2501 &lt;unknown&gt;
+#7 0x55e4649ba2fc &lt;unknown&gt;
+#8 0x55e4649b88f1 &lt;unknown&gt;
+#9 0x55e4649b825d &lt;unknown&gt;
+#10 0x55e4649a8678 &lt;unknown&gt;
+#11 0x55e4649b912d &lt;unknown&gt;
+#12 0x55e4649926c7 &lt;unknown&gt;
+#13 0x55e4649dc898 &lt;unknown&gt;
+#14 0x55e4649dca92 &lt;unknown&gt;
+#15 0x55e4649ef873 &lt;unknown&gt;
+#16 0x7f52d1c9cb64 &lt;unknown&gt;
+#17 0x7f52d1d29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:49.970903" elapsed="0.000092"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:49.970670" elapsed="0.000366"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche somente os campos obrigatórios do formulário e verifica se o card foi criado na seção do
+time esperado</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.687108" elapsed="0.283956">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55e4649f0d8e &lt;unknown&gt;
+#1 0x55e464294a74 &lt;unknown&gt;
+#2 0x55e4642d9e37 &lt;unknown&gt;
+#3 0x55e4642d2f4d &lt;unknown&gt;
+#4 0x55e464325e49 &lt;unknown&gt;
+#5 0x55e4642e17bd &lt;unknown&gt;
+#6 0x55e4642e2501 &lt;unknown&gt;
+#7 0x55e4649ba2fc &lt;unknown&gt;
+#8 0x55e4649b88f1 &lt;unknown&gt;
+#9 0x55e4649b825d &lt;unknown&gt;
+#10 0x55e4649a8678 &lt;unknown&gt;
+#11 0x55e4649b912d &lt;unknown&gt;
+#12 0x55e4649926c7 &lt;unknown&gt;
+#13 0x55e4649dc898 &lt;unknown&gt;
+#14 0x55e4649dca92 &lt;unknown&gt;
+#15 0x55e4649ef873 &lt;unknown&gt;
+#16 0x7f52d1c9cb64 &lt;unknown&gt;
+#17 0x7f52d1d29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t5" name="CT05 - Acessar a aplicação Organo sem preencher o campo nome no formulário" line="34">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:49.972417" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:50.245545" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:50.245697" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55998a124d8e &lt;unknown&gt;
+#1 0x5599899c8a74 &lt;unknown&gt;
+#2 0x559989a0de37 &lt;unknown&gt;
+#3 0x559989a06f4d &lt;unknown&gt;
+#4 0x559989a59e49 &lt;unknown&gt;
+#5 0x559989a157bd &lt;unknown&gt;
+#6 0x559989a16501 &lt;unknown&gt;
+#7 0x55998a0ee2fc &lt;unknown&gt;
+#8 0x55998a0ec8f1 &lt;unknown&gt;
+#9 0x55998a0ec25d &lt;unknown&gt;
+#10 0x55998a0dc678 &lt;unknown&gt;
+#11 0x55998a0ed12d &lt;unknown&gt;
+#12 0x55998a0c66c7 &lt;unknown&gt;
+#13 0x55998a110898 &lt;unknown&gt;
+#14 0x55998a110a92 &lt;unknown&gt;
+#15 0x55998a123873 &lt;unknown&gt;
+#16 0x7fb777e9cb64 &lt;unknown&gt;
+#17 0x7fb777f29e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.972294" elapsed="0.274822">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55998a124d8e &lt;unknown&gt;
+#1 0x5599899c8a74 &lt;unknown&gt;
+#2 0x559989a0de37 &lt;unknown&gt;
+#3 0x559989a06f4d &lt;unknown&gt;
+#4 0x559989a59e49 &lt;unknown&gt;
+#5 0x559989a157bd &lt;unknown&gt;
+#6 0x559989a16501 &lt;unknown&gt;
+#7 0x55998a0ee2fc &lt;unknown&gt;
+#8 0x55998a0ec8f1 &lt;unknown&gt;
+#9 0x55998a0ec25d &lt;unknown&gt;
+#10 0x55998a0dc678 &lt;unknown&gt;
+#11 0x55998a0ed12d &lt;unknown&gt;
+#12 0x55998a0c66c7 &lt;unknown&gt;
+#13 0x55998a110898 &lt;unknown&gt;
+#14 0x55998a110a92 &lt;unknown&gt;
+#15 0x55998a123873 &lt;unknown&gt;
+#16 0x7fb777e9cb64 &lt;unknown&gt;
+#17 0x7fb777f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:50.247349" elapsed="0.000029"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.971956" elapsed="0.275510">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55998a124d8e &lt;unknown&gt;
+#1 0x5599899c8a74 &lt;unknown&gt;
+#2 0x559989a0de37 &lt;unknown&gt;
+#3 0x559989a06f4d &lt;unknown&gt;
+#4 0x559989a59e49 &lt;unknown&gt;
+#5 0x559989a157bd &lt;unknown&gt;
+#6 0x559989a16501 &lt;unknown&gt;
+#7 0x55998a0ee2fc &lt;unknown&gt;
+#8 0x55998a0ec8f1 &lt;unknown&gt;
+#9 0x55998a0ec25d &lt;unknown&gt;
+#10 0x55998a0dc678 &lt;unknown&gt;
+#11 0x55998a0ed12d &lt;unknown&gt;
+#12 0x55998a0c66c7 &lt;unknown&gt;
+#13 0x55998a110898 &lt;unknown&gt;
+#14 0x55998a110a92 &lt;unknown&gt;
+#15 0x55998a123873 &lt;unknown&gt;
+#16 0x7fb777e9cb64 &lt;unknown&gt;
+#17 0x7fb777f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.971683" elapsed="0.275852">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55998a124d8e &lt;unknown&gt;
+#1 0x5599899c8a74 &lt;unknown&gt;
+#2 0x559989a0de37 &lt;unknown&gt;
+#3 0x559989a06f4d &lt;unknown&gt;
+#4 0x559989a59e49 &lt;unknown&gt;
+#5 0x559989a157bd &lt;unknown&gt;
+#6 0x559989a16501 &lt;unknown&gt;
+#7 0x55998a0ee2fc &lt;unknown&gt;
+#8 0x55998a0ec8f1 &lt;unknown&gt;
+#9 0x55998a0ec25d &lt;unknown&gt;
+#10 0x55998a0dc678 &lt;unknown&gt;
+#11 0x55998a0ed12d &lt;unknown&gt;
+#12 0x55998a0c66c7 &lt;unknown&gt;
+#13 0x55998a110898 &lt;unknown&gt;
+#14 0x55998a110a92 &lt;unknown&gt;
+#15 0x55998a123873 &lt;unknown&gt;
+#16 0x7fb777e9cb64 &lt;unknown&gt;
+#17 0x7fb777f29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:50.248011" elapsed="0.000087"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:50.247766" elapsed="0.000370"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo nome e verifica se a mensagem de erro
+é exibida no campo nome</doc>
+<status status="FAIL" start="2026-12-27T07:19:49.971296" elapsed="0.276866">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55998a124d8e &lt;unknown&gt;
+#1 0x5599899c8a74 &lt;unknown&gt;
+#2 0x559989a0de37 &lt;unknown&gt;
+#3 0x559989a06f4d &lt;unknown&gt;
+#4 0x559989a59e49 &lt;unknown&gt;
+#5 0x559989a157bd &lt;unknown&gt;
+#6 0x559989a16501 &lt;unknown&gt;
+#7 0x55998a0ee2fc &lt;unknown&gt;
+#8 0x55998a0ec8f1 &lt;unknown&gt;
+#9 0x55998a0ec25d &lt;unknown&gt;
+#10 0x55998a0dc678 &lt;unknown&gt;
+#11 0x55998a0ed12d &lt;unknown&gt;
+#12 0x55998a0c66c7 &lt;unknown&gt;
+#13 0x55998a110898 &lt;unknown&gt;
+#14 0x55998a110a92 &lt;unknown&gt;
+#15 0x55998a123873 &lt;unknown&gt;
+#16 0x7fb777e9cb64 &lt;unknown&gt;
+#17 0x7fb777f29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t6" name="CT06 - Acessar a aplicação Organo sem preencher o campo cargo no formulário" line="41">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:50.249577" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:50.524194" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:50.524407" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x558eed8b1d8e &lt;unknown&gt;
+#1 0x558eed155a74 &lt;unknown&gt;
+#2 0x558eed19ae37 &lt;unknown&gt;
+#3 0x558eed193f4d &lt;unknown&gt;
+#4 0x558eed1e6e49 &lt;unknown&gt;
+#5 0x558eed1a27bd &lt;unknown&gt;
+#6 0x558eed1a3501 &lt;unknown&gt;
+#7 0x558eed87b2fc &lt;unknown&gt;
+#8 0x558eed8798f1 &lt;unknown&gt;
+#9 0x558eed87925d &lt;unknown&gt;
+#10 0x558eed869678 &lt;unknown&gt;
+#11 0x558eed87a12d &lt;unknown&gt;
+#12 0x558eed8536c7 &lt;unknown&gt;
+#13 0x558eed89d898 &lt;unknown&gt;
+#14 0x558eed89da92 &lt;unknown&gt;
+#15 0x558eed8b0873 &lt;unknown&gt;
+#16 0x7f730de9cb64 &lt;unknown&gt;
+#17 0x7f730df29e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.249397" elapsed="0.283394">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x558eed8b1d8e &lt;unknown&gt;
+#1 0x558eed155a74 &lt;unknown&gt;
+#2 0x558eed19ae37 &lt;unknown&gt;
+#3 0x558eed193f4d &lt;unknown&gt;
+#4 0x558eed1e6e49 &lt;unknown&gt;
+#5 0x558eed1a27bd &lt;unknown&gt;
+#6 0x558eed1a3501 &lt;unknown&gt;
+#7 0x558eed87b2fc &lt;unknown&gt;
+#8 0x558eed8798f1 &lt;unknown&gt;
+#9 0x558eed87925d &lt;unknown&gt;
+#10 0x558eed869678 &lt;unknown&gt;
+#11 0x558eed87a12d &lt;unknown&gt;
+#12 0x558eed8536c7 &lt;unknown&gt;
+#13 0x558eed89d898 &lt;unknown&gt;
+#14 0x558eed89da92 &lt;unknown&gt;
+#15 0x558eed8b0873 &lt;unknown&gt;
+#16 0x7f730de9cb64 &lt;unknown&gt;
+#17 0x7f730df29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:50.533064" elapsed="0.000031"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.248989" elapsed="0.284198">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x558eed8b1d8e &lt;unknown&gt;
+#1 0x558eed155a74 &lt;unknown&gt;
+#2 0x558eed19ae37 &lt;unknown&gt;
+#3 0x558eed193f4d &lt;unknown&gt;
+#4 0x558eed1e6e49 &lt;unknown&gt;
+#5 0x558eed1a27bd &lt;unknown&gt;
+#6 0x558eed1a3501 &lt;unknown&gt;
+#7 0x558eed87b2fc &lt;unknown&gt;
+#8 0x558eed8798f1 &lt;unknown&gt;
+#9 0x558eed87925d &lt;unknown&gt;
+#10 0x558eed869678 &lt;unknown&gt;
+#11 0x558eed87a12d &lt;unknown&gt;
+#12 0x558eed8536c7 &lt;unknown&gt;
+#13 0x558eed89d898 &lt;unknown&gt;
+#14 0x558eed89da92 &lt;unknown&gt;
+#15 0x558eed8b0873 &lt;unknown&gt;
+#16 0x7f730de9cb64 &lt;unknown&gt;
+#17 0x7f730df29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.248720" elapsed="0.284536">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x558eed8b1d8e &lt;unknown&gt;
+#1 0x558eed155a74 &lt;unknown&gt;
+#2 0x558eed19ae37 &lt;unknown&gt;
+#3 0x558eed193f4d &lt;unknown&gt;
+#4 0x558eed1e6e49 &lt;unknown&gt;
+#5 0x558eed1a27bd &lt;unknown&gt;
+#6 0x558eed1a3501 &lt;unknown&gt;
+#7 0x558eed87b2fc &lt;unknown&gt;
+#8 0x558eed8798f1 &lt;unknown&gt;
+#9 0x558eed87925d &lt;unknown&gt;
+#10 0x558eed869678 &lt;unknown&gt;
+#11 0x558eed87a12d &lt;unknown&gt;
+#12 0x558eed8536c7 &lt;unknown&gt;
+#13 0x558eed89d898 &lt;unknown&gt;
+#14 0x558eed89da92 &lt;unknown&gt;
+#15 0x558eed8b0873 &lt;unknown&gt;
+#16 0x7f730de9cb64 &lt;unknown&gt;
+#17 0x7f730df29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:50.533702" elapsed="0.000087"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:50.533495" elapsed="0.000348"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo cargo e verifica se a mensagem de erro
+é exibida no campo cargo</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.248349" elapsed="0.285521">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x558eed8b1d8e &lt;unknown&gt;
+#1 0x558eed155a74 &lt;unknown&gt;
+#2 0x558eed19ae37 &lt;unknown&gt;
+#3 0x558eed193f4d &lt;unknown&gt;
+#4 0x558eed1e6e49 &lt;unknown&gt;
+#5 0x558eed1a27bd &lt;unknown&gt;
+#6 0x558eed1a3501 &lt;unknown&gt;
+#7 0x558eed87b2fc &lt;unknown&gt;
+#8 0x558eed8798f1 &lt;unknown&gt;
+#9 0x558eed87925d &lt;unknown&gt;
+#10 0x558eed869678 &lt;unknown&gt;
+#11 0x558eed87a12d &lt;unknown&gt;
+#12 0x558eed8536c7 &lt;unknown&gt;
+#13 0x558eed89d898 &lt;unknown&gt;
+#14 0x558eed89da92 &lt;unknown&gt;
+#15 0x558eed8b0873 &lt;unknown&gt;
+#16 0x7f730de9cb64 &lt;unknown&gt;
+#17 0x7f730df29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t7" name="CT07 - Acessar a aplicação Organo sem selecionar o campo time no formulário" line="48">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:50.535251" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:50.810644" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:50.810834" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5582d18e1d8e &lt;unknown&gt;
+#1 0x5582d1185a74 &lt;unknown&gt;
+#2 0x5582d11cae37 &lt;unknown&gt;
+#3 0x5582d11c3f4d &lt;unknown&gt;
+#4 0x5582d1216e49 &lt;unknown&gt;
+#5 0x5582d11d27bd &lt;unknown&gt;
+#6 0x5582d11d3501 &lt;unknown&gt;
+#7 0x5582d18ab2fc &lt;unknown&gt;
+#8 0x5582d18a98f1 &lt;unknown&gt;
+#9 0x5582d18a925d &lt;unknown&gt;
+#10 0x5582d1899678 &lt;unknown&gt;
+#11 0x5582d18aa12d &lt;unknown&gt;
+#12 0x5582d18836c7 &lt;unknown&gt;
+#13 0x5582d18cd898 &lt;unknown&gt;
+#14 0x5582d18cda92 &lt;unknown&gt;
+#15 0x5582d18e0873 &lt;unknown&gt;
+#16 0x7ff7acc9cb64 &lt;unknown&gt;
+#17 0x7ff7acd29e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.535065" elapsed="0.277152">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5582d18e1d8e &lt;unknown&gt;
+#1 0x5582d1185a74 &lt;unknown&gt;
+#2 0x5582d11cae37 &lt;unknown&gt;
+#3 0x5582d11c3f4d &lt;unknown&gt;
+#4 0x5582d1216e49 &lt;unknown&gt;
+#5 0x5582d11d27bd &lt;unknown&gt;
+#6 0x5582d11d3501 &lt;unknown&gt;
+#7 0x5582d18ab2fc &lt;unknown&gt;
+#8 0x5582d18a98f1 &lt;unknown&gt;
+#9 0x5582d18a925d &lt;unknown&gt;
+#10 0x5582d1899678 &lt;unknown&gt;
+#11 0x5582d18aa12d &lt;unknown&gt;
+#12 0x5582d18836c7 &lt;unknown&gt;
+#13 0x5582d18cd898 &lt;unknown&gt;
+#14 0x5582d18cda92 &lt;unknown&gt;
+#15 0x5582d18e0873 &lt;unknown&gt;
+#16 0x7ff7acc9cb64 &lt;unknown&gt;
+#17 0x7ff7acd29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:50.812430" elapsed="0.000029"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.534648" elapsed="0.277900">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5582d18e1d8e &lt;unknown&gt;
+#1 0x5582d1185a74 &lt;unknown&gt;
+#2 0x5582d11cae37 &lt;unknown&gt;
+#3 0x5582d11c3f4d &lt;unknown&gt;
+#4 0x5582d1216e49 &lt;unknown&gt;
+#5 0x5582d11d27bd &lt;unknown&gt;
+#6 0x5582d11d3501 &lt;unknown&gt;
+#7 0x5582d18ab2fc &lt;unknown&gt;
+#8 0x5582d18a98f1 &lt;unknown&gt;
+#9 0x5582d18a925d &lt;unknown&gt;
+#10 0x5582d1899678 &lt;unknown&gt;
+#11 0x5582d18aa12d &lt;unknown&gt;
+#12 0x5582d18836c7 &lt;unknown&gt;
+#13 0x5582d18cd898 &lt;unknown&gt;
+#14 0x5582d18cda92 &lt;unknown&gt;
+#15 0x5582d18e0873 &lt;unknown&gt;
+#16 0x7ff7acc9cb64 &lt;unknown&gt;
+#17 0x7ff7acd29e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.534411" elapsed="0.278243">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5582d18e1d8e &lt;unknown&gt;
+#1 0x5582d1185a74 &lt;unknown&gt;
+#2 0x5582d11cae37 &lt;unknown&gt;
+#3 0x5582d11c3f4d &lt;unknown&gt;
+#4 0x5582d1216e49 &lt;unknown&gt;
+#5 0x5582d11d27bd &lt;unknown&gt;
+#6 0x5582d11d3501 &lt;unknown&gt;
+#7 0x5582d18ab2fc &lt;unknown&gt;
+#8 0x5582d18a98f1 &lt;unknown&gt;
+#9 0x5582d18a925d &lt;unknown&gt;
+#10 0x5582d1899678 &lt;unknown&gt;
+#11 0x5582d18aa12d &lt;unknown&gt;
+#12 0x5582d18836c7 &lt;unknown&gt;
+#13 0x5582d18cd898 &lt;unknown&gt;
+#14 0x5582d18cda92 &lt;unknown&gt;
+#15 0x5582d18e0873 &lt;unknown&gt;
+#16 0x7ff7acc9cb64 &lt;unknown&gt;
+#17 0x7ff7acd29e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:50.813126" elapsed="0.000084"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:50.812914" elapsed="0.000335"/>
+</kw>
+<doc>Acessa a aplicação Organo, preenche os campos obrigatórios no formulário exceto o campo time e verifica se a mensagem de erro
+é exibida na lista de opções de time</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.534058" elapsed="0.279217">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x5582d18e1d8e &lt;unknown&gt;
+#1 0x5582d1185a74 &lt;unknown&gt;
+#2 0x5582d11cae37 &lt;unknown&gt;
+#3 0x5582d11c3f4d &lt;unknown&gt;
+#4 0x5582d1216e49 &lt;unknown&gt;
+#5 0x5582d11d27bd &lt;unknown&gt;
+#6 0x5582d11d3501 &lt;unknown&gt;
+#7 0x5582d18ab2fc &lt;unknown&gt;
+#8 0x5582d18a98f1 &lt;unknown&gt;
+#9 0x5582d18a925d &lt;unknown&gt;
+#10 0x5582d1899678 &lt;unknown&gt;
+#11 0x5582d18aa12d &lt;unknown&gt;
+#12 0x5582d18836c7 &lt;unknown&gt;
+#13 0x5582d18cd898 &lt;unknown&gt;
+#14 0x5582d18cda92 &lt;unknown&gt;
+#15 0x5582d18e0873 &lt;unknown&gt;
+#16 0x7ff7acc9cb64 &lt;unknown&gt;
+#17 0x7ff7acd29e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t8" name="CT08 - Acessar a aplicação Organo e criar mais de um card no time Programação com sucesso" line="55">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:50.814607" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:51.092407" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:51.092573" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55ea2dbd6d8e &lt;unknown&gt;
+#1 0x55ea2d47aa74 &lt;unknown&gt;
+#2 0x55ea2d4bfe37 &lt;unknown&gt;
+#3 0x55ea2d4b8f4d &lt;unknown&gt;
+#4 0x55ea2d50be49 &lt;unknown&gt;
+#5 0x55ea2d4c77bd &lt;unknown&gt;
+#6 0x55ea2d4c8501 &lt;unknown&gt;
+#7 0x55ea2dba02fc &lt;unknown&gt;
+#8 0x55ea2db9e8f1 &lt;unknown&gt;
+#9 0x55ea2db9e25d &lt;unknown&gt;
+#10 0x55ea2db8e678 &lt;unknown&gt;
+#11 0x55ea2db9f12d &lt;unknown&gt;
+#12 0x55ea2db786c7 &lt;unknown&gt;
+#13 0x55ea2dbc2898 &lt;unknown&gt;
+#14 0x55ea2dbc2a92 &lt;unknown&gt;
+#15 0x55ea2dbd5873 &lt;unknown&gt;
+#16 0x7f5f8929cb64 &lt;unknown&gt;
+#17 0x7f5f89329e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.814470" elapsed="0.279546">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55ea2dbd6d8e &lt;unknown&gt;
+#1 0x55ea2d47aa74 &lt;unknown&gt;
+#2 0x55ea2d4bfe37 &lt;unknown&gt;
+#3 0x55ea2d4b8f4d &lt;unknown&gt;
+#4 0x55ea2d50be49 &lt;unknown&gt;
+#5 0x55ea2d4c77bd &lt;unknown&gt;
+#6 0x55ea2d4c8501 &lt;unknown&gt;
+#7 0x55ea2dba02fc &lt;unknown&gt;
+#8 0x55ea2db9e8f1 &lt;unknown&gt;
+#9 0x55ea2db9e25d &lt;unknown&gt;
+#10 0x55ea2db8e678 &lt;unknown&gt;
+#11 0x55ea2db9f12d &lt;unknown&gt;
+#12 0x55ea2db786c7 &lt;unknown&gt;
+#13 0x55ea2dbc2898 &lt;unknown&gt;
+#14 0x55ea2dbc2a92 &lt;unknown&gt;
+#15 0x55ea2dbd5873 &lt;unknown&gt;
+#16 0x7f5f8929cb64 &lt;unknown&gt;
+#17 0x7f5f89329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:51.094238" elapsed="0.000029"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.814103" elapsed="0.280253">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55ea2dbd6d8e &lt;unknown&gt;
+#1 0x55ea2d47aa74 &lt;unknown&gt;
+#2 0x55ea2d4bfe37 &lt;unknown&gt;
+#3 0x55ea2d4b8f4d &lt;unknown&gt;
+#4 0x55ea2d50be49 &lt;unknown&gt;
+#5 0x55ea2d4c77bd &lt;unknown&gt;
+#6 0x55ea2d4c8501 &lt;unknown&gt;
+#7 0x55ea2dba02fc &lt;unknown&gt;
+#8 0x55ea2db9e8f1 &lt;unknown&gt;
+#9 0x55ea2db9e25d &lt;unknown&gt;
+#10 0x55ea2db8e678 &lt;unknown&gt;
+#11 0x55ea2db9f12d &lt;unknown&gt;
+#12 0x55ea2db786c7 &lt;unknown&gt;
+#13 0x55ea2dbc2898 &lt;unknown&gt;
+#14 0x55ea2dbc2a92 &lt;unknown&gt;
+#15 0x55ea2dbd5873 &lt;unknown&gt;
+#16 0x7f5f8929cb64 &lt;unknown&gt;
+#17 0x7f5f89329e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.813869" elapsed="0.280563">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55ea2dbd6d8e &lt;unknown&gt;
+#1 0x55ea2d47aa74 &lt;unknown&gt;
+#2 0x55ea2d4bfe37 &lt;unknown&gt;
+#3 0x55ea2d4b8f4d &lt;unknown&gt;
+#4 0x55ea2d50be49 &lt;unknown&gt;
+#5 0x55ea2d4c77bd &lt;unknown&gt;
+#6 0x55ea2d4c8501 &lt;unknown&gt;
+#7 0x55ea2dba02fc &lt;unknown&gt;
+#8 0x55ea2db9e8f1 &lt;unknown&gt;
+#9 0x55ea2db9e25d &lt;unknown&gt;
+#10 0x55ea2db8e678 &lt;unknown&gt;
+#11 0x55ea2db9f12d &lt;unknown&gt;
+#12 0x55ea2db786c7 &lt;unknown&gt;
+#13 0x55ea2dbc2898 &lt;unknown&gt;
+#14 0x55ea2dbc2a92 &lt;unknown&gt;
+#15 0x55ea2dbd5873 &lt;unknown&gt;
+#16 0x7f5f8929cb64 &lt;unknown&gt;
+#17 0x7f5f89329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:51.094899" elapsed="0.000089"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:51.094666" elapsed="0.000362"/>
+</kw>
+<doc>Cria três cards no time Programação e verifica se todos aparecem na seção do time</doc>
+<status status="FAIL" start="2026-12-27T07:19:50.813483" elapsed="0.281573">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x55ea2dbd6d8e &lt;unknown&gt;
+#1 0x55ea2d47aa74 &lt;unknown&gt;
+#2 0x55ea2d4bfe37 &lt;unknown&gt;
+#3 0x55ea2d4b8f4d &lt;unknown&gt;
+#4 0x55ea2d50be49 &lt;unknown&gt;
+#5 0x55ea2d4c77bd &lt;unknown&gt;
+#6 0x55ea2d4c8501 &lt;unknown&gt;
+#7 0x55ea2dba02fc &lt;unknown&gt;
+#8 0x55ea2db9e8f1 &lt;unknown&gt;
+#9 0x55ea2db9e25d &lt;unknown&gt;
+#10 0x55ea2db8e678 &lt;unknown&gt;
+#11 0x55ea2db9f12d &lt;unknown&gt;
+#12 0x55ea2db786c7 &lt;unknown&gt;
+#13 0x55ea2dbc2898 &lt;unknown&gt;
+#14 0x55ea2dbc2a92 &lt;unknown&gt;
+#15 0x55ea2dbd5873 &lt;unknown&gt;
+#16 0x7f5f8929cb64 &lt;unknown&gt;
+#17 0x7f5f89329e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t9" name="CT09 - Acessar a aplicação Organo e criar mais de um card no time Front-End com sucesso" line="61">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:51.096428" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:51.372451" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:51.372620" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x563f728d9d8e &lt;unknown&gt;
+#1 0x563f7217da74 &lt;unknown&gt;
+#2 0x563f721c2e37 &lt;unknown&gt;
+#3 0x563f721bbf4d &lt;unknown&gt;
+#4 0x563f7220ee49 &lt;unknown&gt;
+#5 0x563f721ca7bd &lt;unknown&gt;
+#6 0x563f721cb501 &lt;unknown&gt;
+#7 0x563f728a32fc &lt;unknown&gt;
+#8 0x563f728a18f1 &lt;unknown&gt;
+#9 0x563f728a125d &lt;unknown&gt;
+#10 0x563f72891678 &lt;unknown&gt;
+#11 0x563f728a212d &lt;unknown&gt;
+#12 0x563f7287b6c7 &lt;unknown&gt;
+#13 0x563f728c5898 &lt;unknown&gt;
+#14 0x563f728c5a92 &lt;unknown&gt;
+#15 0x563f728d8873 &lt;unknown&gt;
+#16 0x7f13f609cb64 &lt;unknown&gt;
+#17 0x7f13f6129e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.096282" elapsed="0.277807">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x563f728d9d8e &lt;unknown&gt;
+#1 0x563f7217da74 &lt;unknown&gt;
+#2 0x563f721c2e37 &lt;unknown&gt;
+#3 0x563f721bbf4d &lt;unknown&gt;
+#4 0x563f7220ee49 &lt;unknown&gt;
+#5 0x563f721ca7bd &lt;unknown&gt;
+#6 0x563f721cb501 &lt;unknown&gt;
+#7 0x563f728a32fc &lt;unknown&gt;
+#8 0x563f728a18f1 &lt;unknown&gt;
+#9 0x563f728a125d &lt;unknown&gt;
+#10 0x563f72891678 &lt;unknown&gt;
+#11 0x563f728a212d &lt;unknown&gt;
+#12 0x563f7287b6c7 &lt;unknown&gt;
+#13 0x563f728c5898 &lt;unknown&gt;
+#14 0x563f728c5a92 &lt;unknown&gt;
+#15 0x563f728d8873 &lt;unknown&gt;
+#16 0x7f13f609cb64 &lt;unknown&gt;
+#17 0x7f13f6129e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:51.374314" elapsed="0.000028"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.095854" elapsed="0.278575">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x563f728d9d8e &lt;unknown&gt;
+#1 0x563f7217da74 &lt;unknown&gt;
+#2 0x563f721c2e37 &lt;unknown&gt;
+#3 0x563f721bbf4d &lt;unknown&gt;
+#4 0x563f7220ee49 &lt;unknown&gt;
+#5 0x563f721ca7bd &lt;unknown&gt;
+#6 0x563f721cb501 &lt;unknown&gt;
+#7 0x563f728a32fc &lt;unknown&gt;
+#8 0x563f728a18f1 &lt;unknown&gt;
+#9 0x563f728a125d &lt;unknown&gt;
+#10 0x563f72891678 &lt;unknown&gt;
+#11 0x563f728a212d &lt;unknown&gt;
+#12 0x563f7287b6c7 &lt;unknown&gt;
+#13 0x563f728c5898 &lt;unknown&gt;
+#14 0x563f728c5a92 &lt;unknown&gt;
+#15 0x563f728d8873 &lt;unknown&gt;
+#16 0x7f13f609cb64 &lt;unknown&gt;
+#17 0x7f13f6129e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.095579" elapsed="0.278922">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x563f728d9d8e &lt;unknown&gt;
+#1 0x563f7217da74 &lt;unknown&gt;
+#2 0x563f721c2e37 &lt;unknown&gt;
+#3 0x563f721bbf4d &lt;unknown&gt;
+#4 0x563f7220ee49 &lt;unknown&gt;
+#5 0x563f721ca7bd &lt;unknown&gt;
+#6 0x563f721cb501 &lt;unknown&gt;
+#7 0x563f728a32fc &lt;unknown&gt;
+#8 0x563f728a18f1 &lt;unknown&gt;
+#9 0x563f728a125d &lt;unknown&gt;
+#10 0x563f72891678 &lt;unknown&gt;
+#11 0x563f728a212d &lt;unknown&gt;
+#12 0x563f7287b6c7 &lt;unknown&gt;
+#13 0x563f728c5898 &lt;unknown&gt;
+#14 0x563f728c5a92 &lt;unknown&gt;
+#15 0x563f728d8873 &lt;unknown&gt;
+#16 0x7f13f609cb64 &lt;unknown&gt;
+#17 0x7f13f6129e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:51.374967" elapsed="0.000085"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:51.374731" elapsed="0.000360"/>
+</kw>
+<doc>Cria dois cards no time Front-End e verifica a quantidade na seção correta</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.095278" elapsed="0.279840">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x563f728d9d8e &lt;unknown&gt;
+#1 0x563f7217da74 &lt;unknown&gt;
+#2 0x563f721c2e37 &lt;unknown&gt;
+#3 0x563f721bbf4d &lt;unknown&gt;
+#4 0x563f7220ee49 &lt;unknown&gt;
+#5 0x563f721ca7bd &lt;unknown&gt;
+#6 0x563f721cb501 &lt;unknown&gt;
+#7 0x563f728a32fc &lt;unknown&gt;
+#8 0x563f728a18f1 &lt;unknown&gt;
+#9 0x563f728a125d &lt;unknown&gt;
+#10 0x563f72891678 &lt;unknown&gt;
+#11 0x563f728a212d &lt;unknown&gt;
+#12 0x563f7287b6c7 &lt;unknown&gt;
+#13 0x563f728c5898 &lt;unknown&gt;
+#14 0x563f728c5a92 &lt;unknown&gt;
+#15 0x563f728d8873 &lt;unknown&gt;
+#16 0x7f13f609cb64 &lt;unknown&gt;
+#17 0x7f13f6129e8c &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-s1-t10" name="CT10 - Acessar a aplicação Organo e criar um card para todos os times com sucesso" line="67">
+<kw name="Abrir a aplicação Organo no navegador" owner="e2e_testes_organo" type="SETUP">
+<kw name="Abrir o navegador e acessar a url" owner="setup">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-27T07:19:51.376227" level="INFO">Opening browser 'edge' to base url 'http://localhost:3000'.</msg>
+<msg time="2026-12-27T07:19:51.661495" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-12-27T07:19:51.661700" level="FAIL">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x559c83e94d8e &lt;unknown&gt;
+#1 0x559c83738a74 &lt;unknown&gt;
+#2 0x559c8377de37 &lt;unknown&gt;
+#3 0x559c83776f4d &lt;unknown&gt;
+#4 0x559c837c9e49 &lt;unknown&gt;
+#5 0x559c837857bd &lt;unknown&gt;
+#6 0x559c83786501 &lt;unknown&gt;
+#7 0x559c83e5e2fc &lt;unknown&gt;
+#8 0x559c83e5c8f1 &lt;unknown&gt;
+#9 0x559c83e5c25d &lt;unknown&gt;
+#10 0x559c83e4c678 &lt;unknown&gt;
+#11 0x559c83e5d12d &lt;unknown&gt;
+#12 0x559c83e366c7 &lt;unknown&gt;
+#13 0x559c83e80898 &lt;unknown&gt;
+#14 0x559c83e80a92 &lt;unknown&gt;
+#15 0x559c83e93873 &lt;unknown&gt;
+#16 0x7f97d029cb64 &lt;unknown&gt;
+#17 0x7f97d0329e8c &lt;unknown&gt;
+</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.376085" elapsed="0.287803">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x559c83e94d8e &lt;unknown&gt;
+#1 0x559c83738a74 &lt;unknown&gt;
+#2 0x559c8377de37 &lt;unknown&gt;
+#3 0x559c83776f4d &lt;unknown&gt;
+#4 0x559c837c9e49 &lt;unknown&gt;
+#5 0x559c837857bd &lt;unknown&gt;
+#6 0x559c83786501 &lt;unknown&gt;
+#7 0x559c83e5e2fc &lt;unknown&gt;
+#8 0x559c83e5c8f1 &lt;unknown&gt;
+#9 0x559c83e5c25d &lt;unknown&gt;
+#10 0x559c83e4c678 &lt;unknown&gt;
+#11 0x559c83e5d12d &lt;unknown&gt;
+#12 0x559c83e366c7 &lt;unknown&gt;
+#13 0x559c83e80898 &lt;unknown&gt;
+#14 0x559c83e80a92 &lt;unknown&gt;
+#15 0x559c83e93873 &lt;unknown&gt;
+#16 0x7f97d029cb64 &lt;unknown&gt;
+#17 0x7f97d0329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-12-27T07:19:51.664219" elapsed="0.000043"/>
+</kw>
+<arg>${BROWSER}</arg>
+<arg>${URL}</arg>
+<doc>Abre o navegador e acessar a url informada</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.375759" elapsed="0.288636">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x559c83e94d8e &lt;unknown&gt;
+#1 0x559c83738a74 &lt;unknown&gt;
+#2 0x559c8377de37 &lt;unknown&gt;
+#3 0x559c83776f4d &lt;unknown&gt;
+#4 0x559c837c9e49 &lt;unknown&gt;
+#5 0x559c837857bd &lt;unknown&gt;
+#6 0x559c83786501 &lt;unknown&gt;
+#7 0x559c83e5e2fc &lt;unknown&gt;
+#8 0x559c83e5c8f1 &lt;unknown&gt;
+#9 0x559c83e5c25d &lt;unknown&gt;
+#10 0x559c83e4c678 &lt;unknown&gt;
+#11 0x559c83e5d12d &lt;unknown&gt;
+#12 0x559c83e366c7 &lt;unknown&gt;
+#13 0x559c83e80898 &lt;unknown&gt;
+#14 0x559c83e80a92 &lt;unknown&gt;
+#15 0x559c83e93873 &lt;unknown&gt;
+#16 0x7f97d029cb64 &lt;unknown&gt;
+#17 0x7f97d0329e8c &lt;unknown&gt;
+</status>
+</kw>
+<doc>Abre a aplicação no navegador</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.375591" elapsed="0.288917">SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x559c83e94d8e &lt;unknown&gt;
+#1 0x559c83738a74 &lt;unknown&gt;
+#2 0x559c8377de37 &lt;unknown&gt;
+#3 0x559c83776f4d &lt;unknown&gt;
+#4 0x559c837c9e49 &lt;unknown&gt;
+#5 0x559c837857bd &lt;unknown&gt;
+#6 0x559c83786501 &lt;unknown&gt;
+#7 0x559c83e5e2fc &lt;unknown&gt;
+#8 0x559c83e5c8f1 &lt;unknown&gt;
+#9 0x559c83e5c25d &lt;unknown&gt;
+#10 0x559c83e4c678 &lt;unknown&gt;
+#11 0x559c83e5d12d &lt;unknown&gt;
+#12 0x559c83e366c7 &lt;unknown&gt;
+#13 0x559c83e80898 &lt;unknown&gt;
+#14 0x559c83e80a92 &lt;unknown&gt;
+#15 0x559c83e93873 &lt;unknown&gt;
+#16 0x7f97d029cb64 &lt;unknown&gt;
+#17 0x7f97d0329e8c &lt;unknown&gt;
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-27T07:19:51.665197" elapsed="0.000127"/>
+</kw>
+<doc>Fecha o navegador[Documentation]</doc>
+<status status="PASS" start="2026-12-27T07:19:51.664866" elapsed="0.000533"/>
+</kw>
+<doc>Cria um card para cada time disponível e verifica se cada time possui um card na seção correta</doc>
+<status status="FAIL" start="2026-12-27T07:19:51.375313" elapsed="0.290131">Setup failed:
+SessionNotCreatedException: Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x559c83e94d8e &lt;unknown&gt;
+#1 0x559c83738a74 &lt;unknown&gt;
+#2 0x559c8377de37 &lt;unknown&gt;
+#3 0x559c83776f4d &lt;unknown&gt;
+#4 0x559c837c9e49 &lt;unknown&gt;
+#5 0x559c837857bd &lt;unknown&gt;
+#6 0x559c83786501 &lt;unknown&gt;
+#7 0x559c83e5e2fc &lt;unknown&gt;
+#8 0x559c83e5c8f1 &lt;unknown&gt;
+#9 0x559c83e5c25d &lt;unknown&gt;
+#10 0x559c83e4c678 &lt;unknown&gt;
+#11 0x559c83e5d12d &lt;unknown&gt;
+#12 0x559c83e366c7 &lt;unknown&gt;
+#13 0x559c83e80898 &lt;unknown&gt;
+#14 0x559c83e80a92 &lt;unknown&gt;
+#15 0x559c83e93873 &lt;unknown&gt;
+#16 0x7f97d029cb64 &lt;unknown&gt;
+#17 0x7f97d0329e8c &lt;unknown&gt;
+</status>
+</test>
+<status status="FAIL" start="2026-12-27T07:19:40.187176" elapsed="11.478732"/>
+</suite>
+<status status="FAIL" start="2026-12-27T07:19:40.163070" elapsed="11.503322"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="10" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="10" skip="0">Tests</stat>
+<stat name="E2E Testes Organo" id="s1-s1" pass="0" fail="10" skip="0">Tests.E2E Testes Organo</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
