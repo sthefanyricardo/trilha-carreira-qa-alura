@@ -6,7 +6,9 @@ Projeto desenvolvido durante o curso **[Cypress: automatizando testes E2E](https
 
 * **Plataforma:** Alura (Categoria Back-End)
 * **Carga horária estimada:** 8h
-* **Aplicação alvo:** Adopet
+* **Aplicação alvo:** AdoPet
+  * **Front-End:** [adopet-frontend-cypress.vercel.app](https://adopet-frontend-cypress.vercel.app)
+  * **Back-End (API):** [adopet-api-i8qu.onrender.com/adotante/](https://adopet-api-i8qu.onrender.com/adotante/)
 
 ### Tópicos abordados
 
