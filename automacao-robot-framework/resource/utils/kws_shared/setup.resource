@@ -1,5 +1,4 @@
 *** Settings ***
-Resource    ../../common/variables.resource
 Resource    ../../common/libraries.resource
 
 
