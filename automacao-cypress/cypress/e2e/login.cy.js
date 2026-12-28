@@ -1,6 +1,7 @@
 import homePage from '../support/pages/home.page'
 import loginPage from '../support/pages/login.page'
 
+
 describe('Funcionalidade: Login no site AdoPet', () => {
   const usuarioValido = {
     nome: 'Ana de Jesus',

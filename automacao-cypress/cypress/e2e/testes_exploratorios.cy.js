@@ -1,6 +1,7 @@
 import homePage from '../support/pages/home.page'
 import loginPage from '../support/pages/login.page'
 
+
 describe('Testes E2E - AdoPet', () => {
   context('Página principal', () => {
     beforeEach(() => {

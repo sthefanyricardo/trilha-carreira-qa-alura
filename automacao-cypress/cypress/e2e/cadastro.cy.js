@@ -1,6 +1,7 @@
 import homePage from '../support/pages/home.page'
 import cadastroPage from '../support/pages/cadastro.page'
 
+
 describe('Funcionalidade: Cadastro no site AdoPet', () => {
   beforeEach(() => {
     homePage.visitarPaginaInicial()
