@@ -1,7 +1,7 @@
 describe('Funcionalidade: Login no site AdoPet', () => {
   const usuarioValido = {
     nome: 'Ana de Jesus',
-    email: `ana.login.${Date.now()}@email.com`,
+    email: `ana.qa.testes.${Date.now()}@email.com`,
     password: 'Senha123',
   }
 
