@@ -4,9 +4,14 @@
   "description": "Projeto desenvolvido durante o curso **[Cypress: automatizando testes E2E](https://cursos.alura.com.br/app/course/cypress-automatizando-testes-e2e)**, da trilha **Carreira QA: processos e automação de testes** da Alura.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "cy:open": "cypress open",
-    "cy:run": "cypress run"
+    "test": "cypress run --e2e",
+    "test:chrome": "cypress run --e2e --browser chrome",
+    "test:firefox": "cypress run --e2e --browser firefox",
+    "test:edge": "cypress run --e2e --browser edge",
+    "test:electron": "cypress run --e2e --browser electron",
+    "test:headed": "cypress run --e2e --headed",
+    "cy:open": "cypress open --e2e",
+    "cy:run": "cypress run --e2e"
   },
   "keywords": [],
   "author": "",
