@@ -22,4 +22,4 @@ O campo "E-mail" nesse formulario, possui a verificação "Por favor, verifique 
 Quando informamos uma senha incorretoa a mensagem de erro "Falha no login. Consulte suas credenciais." é retornada.
 Ainda não foi implementada a funcionalidade do "Esqueci minha senha".
 Quando clicamos no link "Faça seu cadastro", somos redirecionados para a tela de Cadastro "<https://adopet-frontend-cypress.vercel.app/cadastro>".
-Ao preencher os campos "" e "" e clicar no botão "", somos redirecionados para a página Home "https://adopet-frontend-cypress.vercel.app/home".
+Ao preencher os campos "" e "" e clicar no botão "", somos redirecionados para a página Home "<https://adopet-frontend-cypress.vercel.app/home>".
