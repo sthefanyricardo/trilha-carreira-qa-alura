@@ -40,4 +40,5 @@ describe('Testes E2E - AdoPet', () => {
       cy.url().should('include', '/login')
     })
   })
+
 })
