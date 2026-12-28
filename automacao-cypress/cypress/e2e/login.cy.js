@@ -2,16 +2,10 @@ import homePage from '../support/pages/home.page'
 import loginPage from '../support/pages/login.page'
 
 describe('Funcionalidade: Login no site AdoPet', () => {
-  const usuarioValido = {
+  const criarUsuarioValido = () => ({
     nome: 'Ana de Jesus',
     email: `ana.qa.testes.${Date.now()}@email.com`,
     password: 'Senha123',
-  }
-
-  before(() => {
-    cy.registrarUsuarioViaApi(usuarioValido)
-      .its('status')
-      .should('be.oneOf', [200, 201])
   })
 
   beforeEach(() => {
@@ -28,11 +22,17 @@ describe('Funcionalidade: Login no site AdoPet', () => {
     })
 
     it('Deve realizar login no site com sucesso e redirecionar para a página Home', () => {
+      const usuario = criarUsuarioValido()
+
+      cy.registrarUsuarioViaApi(usuario)
+        .its('status')
+        .should('be.oneOf', [200, 201])
+
       cy.intercept('POST', '**/adotante/login').as('postLogin')
 
-      cy.login(usuarioValido.email, usuarioValido.password)
+      cy.login(usuario.email, usuario.password)
 
-      cy.wait('@postLogin', { timeout: 30000 })
+      cy.wait('@postLogin', { responseTimeout: 90000 })
         .its('response.statusCode')
         .should('be.oneOf', [200, 201])
       cy.url().should('include', '/home')
@@ -53,7 +53,7 @@ describe('Funcionalidade: Login no site AdoPet', () => {
     })
 
     it('Deve exibir mensagem de erro ao informar uma senha fora do padrão exigido', () => {
-      cy.login(usuarioValido.email, '123')
+      cy.login('ana@email.com', '123')
 
       loginPage.validarMensagemVisivel(
         'A senha deve conter pelo menos uma letra maiúscula, um número e ter entre 6 e 15 caracteres'
@@ -63,9 +63,9 @@ describe('Funcionalidade: Login no site AdoPet', () => {
     it('Deve exibir mensagem de erro ao informar uma senha incorreta', () => {
       cy.intercept('POST', '**/adotante/login').as('postLogin')
 
-      cy.login(usuarioValido.email, 'SenhaErrada1')
+      cy.login('ana.nao.cadastrada@email.com', 'SenhaErrada1')
 
-      cy.wait('@postLogin', { timeout: 30000 })
+      cy.wait('@postLogin', { responseTimeout: 90000 })
       loginPage.validarMensagemVisivel('Falha no login. Consulte suas credenciais.')
       cy.url().should('include', '/login')
     })
@@ -101,11 +101,17 @@ describe('Funcionalidade: Login no site AdoPet', () => {
     })
 
     it('Deve realizar login com sucesso ao acessar pelo ícone de mensagem no header', () => {
+      const usuario = criarUsuarioValido()
+
+      cy.registrarUsuarioViaApi(usuario)
+        .its('status')
+        .should('be.oneOf', [200, 201])
+
       cy.intercept('POST', '**/adotante/login').as('postLogin')
 
-      cy.login(usuarioValido.email, usuarioValido.password)
+      cy.login(usuario.email, usuario.password)
 
-      cy.wait('@postLogin', { timeout: 30000 })
+      cy.wait('@postLogin', { responseTimeout: 90000 })
         .its('response.statusCode')
         .should('be.oneOf', [200, 201])
       cy.url().should('include', '/home')

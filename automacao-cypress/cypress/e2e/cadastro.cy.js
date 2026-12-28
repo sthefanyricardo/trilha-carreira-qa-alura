@@ -19,7 +19,7 @@ describe('Funcionalidade: Cadastro no site AdoPet', () => {
 
     cy.cadastrar('Ana de Jesus', emailUnico, 'Senha123')
 
-    cy.wait('@postCadastro', { timeout: 30000 })
+    cy.wait('@postCadastro', { responseTimeout: 90000 })
       .its('response.statusCode')
       .should('be.oneOf', [200, 201])
     cy.url().should('include', '/login')

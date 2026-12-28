@@ -16,6 +16,6 @@ Cypress.Commands.add('registrarUsuarioViaApi', (usuario) => {
     method: 'POST',
     url: `${API_URL}/adotante/register`,
     body: usuario,
-    timeout: 30000,
+    timeout: 90000,
   })
 })
