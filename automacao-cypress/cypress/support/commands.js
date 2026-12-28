@@ -1,25 +1,21 @@
-// ***********************************************
-// This example commands.js shows you how to
-// create various custom commands and overwrite
-// existing commands.
-//
-// For more comprehensive examples of custom
-// commands please read more here:
-// https://on.cypress.io/custom-commands
-// ***********************************************
-//
-//
-// -- This is a parent command --
-// Cypress.Commands.add('login', (email, password) => { ... })
-//
-//
-// -- This is a child command --
-// Cypress.Commands.add('drag', { prevSubject: 'element'}, (subject, options) => { ... })
-//
-//
-// -- This is a dual command --
-// Cypress.Commands.add('dismiss', { prevSubject: 'optional'}, (subject, options) => { ... })
-//
-//
-// -- This will overwrite an existing command --
-// Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+import cadastroPage from './pages/cadastro.page'
+import loginPage from './pages/login.page'
+
+const API_URL = 'https://adopet-api-i8qu.onrender.com'
+
+Cypress.Commands.add('cadastrar', (nome, email, senha, confirmacaoSenha = senha) => {
+  cadastroPage.cadastrar({ nome, email, senha, confirmacaoSenha })
+})
+
+Cypress.Commands.add('login', (email, senha) => {
+  loginPage.fazerLogin({ email, senha })
+})
+
+Cypress.Commands.add('registrarUsuarioViaApi', (usuario) => {
+  return cy.request({
+    method: 'POST',
+    url: `${API_URL}/adotante/register`,
+    body: usuario,
+    timeout: 30000,
+  })
+})

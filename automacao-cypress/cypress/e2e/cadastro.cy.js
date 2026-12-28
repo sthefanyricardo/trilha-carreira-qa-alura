@@ -1,18 +1,14 @@
-describe('Funcionalidade: Cadastro no site AdoPet', () => {
+import homePage from '../support/pages/home.page'
+import cadastroPage from '../support/pages/cadastro.page'
 
+describe('Funcionalidade: Cadastro no site AdoPet', () => {
   beforeEach(() => {
-    cy.visit('https://adopet-frontend-cypress.vercel.app/')
-    cy.title().should('eq', 'AdoPet')
-    cy.get('[data-test="register-button"]').click()
-    cy.url().should('include', '/cadastro')
+    homePage.visitarPaginaInicial()
+    homePage.irParaCadastro()
   })
 
   it('Deve exibir todos os campos obrigatórios e o botão Cadastrar no formulário', () => {
-    cy.get('[data-test="input-name"]').should('be.visible')
-    cy.get('[data-test="input-email"]').should('be.visible')
-    cy.get('[data-test="input-password"]').should('be.visible')
-    cy.get('[data-test="input-confirm-password"]').should('be.visible')
-    cy.get('[data-test="submit-button"]').should('be.visible').and('contain', 'Cadastrar')
+    cadastroPage.validarElementosVisiveis()
   })
 
   it('Deve realizar um cadastro no site com sucesso', () => {
@@ -20,11 +16,7 @@ describe('Funcionalidade: Cadastro no site AdoPet', () => {
 
     cy.intercept('POST', '**/adotante/register').as('postCadastro')
 
-    cy.get('[data-test="input-name"]').type('Ana de Jesus')
-    cy.get('[data-test="input-email"]').type(emailUnico)
-    cy.get('[data-test="input-password"]').type('Senha123')
-    cy.get('[data-test="input-confirm-password"]').type('Senha123')
-    cy.get('[data-test="submit-button"]').click()
+    cy.cadastrar('Ana de Jesus', emailUnico, 'Senha123')
 
     cy.wait('@postCadastro', { timeout: 30000 })
       .its('response.statusCode')
@@ -33,22 +25,18 @@ describe('Funcionalidade: Cadastro no site AdoPet', () => {
   })
 
   it('Deve exibir mensagens de erro ao enviar o formulário com campos obrigatórios vazios', () => {
-    cy.get('[data-test="submit-button"]').click()
+    cadastroPage.submeter()
 
-    cy.contains('É necessário informar um endereço de email').should('be.visible')
-    cy.contains('Crie uma senha').should('be.visible')
-    cy.contains('Repita a senha criada acima').should('be.visible')
+    cadastroPage.validarMensagemVisivel('É necessário informar um endereço de email')
+    cadastroPage.validarMensagemVisivel('Crie uma senha')
+    cadastroPage.validarMensagemVisivel('Repita a senha criada acima')
     cy.url().should('include', '/cadastro')
   })
 
   it('Deve exibir mensagem de erro ao informar um e-mail inválido', () => {
-    cy.get('[data-test="input-name"]').type('Ana de Jesus')
-    cy.get('[data-test="input-email"]').type('usuario@dominio')
-    cy.get('[data-test="input-password"]').type('Senha123')
-    cy.get('[data-test="input-confirm-password"]').type('Senha123')
-    cy.get('[data-test="submit-button"]').click()
+    cy.cadastrar('Ana de Jesus', 'usuario@dominio', 'Senha123')
 
-    cy.contains('Por favor, verifique o email digitado').should('be.visible')
+    cadastroPage.validarMensagemVisivel('Por favor, verifique o email digitado')
   })
 
   context('Regras de validação do campo Senha', () => {
@@ -61,68 +49,60 @@ describe('Funcionalidade: Cadastro no site AdoPet', () => {
 
     senhasInvalidas.forEach(({ descricao, valor }) => {
       it(`Deve rejeitar senha ${descricao}`, () => {
-        cy.get('[data-test="input-name"]').type('Ana de Jesus')
-        cy.get('[data-test="input-email"]').type('ana@email.com')
-        cy.get('[data-test="input-password"]').type(valor)
-        cy.get('[data-test="input-confirm-password"]').type(valor)
-        cy.get('[data-test="submit-button"]').click()
+        cy.cadastrar('Ana de Jesus', 'ana@email.com', valor)
 
-        cy.contains(
+        cadastroPage.validarMensagemVisivel(
           'A senha deve conter pelo menos uma letra maiúscula, um número e ter entre 6 e 15 caracteres'
-        ).should('be.visible')
+        )
       })
     })
   })
 
   it('Deve exibir erro quando o campo Confirmação de Senha não for preenchido', () => {
-    cy.get('[data-test="input-name"]').type('Ana de Jesus')
-    cy.get('[data-test="input-email"]').type('ana@email.com')
-    cy.get('[data-test="input-password"]').type('Senha123')
-    cy.get('[data-test="submit-button"]').click()
+    cadastroPage.cadastrar({
+      nome: 'Ana de Jesus',
+      email: 'ana@email.com',
+      senha: 'Senha123',
+    })
 
-    cy.contains('Repita a senha criada acima').should('be.visible')
+    cadastroPage.validarMensagemVisivel('Repita a senha criada acima')
   })
 
   it('Deve exibir erro quando Senha e Confirmação de Senha forem diferentes', () => {
-    cy.get('[data-test="input-name"]').type('Ana de Jesus')
-    cy.get('[data-test="input-email"]').type('ana@email.com')
-    cy.get('[data-test="input-password"]').type('Senha123')
-    cy.get('[data-test="input-confirm-password"]').type('Senha456')
-    cy.get('[data-test="submit-button"]').click()
+    cy.cadastrar('Ana de Jesus', 'ana@email.com', 'Senha123', 'Senha456')
 
-    cy.contains('As senhas não batem').should('be.visible')
+    cadastroPage.validarMensagemVisivel('As senhas não batem')
   })
 
   it('Deve mascarar os campos de senha e alternar a visualização pelo botão de exibir senha', () => {
-    cy.get('[data-test="input-password"]')
-      .type('Senha123')
-      .should('have.attr', 'type', 'password')
+    cadastroPage.preencherSenha('Senha123')
+    cadastroPage.validarTipoCampoSenha('password')
 
-    cy.get('[data-test="input-confirm-password"]')
-      .type('Senha123')
-      .should('have.attr', 'type', 'password')
+    cadastroPage.preencherConfirmacaoSenha('Senha123')
+    cadastroPage.validarTipoCampoConfirmacaoSenha('password')
 
-    cy.get('[data-test="input-password"]').siblings('.pass__view').click()
-    cy.get('[data-test="input-password"]').should('have.attr', 'type', 'text')
+    cadastroPage.alternarVisualizacaoSenha()
+    cadastroPage.validarTipoCampoSenha('text')
 
-    cy.get('[data-test="input-confirm-password"]').siblings('.pass__view').click()
-    cy.get('[data-test="input-confirm-password"]').should('have.attr', 'type', 'text')
+    cadastroPage.alternarVisualizacaoConfirmacaoSenha()
+    cadastroPage.validarTipoCampoConfirmacaoSenha('text')
 
-    cy.get('[data-test="input-password"]').siblings('.pass__view').click()
-    cy.get('[data-test="input-password"]').should('have.attr', 'type', 'password')
+    cadastroPage.alternarVisualizacaoSenha()
+    cadastroPage.validarTipoCampoSenha('password')
 
-    cy.get('[data-test="input-confirm-password"]').siblings('.pass__view').click()
-    cy.get('[data-test="input-confirm-password"]').should('have.attr', 'type', 'password')
+    cadastroPage.alternarVisualizacaoConfirmacaoSenha()
+    cadastroPage.validarTipoCampoConfirmacaoSenha('password')
   })
 
   context('Regras de validação do campo Nome', () => {
     it('Deve impedir o envio do formulário quando o campo Nome estiver vazio', () => {
       cy.intercept('POST', '**/adotante/register').as('postCadastro')
 
-      cy.get('[data-test="input-email"]').type('ana@email.com')
-      cy.get('[data-test="input-password"]').type('Senha123')
-      cy.get('[data-test="input-confirm-password"]').type('Senha123')
-      cy.get('[data-test="submit-button"]').click()
+      cadastroPage.cadastrar({
+        email: 'ana@email.com',
+        senha: 'Senha123',
+        confirmacaoSenha: 'Senha123',
+      })
 
       cy.url().should('include', '/cadastro')
       cy.get('@postCadastro.all').should('have.length', 0)
@@ -140,16 +120,16 @@ describe('Funcionalidade: Cadastro no site AdoPet', () => {
           body: {},
         }).as('postCadastro')
 
-        cy.get('[data-test="input-name"]').type(valor).should('have.value', valor)
-        cy.get('[data-test="input-email"]').type('ana@email.com')
-        cy.get('[data-test="input-password"]').type('Senha123')
-        cy.get('[data-test="input-confirm-password"]').type('Senha123')
-        cy.get('[data-test="submit-button"]').click()
+        cadastroPage.preencherNome(valor).should('have.value', valor)
+        cadastroPage.cadastrar({
+          email: 'ana@email.com',
+          senha: 'Senha123',
+          confirmacaoSenha: 'Senha123',
+        })
 
         cy.wait('@postCadastro')
         cy.url().should('include', '/login')
       })
     })
   })
-
 })
