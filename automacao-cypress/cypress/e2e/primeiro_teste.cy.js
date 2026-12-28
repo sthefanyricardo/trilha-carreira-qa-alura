@@ -3,8 +3,8 @@ describe('Testes E2E - AdoPet', () => {
     cy.visit('https://adopet-frontend-cypress.vercel.app/')
   })
 
-  it('Deve carregar a página inicial do AdoPet', () => {
-    cy.url().should('include', 'adopet-frontend-cypress.vercel.app')
+  it('Verificar o título da página inicial do AdoPet', () => {
+    cy.title().should('eq', 'AdoPet')
   })
 
 })
