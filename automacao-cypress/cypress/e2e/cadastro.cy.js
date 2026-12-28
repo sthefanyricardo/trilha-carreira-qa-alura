@@ -1,6 +1,7 @@
 describe('Funcionalidade: Cadastro no site AdoPet', () => {
   beforeEach(() => {
     cy.visit('https://adopet-frontend-cypress.vercel.app/')
+    cy.title().should('eq', 'AdoPet')
     cy.get('[data-test="register-button"]').click()
     cy.url().should('include', '/cadastro')
   })
