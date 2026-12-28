@@ -24,3 +24,5 @@ As senhas de preenchimento dos campos "Senha" e "Confirmação de Senha" devem s
 Sem o preenchimento do campo "Confirmação de Senha": Repita a senha criada acima.
 Com o preenchimento da senha diferente no campo "Confirmação de Senha": As senhas não batem.
 Os campos "Senha" e "Confirmação de Senha" são do tipo password, ou seja, a senha é mascarada pelo caracter "*", mas tem o botão de visualização da senha também disponivel.
+Os campos "E-mail", "Senha" e "Confirmação de Senha", são de preenchimento obrigatorios.
+O campo "Nome" é requerido o preenchimento, porém aceita valores como "um espaço" e até invalidos como caracteres especiais.
