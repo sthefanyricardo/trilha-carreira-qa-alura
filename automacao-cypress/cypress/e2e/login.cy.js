@@ -88,5 +88,5 @@ describe('Funcionalidade: Login no site AdoPet', () => {
 
     cy.url().should('include', '/cadastro')
   })
-  
+
 })
