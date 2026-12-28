@@ -3,11 +3,18 @@ import { HOME_ELEMENTS as el } from '../elements/home.elements'
 class HomePage {
   visitarPaginaInicial() {
     cy.visit('/')
-    cy.title().should('eq', 'AdoPet')
   }
 
   visitarHome() {
     cy.visit('/home')
+  }
+
+  validarTitulo(titulo = 'AdoPet') {
+    cy.title().should('eq', titulo)
+  }
+
+  validarTextoVisivel(texto) {
+    cy.contains(texto).should('be.visible')
   }
 
   clicarVerPets() {
