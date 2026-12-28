@@ -16,3 +16,8 @@ O sistema processa as informações fornecidas.
 
 ### Regra de Negócio
 
+Os campos "E-mail" e "Senha" são de preenchimento obrigatorio.
+As mensagens de erros "É necessário informar um endereço de email" e "Insira sua senha", aparecem quando o formulario não é preenchido e o clique no botão "Entrar" é realizado.
+Ainda não foi implementada a funcionalidade do "Esqueci minha senha".
+Quando clicamos no link "Faça seu cadastro", somos redirecionados para a tela de Cadastro "<https://adopet-frontend-cypress.vercel.app/cadastro>".
+Ao preencher os campos "" e "" e clicar no botão "", somos redirecionados para a página Home "https://adopet-frontend-cypress.vercel.app/home".
